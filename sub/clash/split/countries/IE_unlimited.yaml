@@ -527,6 +527,20 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇮🇪 🔒 VL-WS-TLS 🇮🇪 IE-198.55.102.68:2083"
+    type: "vless"
+    server: "198.55.102.68"
+    port: 2083
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
   - name: "🇮🇪 @v2FreeHub | Ireland 🇮🇪"
     type: "vless"
     server: "83.141.92.168"
@@ -541,28 +555,19 @@ proxies:
     reality-opts:
       public-key: "kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY"
       short-id: "7a7d19880a9ee786"
-  - name: "🇮🇪 IE🇮🇪 | leviko-ie6364.shopingggg.ir-59236 | 313.87ms"
-    type: "vmess"
-    server: "leviko-ie6364.shopingggg.ir"
-    port: 59236
-    uuid: "2387bfbc-10a6-4bd7-dc55-7cba954ce6e8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇮🇪 IE🇮🇪 | 54.229.151.97-59236 | 100.9ms"
-    type: "vmess"
-    server: "54.229.151.97"
-    port: 59236
-    uuid: "2387bfbc-10a6-4bd7-dc55-7cba954ce6e8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+96.39ms"
+  - name: "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+125.55ms"
     type: "ss"
     server: "146.70.90.196"
     port: 17454
     cipher: "aes-128-gcm"
     password: "cVCf+5/dBI353UY4YcN3nS05znsJYtLF7"
+    udp: true
+  - name: "🇮🇪 IE🇮🇪+|+20.238.51.38-443+|+128.26ms"
+    type: "ss"
+    server: "20.238.51.38"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "i7Tu4lelgmoMDEVd"
     udp: true
   - name: "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-84.247.48.78:1080"
     type: "ss"
@@ -571,6 +576,15 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
     udp: true
+  - name: "🇮🇪 🔒 TR-TCP-NA 🇮🇪 IE-146.70.90.198:57452"
+    type: "trojan"
+    server: "146.70.90.198"
+    port: 57452
+    password: "t1k169n5zmvvwn96r9ft"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "146.70.90.198"
   - name: "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
     type: "vless"
     server: "83.141.92.168"
@@ -585,45 +599,64 @@ proxies:
     reality-opts:
       public-key: "kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY"
       short-id: "7a7d19880a9ee786"
-  - name: "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-20.238.51.38:443"
-    type: "ss"
-    server: "20.238.51.38"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "i7Tu4lelgmoMDEVd"
+  - name: "🇮🇪 🔒 VM-TCP-NA 🇮🇪 IE-54.229.151.97:59236"
+    type: "vmess"
+    server: "54.229.151.97"
+    port: 59236
+    uuid: "2387bfbc-10a6-4bd7-dc55-7cba954ce6e8"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇮🇪 🔒 TR-TCP-NA 🇮🇪 IE-146.70.90.198:57452"
-    type: "trojan"
-    server: "146.70.90.198"
-    port: 57452
-    password: "t1k169n5zmvvwn96r9ft"
+  - name: "🇮🇪 vmess-leviko-ie6364.shopingggg.ir:59236"
+    type: "vmess"
+    server: "leviko-ie6364.shopingggg.ir"
+    port: 59236
+    uuid: "2387bfbc-10a6-4bd7-dc55-7cba954ce6e8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇮🇪 🆔soskeynet 🔒 VL-TCP- 🇫🇷 FR 110ms"
+    type: "vless"
+    server: "83.141.91.113"
+    port: 443
+    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
     udp: true
     tls: true
     network: "tcp"
-    servername: "146.70.90.198"
-  - name: "🇮🇪 @DeltaKroneckerGithub"
-    type: "ss"
-    server: "20.107.212.150"
+    servername: "addons.mozilla.org"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI"
+      short-id: "388b930d"
+  - name: "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 116ms"
+    type: "vless"
+    server: "83.141.74.58"
     port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "TWbPYvqLo64B4EPJ"
-    udp: true
-  - name: "🇮🇪 @DeltaKroneckerGithub-1"
-    type: "trojan"
-    server: "54.74.210.220"
-    port: 443
-    password: "AE62539071"
+    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
     udp: true
     tls: true
     network: "tcp"
-    servername: "funny-hen.rooster465.autos"
-  - name: "🇮🇪 20.238.51.38"
-    type: "ss"
-    server: "20.238.51.38"
+    servername: "addons.mozilla.org"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4"
+      short-id: "c4e18b88"
+  - name: "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 109ms"
+    type: "vless"
+    server: "83.141.91.114"
     port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "TGWCOjtTPR2qJFrF"
+    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
     udp: true
+    tls: true
+    network: "tcp"
+    servername: "addons.mozilla.org"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o"
+      short-id: "1ef51449"
   - name: "🇮🇪 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX down"
     type: "ss"
     server: "20.166.121.63"
@@ -645,17 +678,18 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇮🇪 🔒 VL-WS-TLS 🇮🇪 IE-198.55.102.68:2083"
       - "🇮🇪 @v2FreeHub | Ireland 🇮🇪"
-      - "🇮🇪 IE🇮🇪 | leviko-ie6364.shopingggg.ir-59236 | 313.87ms"
-      - "🇮🇪 IE🇮🇪 | 54.229.151.97-59236 | 100.9ms"
-      - "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+96.39ms"
+      - "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+125.55ms"
+      - "🇮🇪 IE🇮🇪+|+20.238.51.38-443+|+128.26ms"
       - "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-84.247.48.78:1080"
-      - "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
-      - "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-20.238.51.38:443"
       - "🇮🇪 🔒 TR-TCP-NA 🇮🇪 IE-146.70.90.198:57452"
-      - "🇮🇪 @DeltaKroneckerGithub"
-      - "🇮🇪 @DeltaKroneckerGithub-1"
-      - "🇮🇪 20.238.51.38"
+      - "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
+      - "🇮🇪 🔒 VM-TCP-NA 🇮🇪 IE-54.229.151.97:59236"
+      - "🇮🇪 vmess-leviko-ie6364.shopingggg.ir:59236"
+      - "🇮🇪 🆔soskeynet 🔒 VL-TCP- 🇫🇷 FR 110ms"
+      - "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 116ms"
+      - "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 109ms"
       - "🇮🇪 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX down"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
@@ -665,17 +699,18 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇮🇪 🔒 VL-WS-TLS 🇮🇪 IE-198.55.102.68:2083"
       - "🇮🇪 @v2FreeHub | Ireland 🇮🇪"
-      - "🇮🇪 IE🇮🇪 | leviko-ie6364.shopingggg.ir-59236 | 313.87ms"
-      - "🇮🇪 IE🇮🇪 | 54.229.151.97-59236 | 100.9ms"
-      - "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+96.39ms"
+      - "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+125.55ms"
+      - "🇮🇪 IE🇮🇪+|+20.238.51.38-443+|+128.26ms"
       - "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-84.247.48.78:1080"
-      - "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
-      - "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-20.238.51.38:443"
       - "🇮🇪 🔒 TR-TCP-NA 🇮🇪 IE-146.70.90.198:57452"
-      - "🇮🇪 @DeltaKroneckerGithub"
-      - "🇮🇪 @DeltaKroneckerGithub-1"
-      - "🇮🇪 20.238.51.38"
+      - "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
+      - "🇮🇪 🔒 VM-TCP-NA 🇮🇪 IE-54.229.151.97:59236"
+      - "🇮🇪 vmess-leviko-ie6364.shopingggg.ir:59236"
+      - "🇮🇪 🆔soskeynet 🔒 VL-TCP- 🇫🇷 FR 110ms"
+      - "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 116ms"
+      - "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 109ms"
       - "🇮🇪 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX down"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
@@ -686,17 +721,18 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇮🇪 🔒 VL-WS-TLS 🇮🇪 IE-198.55.102.68:2083"
       - "🇮🇪 @v2FreeHub | Ireland 🇮🇪"
-      - "🇮🇪 IE🇮🇪 | leviko-ie6364.shopingggg.ir-59236 | 313.87ms"
-      - "🇮🇪 IE🇮🇪 | 54.229.151.97-59236 | 100.9ms"
-      - "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+96.39ms"
+      - "🇮🇪 IE🇮🇪+|+146.70.90.196-17454+|+125.55ms"
+      - "🇮🇪 IE🇮🇪+|+20.238.51.38-443+|+128.26ms"
       - "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-84.247.48.78:1080"
-      - "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
-      - "🇮🇪 🔒 SS-TCP-NA 🇮🇪 IE-20.238.51.38:443"
       - "🇮🇪 🔒 TR-TCP-NA 🇮🇪 IE-146.70.90.198:57452"
-      - "🇮🇪 @DeltaKroneckerGithub"
-      - "🇮🇪 @DeltaKroneckerGithub-1"
-      - "🇮🇪 20.238.51.38"
+      - "🇮🇪 🔒 VL-TCP-RLT 🇮🇪 IE-83.141.92.168:443"
+      - "🇮🇪 🔒 VM-TCP-NA 🇮🇪 IE-54.229.151.97:59236"
+      - "🇮🇪 vmess-leviko-ie6364.shopingggg.ir:59236"
+      - "🇮🇪 🆔soskeynet 🔒 VL-TCP- 🇫🇷 FR 110ms"
+      - "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 116ms"
+      - "🇮🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 109ms"
       - "🇮🇪 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX down"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"

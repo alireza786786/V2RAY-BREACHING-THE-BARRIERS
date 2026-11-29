@@ -527,40 +527,17 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443"
+  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
     type: "vless"
-    server: "66.163.113.197"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "kuruish.org"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.48:443"
-    type: "vless"
-    server: "23.227.38.48"
-    port: 443
-    uuid: "531d9e93-53be-4f05-a9c1-33490d4da2f3"
+    server: "148.113.196.75"
+    port: 8443
+    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
     udp: true
     tls: true
     network: "ws"
-    servername: "uub01.gg9901.uk"
+    servername: "ov-canada1.09vpn.com"
     ws-opts:
-      path: "/images"
-      headers:
-        Host: "uub01.gg9901.uk"
-  - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-    type: "vless"
-    server: "23.227.39.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime17.workers.dev"
+      path: "/vless/"
   - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
     type: "vless"
     server: "51.222.158.206"
@@ -573,16 +550,6 @@ proxies:
       path: "/vless/"
       headers:
         Host: "---@ShadowProxy66---@ShadowProxy66---"
-  - name: "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.9:443"
-    type: "vless"
-    server: "66.163.113.9"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "kuruish.org"
-    client-fingerprint: "chrome"
   - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
     type: "vless"
     server: "23.227.60.30"
@@ -595,30 +562,18 @@ proxies:
       path: "/"
       headers:
         Host: "vms.lifetime18.workers.dev"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
+  - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
     type: "vless"
-    server: "148.113.196.75"
-    port: 8443
-    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
+    server: "23.227.39.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
-    tls: true
+    tls: false
     network: "ws"
-    servername: "ov-canada1.09vpn.com"
     ws-opts:
-      path: "/vless/"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.76:443"
-    type: "vless"
-    server: "23.227.38.76"
-    port: 443
-    uuid: "531d9e93-53be-4f05-a9c1-33490d4da2f3"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "eeeccc.ttttlefjljl.xyz"
-    ws-opts:
-      path: "/images"
+      path: "/"
       headers:
-        Host: "eeeccc.ttttlefjljl.xyz"
+        Host: "vms.lifetime17.workers.dev"
   - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦"
     type: "ss"
     server: "192.99.151.230"
@@ -775,7 +730,17 @@ proxies:
     tls: true
     network: "tcp"
     servername: "kuruish.org"
+    client-fingerprint: "chrome"
   - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-19"
+    type: "vless"
+    server: "66.163.113.9"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "kuruish.org"
+  - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-20"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -792,7 +757,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-20"
+  - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-21"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -806,7 +771,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-21"
+  - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦-22"
     type: "trojan"
     server: "216.152.147.79"
     port: 443
@@ -815,52 +780,15 @@ proxies:
     tls: true
     network: "tcp"
     servername: "blog.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443-1"
-    type: "vless"
-    server: "66.163.113.197"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "kuruish.org"
-    client-fingerprint: "chrome"
-  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
+  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.89:443"
     type: "trojan"
-    server: "216.152.147.48"
+    server: "216.152.147.89"
     port: 443
     password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     udp: true
     tls: true
     network: "tcp"
-    servername: "courses.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
-    type: "trojan"
-    server: "216.152.147.152"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "learn.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
-    type: "trojan"
-    server: "216.152.147.74"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "api.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
-    type: "trojan"
-    server: "216.152.147.201"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "resources.connectingpeoplewithgreatjobs.com"
+    servername: "www.connectingpeoplewithgreatjobs.com"
   - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
     type: "trojan"
     server: "216.152.147.85"
@@ -870,6 +798,33 @@ proxies:
     tls: true
     network: "tcp"
     servername: "cdn.connectingpeoplewithgreatjobs.com"
+  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
+    type: "trojan"
+    server: "216.152.147.152"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "learn.connectingpeoplewithgreatjobs.com"
+  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
+    type: "trojan"
+    server: "216.152.147.48"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "courses.connectingpeoplewithgreatjobs.com"
+  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
+    type: "trojan"
+    server: "216.152.147.74"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "api.connectingpeoplewithgreatjobs.com"
   - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.93:443"
     type: "trojan"
     server: "216.152.147.93"
@@ -879,7 +834,7 @@ proxies:
     tls: true
     network: "tcp"
     servername: "connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 36.13ms"
+  - name: "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 59.97ms"
     type: "vmess"
     server: "23.162.200.198"
     port: 18000
@@ -887,7 +842,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 US🇺🇸 | google.com-80 | 33.42ms"
+  - name: "🇨🇦 US🇺🇸 | google.com-80 | 3.42ms"
     type: "vmess"
     server: "15.235.41.200"
     port: 80
@@ -895,7 +850,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 32.2ms"
+  - name: "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 57.17ms"
     type: "vmess"
     server: "134.195.196.211"
     port: 18000
@@ -903,7 +858,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.63ms"
+  - name: "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 68.34ms"
     type: "vless"
     server: "198.100.154.175"
     port: 8080
@@ -916,118 +871,7 @@ proxies:
     reality-opts:
       public-key: "2PYoIhSKvVE-DgFzPYGo4cD2b7_8Ul2Vm8QKGWH1sAo"
       short-id: "4b"
-  - name: "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 42.18ms"
-    type: "vless"
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
-  - name: "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 101.61ms"
-    type: "vless"
-    server: "ov-canada1.09vpn.com"
-    port: 8443
-    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
-    udp: true
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-  - name: "🇨🇦 CA🇨🇦 | blog.connectingpeoplewithgreatjobs.com-443 | 61.55ms"
-    type: "trojan"
-    server: "leviko-ca4436.shopingggg.ir"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "blog.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 CA🇨🇦 | www.connectingpeoplewithgreatjobs.com-443 | 97.93ms"
-    type: "trojan"
-    server: "216.152.147.89"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.connectingpeoplewithgreatjobs.com"
-  - name: "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+34.36ms"
-    type: "ss"
-    server: "192.99.151.230"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+184.107.106.78-8388+|+34.86ms"
-    type: "ss"
-    server: "184.107.106.78"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+36.46ms"
-    type: "ss"
-    server: "15.235.57.6"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "kxhnt5jtykd328cg"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+32.99ms"
-    type: "ss"
-    server: "54.39.96.233"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "2cvhpvdg4x7mvbps"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+42.78ms"
-    type: "ss"
-    server: "198.100.154.175"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "9dtksxhydjbjkg0w"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+32.31ms"
-    type: "ss"
-    server: "15.235.121.109"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "575hiopq2h28yao6"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
-    type: "ss"
-    server: "45.154.204.7"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-    type: "ss"
-    server: "138.197.141.58"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
-    type: "ss"
-    server: "217.138.213.38"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-    type: "ss"
-    server: "185.156.47.97"
-    port: 9443
-    cipher: "aes-256-gcm"
-    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
-    udp: true
-  - name: "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-54.39.96.233:8080"
+  - name: "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 70.39ms"
     type: "vless"
     server: "54.39.96.233"
     port: 8080
@@ -1040,6 +884,60 @@ proxies:
     reality-opts:
       public-key: "sQ_YHzotqhVJoUDAZl5kTzUqVN6ksh-MTikz_ixsZWc"
       short-id: "2b30"
+  - name: "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 189.25ms"
+    type: "vless"
+    server: "ov-canada1.09vpn.com"
+    port: 8443
+    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
+    udp: true
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
+  - name: "🇨🇦 CA🇨🇦 | resources.connectingpeoplewithgreatjobs.com-443 | 75.5ms"
+    type: "trojan"
+    server: "216.152.147.201"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "resources.connectingpeoplewithgreatjobs.com"
+  - name: "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+68.02ms"
+    type: "ss"
+    server: "192.99.151.230"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+74.09ms"
+    type: "ss"
+    server: "15.235.57.6"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "kxhnt5jtykd328cg"
+    udp: true
+  - name: "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+68.95ms"
+    type: "ss"
+    server: "54.39.96.233"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "2cvhpvdg4x7mvbps"
+    udp: true
+  - name: "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+74.84ms"
+    type: "ss"
+    server: "15.235.121.109"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "575hiopq2h28yao6"
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-198.100.154.175:8080"
+    type: "ss"
+    server: "198.100.154.175"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "9dtksxhydjbjkg0w"
+    udp: true
   - name: "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
     type: "vless"
     server: "51.222.15.234"
@@ -1053,19 +951,40 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "DsGYbhtdeWbxzUKsy_Zx0uWSFK2wj7J0I_D64UISYkw"
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
     type: "ss"
-    server: "38.113.188.118"
+    server: "217.138.213.38"
     port: 1080
     cipher: "chacha20-ietf-poly1305"
     password: "XF0klw7870vXn3uQIxe19Q"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
     type: "ss"
-    server: "72.10.173.91"
-    port: 1080
+    server: "138.197.141.58"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+    type: "ss"
+    server: "45.154.204.7"
+    port: 990
     cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
+    type: "ss"
+    server: "185.156.47.97"
+    port: 9443
+    cipher: "aes-256-gcm"
+    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.107.106.78:8388"
+    type: "ss"
+    server: "184.107.106.78"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
     udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
     type: "ss"
@@ -1074,6 +993,13 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
     udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
+    type: "ss"
+    server: "138.199.48.82"
+    port: 9443
+    cipher: "aes-256-gcm"
+    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
+    udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
     type: "ss"
     server: "137.184.174.93"
@@ -1081,65 +1007,59 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: true
-  - name: "🇨🇦 @DeltaKroneckerGithub"
-    type: "trojan"
-    server: "216.152.147.89"
+  - name: "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
+    type: "vless"
+    server: "209.200.246.148"
     port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
     udp: true
     tls: true
     network: "tcp"
-  - name: "🇨🇦 @DeltaKroneckerGithub-1"
-    type: "vmess"
-    server: "134.195.196.154"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+    type: "ss"
+    server: "72.10.173.91"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "XF0klw7870vXn3uQIxe19Q"
     udp: true
-  - name: "🇨🇦 @DeltaKroneckerGithub-2"
-    type: "vmess"
-    server: "158.51.121.246"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+    type: "ss"
+    server: "38.113.188.118"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "XF0klw7870vXn3uQIxe19Q"
     udp: true
-  - name: "🇨🇦 @DeltaKroneckerGithub-3"
-    type: "trojan"
-    server: "216.152.147.152"
+  - name: "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443-1"
+    type: "vless"
+    server: "51.222.15.234"
     port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    uuid: "8cd426ec-0b8e-4d70-b187-81a196e1b9ab"
     udp: true
     tls: true
     network: "tcp"
-  - name: "🇨🇦 @DeltaKroneckerGithub-4"
-    type: "trojan"
-    server: "51.222.15.68"
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "DsGYbhtdeWbxzUKsy_Zx0uWSFK2wj7J0I_D64UISYkw"
+  - name: "🇨🇦 🆔soskeynet 🔒 VL-TCP- 🇨🇦 CA 52ms"
+    type: "vless"
+    server: "canada.vpnserverhub.com"
     port: 443
-    password: "f4dc01c0-6376-11ee-8ca8-1239d0255272"
+    uuid: "8cd426ec-0b8e-4d70-b187-81a196e1b9ab"
     udp: true
     tls: true
     network: "tcp"
-    servername: "www.ewane.krd"
-  - name: "🇨🇦 @DeltaKroneckerGithub-5"
-    type: "trojan"
-    server: "159.203.22.227"
-    port: 443
-    password: "acfef609-b3c7-4e52-b292-8921d5fca90d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ca-full.privateip.net"
-  - name: "🇨🇦 @DeltaKroneckerGithub-6"
-    type: "trojan"
-    server: "216.128.184.4"
-    port: 443
-    password: "qr5nXh3P7K6T"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ash.d22e0961-e0a7-49b8-8259-eac71e24d27b.kailib.com"
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "DsGYbhtdeWbxzUKsy_Zx0uWSFK2wj7J0I_D64UISYkw"
   - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
     type: "vless"
     server: "158.69.112.254"
@@ -1154,19 +1074,6 @@ proxies:
     reality-opts:
       public-key: "wo417FrFdjy7ZhccQ-VWGZEKcoCHSEfyWcJT1pIVc1Y"
       short-id: "3d3c1e645f763ee3"
-  - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
-    type: "vless"
-    server: "66.70.179.198"
-    port: 2053
-    uuid: "dc620cd6-a9d8-4a0f-8f18-006b895db77e"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "k4l6TxwkBbx9DhZAFpByq5rfCWFSgyOex3f_eFe9CWU"
-      short-id: "83f8317a948bb769"
   - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
     type: "vless"
     server: "66.70.179.124"
@@ -1181,7 +1088,20 @@ proxies:
     reality-opts:
       public-key: "feWlxnxySxB9B9HiuC4NwoTe_6slRqaW-EULPN0yxjY"
       short-id: "af7e79b5"
-  - name: "🇨🇦 206-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
+    type: "vless"
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "dc620cd6-a9d8-4a0f-8f18-006b895db77e"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "k4l6TxwkBbx9DhZAFpByq5rfCWFSgyOex3f_eFe9CWU"
+      short-id: "83f8317a948bb769"
+  - name: "🇨🇦 213-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1194,7 +1114,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 207-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 214-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1208,7 +1128,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 208-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 215-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -1222,42 +1142,6 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 @DeltaKroneckerGithub-7"
-    type: "vless"
-    server: "ov-canada1.09vpn.com"
-    port: 8443
-    uuid: "66265232-e176-4c29-b133-8260c9dcb0a3"
-    udp: true
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-  - name: "🇨🇦 @DeltaKroneckerGithub-8"
-    type: "vless"
-    server: "184.107.179.150"
-    port: 8443
-    uuid: "e45b8261-88c9-4181-aab4-72093dfae6b9"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.kpn.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "FZvOenkKu_0DspnZA7Nc7xgWhR0_Z0MvqhntPqPchV4"
-      short-id: "40a4615253b8f75d"
-  - name: "🇨🇦 @DeltaKroneckerGithub-9"
-    type: "vless"
-    server: "148.113.196.75"
-    port: 8443
-    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ov-canada1.09vpn.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/vless/"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -1272,14 +1156,10 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.48:443"
-      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.9:443"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.76:443"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
@@ -1302,53 +1182,45 @@ proxy-groups:
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-19"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-20"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-21"
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443-1"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
+      - "🇨🇦 @v2FreeHub | Canada 🇨🇦-22"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.89:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.93:443"
-      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 36.13ms"
-      - "🇨🇦 US🇺🇸 | google.com-80 | 33.42ms"
-      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 32.2ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.63ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 42.18ms"
-      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 101.61ms"
-      - "🇨🇦 CA🇨🇦 | blog.connectingpeoplewithgreatjobs.com-443 | 61.55ms"
-      - "🇨🇦 CA🇨🇦 | www.connectingpeoplewithgreatjobs.com-443 | 97.93ms"
-      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+34.36ms"
-      - "🇨🇦 CA🇨🇦+|+184.107.106.78-8388+|+34.86ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+36.46ms"
-      - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+32.99ms"
-      - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+42.78ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+32.31ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-54.39.96.233:8080"
+      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 59.97ms"
+      - "🇨🇦 US🇺🇸 | google.com-80 | 3.42ms"
+      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 57.17ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 68.34ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 70.39ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 189.25ms"
+      - "🇨🇦 CA🇨🇦 | resources.connectingpeoplewithgreatjobs.com-443 | 75.5ms"
+      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+68.02ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+74.09ms"
+      - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+68.95ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+74.84ms"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-198.100.154.175:8080"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.107.106.78:8388"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-      - "🇨🇦 @DeltaKroneckerGithub"
-      - "🇨🇦 @DeltaKroneckerGithub-1"
-      - "🇨🇦 @DeltaKroneckerGithub-2"
-      - "🇨🇦 @DeltaKroneckerGithub-3"
-      - "🇨🇦 @DeltaKroneckerGithub-4"
-      - "🇨🇦 @DeltaKroneckerGithub-5"
-      - "🇨🇦 @DeltaKroneckerGithub-6"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443-1"
+      - "🇨🇦 🆔soskeynet 🔒 VL-TCP- 🇨🇦 CA 52ms"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
-      - "🇨🇦 206-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 207-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 208-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 @DeltaKroneckerGithub-7"
-      - "🇨🇦 @DeltaKroneckerGithub-8"
-      - "🇨🇦 @DeltaKroneckerGithub-9"
+      - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
+      - "🇨🇦 213-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 214-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 215-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1357,14 +1229,10 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.48:443"
-      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.9:443"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.76:443"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
@@ -1387,53 +1255,45 @@ proxy-groups:
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-19"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-20"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-21"
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443-1"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
+      - "🇨🇦 @v2FreeHub | Canada 🇨🇦-22"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.89:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.93:443"
-      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 36.13ms"
-      - "🇨🇦 US🇺🇸 | google.com-80 | 33.42ms"
-      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 32.2ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.63ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 42.18ms"
-      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 101.61ms"
-      - "🇨🇦 CA🇨🇦 | blog.connectingpeoplewithgreatjobs.com-443 | 61.55ms"
-      - "🇨🇦 CA🇨🇦 | www.connectingpeoplewithgreatjobs.com-443 | 97.93ms"
-      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+34.36ms"
-      - "🇨🇦 CA🇨🇦+|+184.107.106.78-8388+|+34.86ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+36.46ms"
-      - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+32.99ms"
-      - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+42.78ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+32.31ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-54.39.96.233:8080"
+      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 59.97ms"
+      - "🇨🇦 US🇺🇸 | google.com-80 | 3.42ms"
+      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 57.17ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 68.34ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 70.39ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 189.25ms"
+      - "🇨🇦 CA🇨🇦 | resources.connectingpeoplewithgreatjobs.com-443 | 75.5ms"
+      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+68.02ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+74.09ms"
+      - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+68.95ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+74.84ms"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-198.100.154.175:8080"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.107.106.78:8388"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-      - "🇨🇦 @DeltaKroneckerGithub"
-      - "🇨🇦 @DeltaKroneckerGithub-1"
-      - "🇨🇦 @DeltaKroneckerGithub-2"
-      - "🇨🇦 @DeltaKroneckerGithub-3"
-      - "🇨🇦 @DeltaKroneckerGithub-4"
-      - "🇨🇦 @DeltaKroneckerGithub-5"
-      - "🇨🇦 @DeltaKroneckerGithub-6"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443-1"
+      - "🇨🇦 🆔soskeynet 🔒 VL-TCP- 🇨🇦 CA 52ms"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
-      - "🇨🇦 206-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 207-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 208-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 @DeltaKroneckerGithub-7"
-      - "🇨🇦 @DeltaKroneckerGithub-8"
-      - "🇨🇦 @DeltaKroneckerGithub-9"
+      - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
+      - "🇨🇦 213-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 214-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 215-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1443,14 +1303,10 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.48:443"
-      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.9:443"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-23.227.38.76:443"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
@@ -1473,53 +1329,45 @@ proxy-groups:
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-19"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-20"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-21"
-      - "🇨🇦 🔒 VL-TCP-TLS 🇨🇦 CA-66.163.113.197:443-1"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
-      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
+      - "🇨🇦 @v2FreeHub | Canada 🇨🇦-22"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.89:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.48:443"
+      - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.93:443"
-      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 36.13ms"
-      - "🇨🇦 US🇺🇸 | google.com-80 | 33.42ms"
-      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 32.2ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 32.63ms"
-      - "🇨🇦 REALITY|CA🇨🇦 | 209.200.246.148-443 | 42.18ms"
-      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 101.61ms"
-      - "🇨🇦 CA🇨🇦 | blog.connectingpeoplewithgreatjobs.com-443 | 61.55ms"
-      - "🇨🇦 CA🇨🇦 | www.connectingpeoplewithgreatjobs.com-443 | 97.93ms"
-      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+34.36ms"
-      - "🇨🇦 CA🇨🇦+|+184.107.106.78-8388+|+34.86ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+36.46ms"
-      - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+32.99ms"
-      - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+42.78ms"
-      - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+32.31ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-54.39.96.233:8080"
+      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 59.97ms"
+      - "🇨🇦 US🇺🇸 | google.com-80 | 3.42ms"
+      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 57.17ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 198.100.154.175-8080 | 68.34ms"
+      - "🇨🇦 REALITY|CA🇨🇦 | 54.39.96.233-8080 | 70.39ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 189.25ms"
+      - "🇨🇦 CA🇨🇦 | resources.connectingpeoplewithgreatjobs.com-443 | 75.5ms"
+      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+68.02ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+74.09ms"
+      - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+68.95ms"
+      - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+74.84ms"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-198.100.154.175:8080"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-217.138.213.38:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.107.106.78:8388"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-      - "🇨🇦 @DeltaKroneckerGithub"
-      - "🇨🇦 @DeltaKroneckerGithub-1"
-      - "🇨🇦 @DeltaKroneckerGithub-2"
-      - "🇨🇦 @DeltaKroneckerGithub-3"
-      - "🇨🇦 @DeltaKroneckerGithub-4"
-      - "🇨🇦 @DeltaKroneckerGithub-5"
-      - "🇨🇦 @DeltaKroneckerGithub-6"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443-1"
+      - "🇨🇦 🆔soskeynet 🔒 VL-TCP- 🇨🇦 CA 52ms"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
-      - "🇨🇦 206-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 207-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 208-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 @DeltaKroneckerGithub-7"
-      - "🇨🇦 @DeltaKroneckerGithub-8"
-      - "🇨🇦 @DeltaKroneckerGithub-9"
+      - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.198:2053"
+      - "🇨🇦 213-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 214-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 215-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
