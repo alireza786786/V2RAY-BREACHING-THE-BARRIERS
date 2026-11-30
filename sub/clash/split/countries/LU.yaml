@@ -527,19 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
-    type: "trojan"
-    server: "188.42.145.180"
-    port: 443
-    password: "humanity"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.volumeroot.com"
-    ws-opts:
-      path: "/assignment"
-      headers:
-        Host: "www.volumeroot.com"
   - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-188.42.145.7:8443"
     type: "vless"
     server: "188.42.145.7"
@@ -568,6 +555,19 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
+  - name: "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
+    type: "trojan"
+    server: "188.42.145.180"
+    port: 443
+    password: "humanity"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.volumeroot.com"
+    ws-opts:
+      path: "/assignment"
+      headers:
+        Host: "www.volumeroot.com"
   - name: "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
     type: "vless"
     server: "subgift.gcorecdn.com"
@@ -606,6 +606,21 @@ proxies:
     reality-opts:
       public-key: "b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg"
       short-id: "b41a7f2ce963d81a"
+  - name: "🇱🇺 115-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "subgift2.gcorecdn.com"
+    port: 443
+    uuid: "110d9853-0dea-46ba-b907-f9c243279d17"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "subgift2.gcorecdn.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    ws-opts:
+      path: "/t.me-SubGift"
+      headers:
+        Host: "subgift2.gcorecdn.com"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -620,12 +635,13 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
       - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-188.42.145.7:8443"
       - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
+      - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
       - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+      - "🇱🇺 115-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -634,12 +650,13 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
       - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-188.42.145.7:8443"
       - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
+      - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
       - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+      - "🇱🇺 115-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -649,12 +666,13 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
       - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-188.42.145.7:8443"
       - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
+      - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
       - "🇱🇺 LU🇱🇺 | subgift.gcorecdn.com-443 | 65.39ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+      - "🇱🇺 115-🇸🇪 SE ws-tls ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

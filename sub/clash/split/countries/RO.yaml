@@ -527,6 +527,38 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
+    type: "vless"
+    server: "45.12.30.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime28.workers.dev"
+  - name: "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+    type: "vless"
+    server: "82.152.132.211"
+    port: 8020
+    uuid: "4a63a8e0-9903-4d8e-ab6c-bc8640ccee2a"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
+    type: "vless"
+    server: "45.85.118.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime55.workers.dev"
   - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
     type: "vless"
     server: "95.173.199.78"
@@ -575,6 +607,17 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
+  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
+    type: "vless"
+    server: "45.12.30.40"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime28.workers.dev"
   - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
     type: "vless"
     server: "95.173.199.85"
@@ -599,43 +642,21 @@ proxies:
       - "h2"
       - "http/1.1"
     flow: "xtls-rprx-vision"
-  - name: "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-    type: "trojan"
-    server: "38.180.35.145"
+  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴"
+    type: "vless"
+    server: "46.28.67.55"
     port: 443
-    password: "600421cf-11d7-429f-a65b-c30397f1bc03"
+    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
     udp: true
     tls: true
     network: "tcp"
-    servername: "bu2.freeguard.org"
-  - name: "🇷🇴 327-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "46.28.67.55"
-    port: 443
-    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
-    udp: true
-    tls: true
-    network: "raw"
     servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 328-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "46.28.67.55"
-    port: 443
-    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
-      short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 329-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
     type: "vless"
     server: "46.28.67.55"
     port: 443
@@ -649,20 +670,50 @@ proxies:
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 330-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
     type: "vless"
     server: "46.28.67.55"
     port: 443
     uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
     udp: true
     tls: true
-    network: "raw"
+    network: "tcp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
+  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1"
+    sni: "css.rbxcdn.com"
+    skip-cert-verify: true
+  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1"
+    sni: "whatsapp.com"
+    skip-cert-verify: true
+  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-5"
+    type: "hysteria2"
+    server: "185.156.44.99"
+    port: 443
+    password: "gf1"
+    sni: "www.amazon.com"
+    skip-cert-verify: true
+  - name: "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
+    type: "trojan"
+    server: "38.180.35.145"
+    port: 443
+    password: "600421cf-11d7-429f-a65b-c30397f1bc03"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "bu2.freeguard.org"
   - name: "🇷🇴 REALITY|RO🇷🇴 | 46.28.67.55-443 | 170.51ms"
     type: "vless"
     server: "46.28.67.55"
@@ -745,61 +796,7 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "-hyBPprMtOuP1_xO0WFb_Y9yxqpHl3QO"
     udp: true
-  - name: "🇷🇴 🇷🇴 Bucharest, B, Romania"
-    type: "ss"
-    server: "82.152.132.211"
-    port: 8044
-    cipher: "chacha20-ietf-poly1305"
-    password: "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
-    udp: true
-  - name: "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8020
-    uuid: "6f449695-2162-4129-b168-cf3ebdf23caa"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8020
-    uuid: "eb8f71be-1450-4bfb-8b91-fef2f203ec1a"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 136ms"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8020
-    uuid: "4a63a8e0-9903-4d8e-ab6c-bc8640ccee2a"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8020
-    uuid: "5e2e296b-07f7-49e0-b653-98089c734369"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8020
-    uuid: "d3d3879b-be80-484a-a344-ed32760fb803"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
-    type: "ss"
-    server: "82.152.132.211"
-    port: 8044
-    cipher: "chacha20-ietf-poly1305"
-    password: "5MXqBXtMuGEINt2ko2v3hGwOfuQS4_UN"
-    udp: true
-  - name: "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+  - name: "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020-1"
     type: "vless"
     server: "82.152.132.211"
     port: 8020
@@ -828,41 +825,52 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
     udp: true
-  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
+  - name: "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
     type: "vless"
-    server: "45.12.30.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "82.152.132.211"
+    port: 8020
+    uuid: "6f449695-2162-4129-b168-cf3ebdf23caa"
     udp: true
     tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime28.workers.dev"
-  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
+    network: "tcp"
+  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
     type: "vless"
-    server: "45.85.118.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "82.152.132.211"
+    port: 8020
+    uuid: "eb8f71be-1450-4bfb-8b91-fef2f203ec1a"
     udp: true
     tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime55.workers.dev"
-  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
+    network: "tcp"
+  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
     type: "vless"
-    server: "45.12.30.40"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "82.152.132.211"
+    port: 8020
+    uuid: "5e2e296b-07f7-49e0-b653-98089c734369"
     udp: true
     tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime28.workers.dev"
+    network: "tcp"
+  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
+    type: "vless"
+    server: "82.152.132.211"
+    port: 8020
+    uuid: "d3d3879b-be80-484a-a344-ed32760fb803"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇷🇴 🇷🇴 Bucharest, B, Romania"
+    type: "ss"
+    server: "82.152.132.211"
+    port: 8044
+    cipher: "chacha20-ietf-poly1305"
+    password: "k_WGcQ81J4umD9HJ2gyihbUEwOnfN_5q"
+    udp: true
+  - name: "🇷🇴 🇷🇴 Bucharest, B, Romania-1"
+    type: "ss"
+    server: "82.152.132.211"
+    port: 8044
+    cipher: "chacha20-ietf-poly1305"
+    password: "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+    udp: true
   - name: "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
     type: "vless"
     server: "37.46.196.85"
@@ -875,55 +883,54 @@ proxies:
     reality-opts:
       public-key: "Gu_QdtOX6E8pZcYvDWgHKA5dxcit7hrpU27sizCEWXg"
       short-id: "e0"
-  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴"
+  - name: "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
+    type: "ss"
+    server: "82.152.132.211"
+    port: 8044
+    cipher: "chacha20-ietf-poly1305"
+    password: "5MXqBXtMuGEINt2ko2v3hGwOfuQS4_UN"
+    udp: true
+  - name: "🇷🇴 296-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "46.28.67.55"
     port: 443
     uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
     udp: true
     tls: true
-    network: "tcp"
+    network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
+  - name: "🇷🇴 297-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "46.28.67.55"
     port: 443
     uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
     udp: true
     tls: true
-    network: "tcp"
+    network: "raw"
     servername: "www.cloudflare.com"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
-  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
-    type: "hysteria2"
-    server: "185.156.44.99"
+  - name: "🇷🇴 299-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "46.28.67.55"
     port: 443
-    password: "gf1"
-    sni: "css.rbxcdn.com"
-    skip-cert-verify: true
-  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
-    type: "hysteria2"
-    server: "185.156.44.99"
-    port: 443
-    password: "gf1"
-    sni: "whatsapp.com"
-    skip-cert-verify: true
-  - name: "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
-    type: "hysteria2"
-    server: "185.156.44.99"
-    port: 443
-    password: "gf1"
-    sni: "www.amazon.com"
-    skip-cert-verify: true
+    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
+      short-id: "d06d78e974491b6e"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -938,17 +945,23 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
+      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-154.46.31.118:443"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-89.41.182.79:2443"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-5"
       - "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-      - "🇷🇴 327-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 328-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 329-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 330-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 REALITY|RO🇷🇴 | 46.28.67.55-443 | 170.51ms"
       - "🇷🇴 REALITY|RO🇷🇴 | 193.168.140.228-443 | 176.9ms"
       - "🇷🇴 REALITY|RO🇷🇴 | ro-xh02.tcp-reset-club.net-8443 | 392.65ms"
@@ -956,25 +969,20 @@ proxy-groups:
       - "🇷🇴 RO🇷🇴 | cdn4.velmoradigital.store-2443 | 192.88ms"
       - "🇷🇴 REALITY|RO🇷🇴 | 103.244.144.93-8443 | 188.5ms"
       - "🇷🇴 RO🇷🇴+|+82.152.132.211-8044+|+187.85ms"
-      - "🇷🇴 🇷🇴 Bucharest, B, Romania"
-      - "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 136ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
-      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
-      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020-1"
       - "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-85.120.252.86:443"
       - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-146.70.254.238:1080"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
+      - "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
+      - "🇷🇴 🇷🇴 Bucharest, B, Romania"
+      - "🇷🇴 🇷🇴 Bucharest, B, Romania-1"
       - "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
+      - "🇷🇴 296-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 297-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 299-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -983,17 +991,23 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
+      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-154.46.31.118:443"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-89.41.182.79:2443"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-5"
       - "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-      - "🇷🇴 327-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 328-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 329-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 330-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 REALITY|RO🇷🇴 | 46.28.67.55-443 | 170.51ms"
       - "🇷🇴 REALITY|RO🇷🇴 | 193.168.140.228-443 | 176.9ms"
       - "🇷🇴 REALITY|RO🇷🇴 | ro-xh02.tcp-reset-club.net-8443 | 392.65ms"
@@ -1001,25 +1015,20 @@ proxy-groups:
       - "🇷🇴 RO🇷🇴 | cdn4.velmoradigital.store-2443 | 192.88ms"
       - "🇷🇴 REALITY|RO🇷🇴 | 103.244.144.93-8443 | 188.5ms"
       - "🇷🇴 RO🇷🇴+|+82.152.132.211-8044+|+187.85ms"
-      - "🇷🇴 🇷🇴 Bucharest, B, Romania"
-      - "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 136ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
-      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
-      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020-1"
       - "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-85.120.252.86:443"
       - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-146.70.254.238:1080"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
+      - "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
+      - "🇷🇴 🇷🇴 Bucharest, B, Romania"
+      - "🇷🇴 🇷🇴 Bucharest, B, Romania-1"
       - "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
+      - "🇷🇴 296-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 297-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 299-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1029,17 +1038,23 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
+      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-154.46.31.118:443"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
       - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-89.41.182.79:2443"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-5"
       - "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-      - "🇷🇴 327-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 328-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 329-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-      - "🇷🇴 330-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 REALITY|RO🇷🇴 | 46.28.67.55-443 | 170.51ms"
       - "🇷🇴 REALITY|RO🇷🇴 | 193.168.140.228-443 | 176.9ms"
       - "🇷🇴 REALITY|RO🇷🇴 | ro-xh02.tcp-reset-club.net-8443 | 392.65ms"
@@ -1047,25 +1062,20 @@ proxy-groups:
       - "🇷🇴 RO🇷🇴 | cdn4.velmoradigital.store-2443 | 192.88ms"
       - "🇷🇴 REALITY|RO🇷🇴 | 103.244.144.93-8443 | 188.5ms"
       - "🇷🇴 RO🇷🇴+|+82.152.132.211-8044+|+187.85ms"
-      - "🇷🇴 🇷🇴 Bucharest, B, Romania"
-      - "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 136ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
-      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
-      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-TCP-NA 🇷🇴 RO-82.152.132.211:8020-1"
       - "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-85.120.252.86:443"
       - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-146.70.254.238:1080"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
+      - "🇷🇴 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 135ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 141ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 138ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 139ms"
+      - "🇷🇴 🇷🇴 Bucharest, B, Romania"
+      - "🇷🇴 🇷🇴 Bucharest, B, Romania-1"
       - "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-1"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-2"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-3"
-      - "🇷🇴 @v2FreeHub | Romania 🇷🇴-4"
+      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 137ms"
+      - "🇷🇴 296-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 297-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 299-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
