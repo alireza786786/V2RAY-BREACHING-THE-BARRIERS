@@ -527,18 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
-    type: "vless"
-    server: "151.101.65.55"
-    port: 80
-    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/containers/fi"
-      headers:
-        Host: "lexeu.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.238:443"
     type: "vless"
     server: "146.75.57.238"
@@ -551,14 +539,19 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
-  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
-    type: "vless"
-    server: "151.101.2.219"
-    port: 80
-    uuid: "c9f2daad-32f7-4511-9d8d-7243f2101f6c"
+  - name: "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
+    type: "trojan"
+    server: "151.101.56.6"
+    port: 443
+    password: "MiTiVPN"
     udp: true
-    tls: false
-    network: "xhttp"
+    tls: true
+    network: "ws"
+    servername: "ssl.fastly.com"
+    ws-opts:
+      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
+      headers:
+        Host: "mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.129.192:443"
     type: "vless"
     server: "199.232.129.192"
@@ -585,11 +578,11 @@ proxies:
     type: "vless"
     server: "146.75.59.186"
     port: 443
-    uuid: "153900df-5824-4b55-98c4-418c5baea523"
+    uuid: "97e0ea78-67ae-4984-8a14-a7d1a51e58de"
     udp: true
     tls: true
     network: "ws"
-    servername: "firefox.com"
+    servername: "cdn.akamai.steamstatic.com"
     ws-opts:
       headers:
         Host: "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
@@ -597,19 +590,31 @@ proxies:
     type: "vless"
     server: "151.101.66.133"
     port: 443
-    uuid: "3ae5e5e9-44be-4acd-b22b-f9e5ae69a0fc"
+    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
     udp: true
     tls: true
     network: "ws"
-    servername: "live.wkrq.com"
-    client-fingerprint: "firefox"
+    servername: "live.skornorth.com"
+    client-fingerprint: "chrome"
     alpn:
       - "h2"
       - "http/1.1"
     ws-opts:
-      path: "/@custom_config?ed=2560"
+      path: "/@custom_config?ed=2048"
       headers:
-        Host: "downloadlynet.ir."
+        Host: "easy4all.com"
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
+    type: "trojan"
+    server: "167.82.64.120"
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "firefox.com"
+    ws-opts:
+      headers:
+        Host: "mitivpn--mitivpn.ac.ir"
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.239.239:443"
     type: "vless"
     server: "199.232.239.239"
@@ -640,7 +645,7 @@ proxies:
     type: "vless"
     server: "199.232.22.214"
     port: 443
-    uuid: "04f4af27-af47-4f97-9eb0-17a46df671e6"
+    uuid: "517c786d-84cd-4401-b638-d3c63c739a2b"
     udp: true
     tls: true
     network: "ws"
@@ -648,7 +653,63 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-        Host: "fraboijji.global.ssl.fastly.net."
+        Host: "ukoijji.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
+    type: "trojan"
+    server: "167.82.76.7"
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "ssl.fastly.com"
+    ws-opts:
+      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
+      headers:
+        Host: "mitivpn---ss--s---mitivpn-33.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
+    type: "trojan"
+    server: "199.232.249.131"
+    port: 443
+    password: "SiFvGI5bX01GGtGOJ2_nxA"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
+      headers:
+        Host: "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
+    type: "vless"
+    server: "151.101.66.133"
+    port: 443
+    uuid: "3ae5e5e9-44be-4acd-b22b-f9e5ae69a0fc"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "live.wkrq.com"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/@custom_config?ed=2560"
+      headers:
+        Host: "downloadlynet.ir."
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
+    type: "trojan"
+    server: "167.82.79.164"
+    port: 443
+    password: "MiTiVPN"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "ssl.fastly.com"
+    ws-opts:
+      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e1i@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
+      headers:
+        Host: "mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.228:443"
     type: "vless"
     server: "151.101.2.228"
@@ -676,19 +737,35 @@ proxies:
     network: "xhttp"
     servername: "cdn.akamai.steamstatic.com"
     client-fingerprint: "firefox"
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
+    type: "trojan"
+    server: "146.75.57.238"
+    port: 443
+    password: "mitivpn"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "google.com"
+    ws-opts:
+      path: "/ mehrosaboran"
+      headers:
+        Host: "mitivpn-s1.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443"
     type: "vless"
     server: "151.101.129.242"
     port: 443
-    uuid: "1b3837df-41d5-4740-8a36-467ea03adfc3"
+    uuid: "a3108d14-1f45-4f82-bb36-e2c41bdab527"
     udp: true
     tls: true
     network: "ws"
-    servername: "adheres-scruple.quick-cdn.net"
+    servername: "grimness-backlogs.cdn-content.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
     ws-opts:
       path: "/ws"
       headers:
-        Host: "adheres-scruple.quick-cdn.net"
+        Host: "grimness-backlogs.cdn-content.com"
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.236.87:443"
     type: "vless"
     server: "199.232.236.87"
@@ -705,6 +782,19 @@ proxies:
       path: "/"
       headers:
         Host: "Appxdn.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
+    type: "trojan"
+    server: "167.82.76.7"
+    port: 443
+    password: "MiTIVPN"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "ssl.fastly.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net"
   - name: "🇬🇧 🔒 VL-WS-TLS 🇬🇧 GB-151.101.56.6:443"
     type: "vless"
     server: "151.101.56.6"
@@ -745,19 +835,19 @@ proxies:
     type: "vless"
     server: "151.101.2.133"
     port: 443
-    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
+    uuid: "3ae5e5e9-44be-4acd-b22b-f9e5ae69a0fc"
     udp: true
     tls: true
     network: "ws"
-    servername: "live.skornorth.com"
-    client-fingerprint: "chrome"
+    servername: "live.wkrq.com"
+    client-fingerprint: "firefox"
     alpn:
       - "h2"
       - "http/1.1"
     ws-opts:
-      path: "/@custom_config?ed=2048"
+      path: "/@custom_config?ed=2560"
       headers:
-        Host: "easy4all.com"
+        Host: "downloadlynet.ir."
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.237.79:443"
     type: "vless"
     server: "199.232.237.79"
@@ -774,6 +864,19 @@ proxies:
       path: "/"
       headers:
         Host: "de-mohamad.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
+    type: "trojan"
+    server: "151.101.38.6"
+    port: 443
+    password: "mitivpn"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.firefox.com"
+    ws-opts:
+      path: "/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP"
+      headers:
+        Host: "mitivpn--s3.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.228:443"
     type: "vless"
     server: "151.101.66.228"
@@ -795,7 +898,7 @@ proxies:
     type: "vless"
     server: "167.82.67.98"
     port: 443
-    uuid: "04f4af27-af47-4f97-9eb0-17a46df671e6"
+    uuid: "517c786d-84cd-4401-b638-d3c63c739a2b"
     udp: true
     tls: true
     network: "ws"
@@ -803,7 +906,7 @@ proxies:
     ws-opts:
       path: "/"
       headers:
-        Host: "fraboijji.global.ssl.fastly.net."
+        Host: "ukoijji.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.101.119:443"
     type: "vless"
     server: "167.82.101.119"
@@ -816,642 +919,6 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
-    type: "vless"
-    server: "199.232.78.160"
-    port: 443
-    uuid: "64ce5faf-427b-4dd1-926c-6b7ced6b8c38"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
-    type: "vless"
-    server: "151.101.130.133"
-    port: 443
-    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "live.skornorth.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    ws-opts:
-      path: "/@custom_config?ed=2048"
-      headers:
-        Host: "easy4all.com"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
-    type: "vless"
-    server: "167.82.64.47"
-    port: 443
-    uuid: "bad0b0df-f838-48a7-a86b-7d5f8b075952"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
-    type: "vless"
-    server: "146.75.57.111"
-    port: 443
-    uuid: "0632a4e7-d55a-4d17-a47b-9958b471be90"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
-    type: "vless"
-    server: "151.101.193.242"
-    port: 443
-    uuid: "1b3837df-41d5-4740-8a36-467ea03adfc3"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "adheres-scruple.quick-cdn.net"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "adheres-scruple.quick-cdn.net"
-  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
-    type: "vless"
-    server: "151.101.3.147"
-    port: 80
-    uuid: "24d49ddd-67c1-4821-b5b9-f12107366978"
-    udp: true
-    tls: false
-    network: "xhttp"
-  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
-    type: "vless"
-    server: "151.101.3.8"
-    port: 80
-    uuid: "6cb2562a-47c2-4a24-91f3-01a9e8c9f825"
-    udp: true
-    tls: false
-    network: "xhttp"
-  - name: "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.194.219:80"
-    type: "vless"
-    server: "151.101.194.219"
-    port: 80
-    uuid: "0058c215-ab1e-400c-a403-b5b2fda7e846"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "max-gb1.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
-    type: "vless"
-    server: "151.101.1.242"
-    port: 443
-    uuid: "1b3837df-41d5-4740-8a36-467ea03adfc3"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "adheres-scruple.quick-cdn.net"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "adheres-scruple.quick-cdn.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
-    type: "vless"
-    server: "151.101.65.242"
-    port: 443
-    uuid: "a3108d14-1f45-4f82-bb36-e2c41bdab527"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "grimness-backlogs.cdn-content.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "grimness-backlogs.cdn-content.com"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
-    type: "vless"
-    server: "199.232.78.150"
-    port: 443
-    uuid: "e849b553-fbbd-4ab9-990d-6483d01e2da1"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
-    type: "vless"
-    server: "167.82.101.251"
-    port: 443
-    uuid: "d27a232b-de94-4204-9bae-b0c243c6b93c"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "default.ssl.fastly.net"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "newip.global.ssl.fastly.neT."
-  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
-    type: "vless"
-    server: "151.101.129.55"
-    port: 80
-    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/containers/fi"
-      headers:
-        Host: "lexeu.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
-    type: "vless"
-    server: "199.232.202.159"
-    port: 80
-    uuid: "dca608f0-3365-4723-b132-1f4cf260684a"
-    udp: true
-    tls: false
-    network: "xhttp"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
-    type: "vless"
-    server: "167.82.79.164"
-    port: 443
-    uuid: "3ca21a1e-5ec3-4724-9890-8c28e22bdbb2"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "google.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h3"
-      - " h2"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
-    type: "vless"
-    server: "199.232.78.159"
-    port: 443
-    uuid: "153900df-5824-4b55-98c4-418c5baea523"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "firefox.com"
-    ws-opts:
-      headers:
-        Host: "copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
-    type: "vless"
-    server: "199.232.78.120"
-    port: 443
-    uuid: "921b248d-f094-4a59-a794-cdbab080c26a"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "finalnsdger.global.ssl.fastly.net."
-  - name: "🇬🇧 🔒 VL-WS-NA 🇬🇧 GB-151.101.56.7:80"
-    type: "vless"
-    server: "151.101.56.7"
-    port: 80
-    uuid: "66ea0b4c-8c39-4e8b-92f0-0a9065218d37"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "BankMelat.glObal.ssl.faStly.nEt."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
-    type: "vless"
-    server: "151.101.194.228"
-    port: 443
-    uuid: "9866995e-7225-4919-8de8-19a3f941c4d4"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "Zmaoz.Faculty.Ucdavis.Edu"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    ws-opts:
-      path: "/@custom_config?ed=2560"
-      headers:
-        Host: "downloadlynet.ir."
-  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
-    type: "vless"
-    server: "199.232.131.173"
-    port: 80
-    uuid: "af338e79-8259-4662-a0ff-db6df2414501"
-    udp: true
-    tls: false
-    network: "xhttp"
-  - name: "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.25.242:80"
-    type: "vless"
-    server: "151.101.25.242"
-    port: 80
-    uuid: "505997ba-cbdb-466e-a3ad-69c6a4553b38"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/containers/fi"
-      headers:
-        Host: "pizzabama.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
-    type: "vless"
-    server: "199.232.239.2"
-    port: 443
-    uuid: "f3ac6161-3592-43ed-82f2-daf9c97806aa"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "accounts.fastly.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h3"
-  - name: "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
-    type: "vless"
-    server: "146.75.119.82"
-    port: 80
-    uuid: "224e5498-7e60-4fdd-81fc-b499684ddfc4"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "rb24.ir"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
-    type: "vless"
-    server: "151.101.130.228"
-    port: 443
-    uuid: "9866995e-7225-4919-8de8-19a3f941c4d4"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "Zmaoz.Faculty.Ucdavis.Edu"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    ws-opts:
-      path: "/@custom_config?ed=2560"
-      headers:
-        Host: "downloadlynet.ir."
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
-    type: "vless"
-    server: "199.232.20.113"
-    port: 443
-    uuid: "3ca21a1e-5ec3-4724-9890-8c28e22bdbb2"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "google.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h3"
-      - "h2"
-  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
-    type: "vless"
-    server: "151.101.193.55"
-    port: 80
-    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/containers/fi"
-      headers:
-        Host: "lexeu.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
-    type: "vless"
-    server: "167.82.0.1"
-    port: 80
-    uuid: "0058c215-ab1e-400c-a403-b5b2fda7e846"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=2048"
-      headers:
-        Host: "max-gb1.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
-    type: "vless"
-    server: "199.232.78.199"
-    port: 443
-    uuid: "f74e0824-bb49-4b08-9b2f-3a6893e42d86"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.speedtest.net"
-    alpn:
-      - "h2"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "bhdldnhwdbrjdaj.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
-    type: "vless"
-    server: "151.101.66.219"
-    port: 80
-    uuid: "c9f2daad-32f7-4511-9d8d-7243f2101f6c"
-    udp: true
-    tls: false
-    network: "xhttp"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
-    type: "vless"
-    server: "199.232.9.254"
-    port: 443
-    uuid: "92630838-a2ed-40ea-ae4a-2a8f5e6956e1"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "speedtest.net"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
-    type: "vless"
-    server: "151.101.193.194"
-    port: 80
-    uuid: "76083baf-1fb7-44d0-b241-2d9af1191621"
-    udp: true
-    tls: false
-    network: "xhttp"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
-    type: "vless"
-    server: "151.101.194.133"
-    port: 443
-    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "live.skornorth.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    ws-opts:
-      path: "/@custom_config?ed=2048"
-      headers:
-        Host: "easy4all.com"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
-    type: "vless"
-    server: "146.75.56.210"
-    port: 443
-    uuid: "7684d613-0ae9-41d2-9a38-66752ae680b4"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "speedtest.net"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h3"
-      - "h2"
-      - "http/1.1"
-  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
-    type: "vless"
-    server: "151.101.69.253"
-    port: 443
-    uuid: "884f23e9-caab-4775-9ed9-6a3a9cae677f"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "accaunt.fastly.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h3"
-  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
-    type: "vless"
-    server: "151.101.1.55"
-    port: 80
-    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/containers/fi"
-      headers:
-        Host: "lexeu.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
-    type: "vless"
-    server: "199.232.249.131"
-    port: 443
-    uuid: "33751cb1-43ea-458c-8dc5-0b8993746bce"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/?Telegram—mtmvpn—mtmvpn—mtmvpn—mtmvpn"
-      headers:
-        Host: "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
-  - name: "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
-    type: "trojan"
-    server: "151.101.56.6"
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ssl.fastly.com"
-    ws-opts:
-      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
-      headers:
-        Host: "mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
-    type: "vless"
-    server: "146.75.59.186"
-    port: 443
-    uuid: "97e0ea78-67ae-4984-8a14-a7d1a51e58de"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      headers:
-        Host: "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
-    type: "vless"
-    server: "151.101.66.133"
-    port: 443
-    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "live.skornorth.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    ws-opts:
-      path: "/@custom_config?ed=2048"
-      headers:
-        Host: "easy4all.com"
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
-    type: "trojan"
-    server: "167.82.64.120"
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "firefox.com"
-    ws-opts:
-      headers:
-        Host: "mitivpn--mitivpn.ac.ir"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
-    type: "vless"
-    server: "199.232.22.214"
-    port: 443
-    uuid: "517c786d-84cd-4401-b638-d3c63c739a2b"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "ukoijji.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
-    type: "trojan"
-    server: "167.82.76.7"
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ssl.fastly.com"
-    ws-opts:
-      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
-      headers:
-        Host: "mitivpn---ss--s---mitivpn-33.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
-    type: "trojan"
-    server: "199.232.249.131"
-    port: 443
-    password: "SiFvGI5bX01GGtGOJ2_nxA"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
-      headers:
-        Host: "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
-    type: "trojan"
-    server: "167.82.79.164"
-    port: 443
-    password: "MiTiVPN"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ssl.fastly.com"
-    ws-opts:
-      path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e1i@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
-      headers:
-        Host: "mitivpn-mitivpn-mitivpn-bb-mitivpn-mitivpn--mitivpn.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
-    type: "trojan"
-    server: "146.75.57.238"
-    port: 443
-    password: "mitivpn"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "google.com"
-    ws-opts:
-      path: "/ mehrosaboran"
-      headers:
-        Host: "mitivpn-s1.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
-    type: "vless"
-    server: "151.101.129.242"
-    port: 443
-    uuid: "a3108d14-1f45-4f82-bb36-e2c41bdab527"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "grimness-backlogs.cdn-content.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "grimness-backlogs.cdn-content.com"
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
-    type: "trojan"
-    server: "167.82.76.7"
-    port: 443
-    password: "MiTIVPN"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ssl.fastly.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "mitivpn---ss--s---mitivpn-33e.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
-    type: "vless"
-    server: "151.101.2.133"
-    port: 443
-    uuid: "3ae5e5e9-44be-4acd-b22b-f9e5ae69a0fc"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "live.wkrq.com"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    ws-opts:
-      path: "/@custom_config?ed=2560"
-      headers:
-        Host: "downloadlynet.ir."
-  - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
-    type: "trojan"
-    server: "151.101.38.6"
-    port: 443
-    password: "mitivpn"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.firefox.com"
-    ws-opts:
-      path: "/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP"
-      headers:
-        Host: "mitivpn--s3.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
-    type: "vless"
-    server: "167.82.67.98"
-    port: 443
-    uuid: "517c786d-84cd-4401-b638-d3c63c739a2b"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "ukoijji.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.160:443"
     type: "vless"
     server: "199.232.78.160"
@@ -1464,7 +931,7 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
     type: "vless"
     server: "151.101.130.133"
     port: 443
@@ -1494,6 +961,18 @@ proxies:
       path: "/MTMVPN---MTMVPN---MTMVPN---MTMVPN---MTMVPN---MTMVPN---MTMVPN---MTMVPN"
       headers:
         Host: "mitivpn-mitivpn.ac.ir"
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
+    type: "vless"
+    server: "167.82.64.47"
+    port: 443
+    uuid: "bad0b0df-f838-48a7-a86b-7d5f8b075952"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
   - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.57.111:443"
     type: "vless"
     server: "146.75.57.111"
@@ -1506,6 +985,18 @@ proxies:
     ws-opts:
       headers:
         Host: "copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
+    type: "vless"
+    server: "146.75.59.186"
+    port: 443
+    uuid: "153900df-5824-4b55-98c4-418c5baea523"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "firefox.com"
+    ws-opts:
+      headers:
+        Host: "copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net."
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443"
     type: "trojan"
     server: "146.75.59.186"
@@ -1519,7 +1010,7 @@ proxies:
       path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
         Host: "looasaaaboijji.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
     type: "vless"
     server: "151.101.193.242"
     port: 443
@@ -1561,7 +1052,7 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "mitivpn---ss--s---mitivpn-3.global.ssl.fastly.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
     type: "vless"
     server: "151.101.1.242"
     port: 443
@@ -1589,7 +1080,7 @@ proxies:
     ws-opts:
       headers:
         Host: "mitivpn--mitivpn.ac.ir"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
     type: "vless"
     server: "151.101.65.242"
     port: 443
@@ -1602,7 +1093,83 @@ proxies:
       path: "/ws"
       headers:
         Host: "adheres-scruple.quick-cdn.net"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443-1"
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
+    type: "vless"
+    server: "199.232.78.150"
+    port: 443
+    uuid: "e849b553-fbbd-4ab9-990d-6483d01e2da1"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+    type: "vless"
+    server: "151.101.193.242"
+    port: 443
+    uuid: "1b3837df-41d5-4740-8a36-467ea03adfc3"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "adheres-scruple.quick-cdn.net"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "adheres-scruple.quick-cdn.net"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
+    type: "vless"
+    server: "167.82.101.251"
+    port: 443
+    uuid: "d27a232b-de94-4204-9bae-b0c243c6b93c"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "default.ssl.fastly.net"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "newip.global.ssl.fastly.neT."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
+    type: "vless"
+    server: "199.232.22.214"
+    port: 443
+    uuid: "04f4af27-af47-4f97-9eb0-17a46df671e6"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fraboijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
+    type: "vless"
+    server: "146.75.57.111"
+    port: 443
+    uuid: "0632a4e7-d55a-4d17-a47b-9958b471be90"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
+    type: "vless"
+    server: "167.82.79.164"
+    port: 443
+    uuid: "3ca21a1e-5ec3-4724-9890-8c28e22bdbb2"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "google.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - " h2"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
     type: "vless"
     server: "199.232.78.159"
     port: 443
@@ -1616,7 +1183,20 @@ proxies:
       path: "/"
       headers:
         Host: "finalnsdger.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443-1"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+    type: "vless"
+    server: "151.101.1.242"
+    port: 443
+    uuid: "1b3837df-41d5-4740-8a36-467ea03adfc3"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "adheres-scruple.quick-cdn.net"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "adheres-scruple.quick-cdn.net"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
     type: "vless"
     server: "199.232.78.120"
     port: 443
@@ -1629,6 +1209,23 @@ proxies:
       path: "/"
       headers:
         Host: "usaslioijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
+    type: "vless"
+    server: "151.101.2.133"
+    port: 443
+    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "live.skornorth.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/@custom_config?ed=2048"
+      headers:
+        Host: "easy4all.com"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
     type: "trojan"
     server: "151.101.110.219"
@@ -1642,6 +1239,74 @@ proxies:
       path: "/de"
       headers:
         Host: "3-mitivpn.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
+    type: "vless"
+    server: "151.101.194.228"
+    port: 443
+    uuid: "9866995e-7225-4919-8de8-19a3f941c4d4"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "Zmaoz.Faculty.Ucdavis.Edu"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/@custom_config?ed=2560"
+      headers:
+        Host: "downloadlynet.ir."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443-1"
+    type: "vless"
+    server: "199.232.78.159"
+    port: 443
+    uuid: "153900df-5824-4b55-98c4-418c5baea523"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "firefox.com"
+    ws-opts:
+      headers:
+        Host: "copy_az_channel_NUFiLTER_8i.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443-1"
+    type: "vless"
+    server: "199.232.78.120"
+    port: 443
+    uuid: "921b248d-f094-4a59-a794-cdbab080c26a"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "finalnsdger.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
+    type: "vless"
+    server: "199.232.239.2"
+    port: 443
+    uuid: "f3ac6161-3592-43ed-82f2-daf9c97806aa"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "accounts.fastly.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
+    type: "vless"
+    server: "199.232.78.160"
+    port: 443
+    uuid: "64ce5faf-427b-4dd1-926c-6b7ced6b8c38"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net."
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.67.98:443"
     type: "trojan"
     server: "167.82.67.98"
@@ -1655,6 +1320,36 @@ proxies:
       path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
         Host: "filasi554.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
+    type: "vless"
+    server: "151.101.130.228"
+    port: 443
+    uuid: "9866995e-7225-4919-8de8-19a3f941c4d4"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "Zmaoz.Faculty.Ucdavis.Edu"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/@custom_config?ed=2560"
+      headers:
+        Host: "downloadlynet.ir."
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
+    type: "vless"
+    server: "199.232.20.113"
+    port: 443
+    uuid: "3ca21a1e-5ec3-4724-9890-8c28e22bdbb2"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "google.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.96.58:443"
     type: "trojan"
     server: "167.82.96.58"
@@ -1681,6 +1376,19 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "mitivpn---ss--s---mitivpn-2.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
+    type: "vless"
+    server: "151.101.129.242"
+    port: 443
+    uuid: "1b3837df-41d5-4740-8a36-467ea03adfc3"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "adheres-scruple.quick-cdn.net"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "adheres-scruple.quick-cdn.net"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.159:443"
     type: "trojan"
     server: "199.232.78.159"
@@ -1694,6 +1402,21 @@ proxies:
       path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
         Host: "copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
+    type: "vless"
+    server: "199.232.78.199"
+    port: 443
+    uuid: "f74e0824-bb49-4b08-9b2f-3a6893e42d86"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.speedtest.net"
+    alpn:
+      - "h2"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bhdldnhwdbrjdaj.global.ssl.fastly.net"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.111:443"
     type: "trojan"
     server: "146.75.57.111"
@@ -1706,7 +1429,19 @@ proxies:
     ws-opts:
       headers:
         Host: "mitivpn--mitivpn.ac.ir"
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
+    type: "vless"
+    server: "199.232.9.254"
+    port: 443
+    uuid: "92630838-a2ed-40ea-ae4a-2a8f5e6956e1"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "speedtest.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
     type: "vless"
     server: "151.101.194.133"
     port: 443
@@ -1723,6 +1458,22 @@ proxies:
       path: "/@custom_config?ed=2560"
       headers:
         Host: "downloadlynet.ir."
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
+    type: "vless"
+    server: "151.101.65.242"
+    port: 443
+    uuid: "a3108d14-1f45-4f82-bb36-e2c41bdab527"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "grimness-backlogs.cdn-content.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "grimness-backlogs.cdn-content.com"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
     type: "trojan"
     server: "167.82.101.75"
@@ -1736,6 +1487,23 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLS4s---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "mitivpn-ss-mitivpn---mitivpn--mitivpn.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
+    type: "vless"
+    server: "151.101.194.133"
+    port: 443
+    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "live.skornorth.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/@custom_config?ed=2048"
+      headers:
+        Host: "easy4all.com"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
     type: "trojan"
     server: "146.75.59.186"
@@ -1762,7 +1530,7 @@ proxies:
       path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
         Host: "filasi554.global.ssl.fastly.net."
-  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-2"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
     type: "vless"
     server: "167.82.67.98"
     port: 443
@@ -1777,6 +1545,33 @@ proxies:
     ws-opts:
       headers:
         Host: "looyonesaboijji.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-2"
+    type: "vless"
+    server: "167.82.67.98"
+    port: 443
+    uuid: "04f4af27-af47-4f97-9eb0-17a46df671e6"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fraboijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
+    type: "vless"
+    server: "146.75.56.210"
+    port: 443
+    uuid: "7684d613-0ae9-41d2-9a38-66752ae680b4"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "speedtest.net"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.46:443"
     type: "trojan"
     server: "167.82.64.46"
@@ -1790,6 +1585,18 @@ proxies:
       path: "/?DailyConfigs--DailyConfigs--DailyConfigs?ed=2048"
       headers:
         Host: "mitivpn-mitivpn.ac.ir"
+  - name: "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
+    type: "vless"
+    server: "151.101.69.253"
+    port: 443
+    uuid: "884f23e9-caab-4775-9ed9-6a3a9cae677f"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "accaunt.fastly.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.7:443"
     type: "trojan"
     server: "146.75.57.7"
@@ -1803,6 +1610,19 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "MiTiVPN-1-mitivpn.ac.ir"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
+    type: "vless"
+    server: "199.232.249.131"
+    port: 443
+    uuid: "33751cb1-43ea-458c-8dc5-0b8993746bce"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/?Telegram—mtmvpn—mtmvpn—mtmvpn—mtmvpn"
+      headers:
+        Host: "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
   - name: "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.7:443"
     type: "trojan"
     server: "167.82.64.7"
@@ -1816,6 +1636,33 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "MiTiVPN-1-mitivpn.ac.ir"
+  - name: "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+    type: "vless"
+    server: "151.101.130.133"
+    port: 443
+    uuid: "11a943c5-67a5-4b46-b124-e8274cb9ef6e"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "live.skornorth.com"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/@custom_config?ed=2048"
+      headers:
+        Host: "easy4all.com"
+  - name: "🇺🇸 104-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "167.82.64.7"
+    port: 443
+    uuid: "XpnTeam-6"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "chrome"
   - name: "🇺🇸 US🇺🇸 | www.firefox.com-443 | 3.49ms"
     type: "vless"
     server: "199.232.20.113"
@@ -2708,6 +2555,18 @@ proxies:
     tls: true
     network: "tcp"
     servername: "firefox.com"
+  - name: "🇬🇧 US🇺🇸 | BankMelat.glObal.ssl.faStly.nEt.-80 | 7.79ms"
+    type: "vless"
+    server: "151.101.56.7"
+    port: 80
+    uuid: "66ea0b4c-8c39-4e8b-92f0-0a9065218d37"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "BankMelat.glObal.ssl.faStly.nEt."
   - name: "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.44ms"
     type: "vless"
     server: "199.232.78.160"
@@ -2887,6 +2746,18 @@ proxies:
       path: "/"
       headers:
         Host: "ukoijji.global.ssl.fastly.net"
+  - name: "🇺🇸 US🇺🇸 | pizzabama.global.ssl.fastly.net-80 | 16.35ms"
+    type: "vless"
+    server: "151.101.25.242"
+    port: 80
+    uuid: "505997ba-cbdb-466e-a3ad-69c6a4553b38"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/containers/fi"
+      headers:
+        Host: "pizzabama.global.ssl.fastly.net"
   - name: "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.5ms-1"
     type: "vless"
     server: "167.82.76.31"
@@ -3151,6 +3022,18 @@ proxies:
   - name: "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.47ms"
     type: "vless"
     server: "167.82.0.1"
+    port: 80
+    uuid: "0058c215-ab1e-400c-a403-b5b2fda7e846"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "max-gb1.global.ssl.fastly.net"
+  - name: "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 5.29ms"
+    type: "vless"
+    server: "151.101.194.219"
     port: 80
     uuid: "0058c215-ab1e-400c-a403-b5b2fda7e846"
     udp: true
@@ -3617,148 +3500,6 @@ proxies:
       path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
         Host: "filasi554.global.ssl.fastly.net."
-  - name: "🇺🇸 🇬🇧 | @WhiteDNS | GB56|3.5MB/s|DNSOK|GPT⁺-GB"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "ukoijji.global.ssl.fastly.net"
-  - name: "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "ukoijji.global.ssl.fastly.net"
-  - name: "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "finalnsdger.global.ssl.fastly.net."
-  - name: "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "ios"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "netherji.global.ssl.fastly.net."
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "f62b776f-b6c7-48e4-a56f-f10908a9e326"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "community.fastly.steamstatic.com"
-    ws-opts:
-      headers:
-        Host: "looabgermanyoijji.global.ssl.fastly.net"
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
-    type: "vless"
-    server: "199.232.78.159"
-    port: 443
-    uuid: "921b248d-f094-4a59-a794-cdbab080c26a"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "community.fastly.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "canoijji.global.ssl.fastly.net."
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    client-fingerprint: "ios"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "looabomrhesamijji.global.ssl.fastly.net."
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "fraboijji.global.ssl.fastly.net."
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "cdn.akamai.steamstatic.com"
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "kabibe594.global.ssl.fastly.net."
-  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
-    type: "vless"
-    server: "ipfast.kingmna.com"
-    port: 443
-    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "cdn.akamai.steamstatic.com"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "nazunidi375.global.ssl.fastly.net."
   - name: "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms"
     type: "trojan"
     server: "199.232.78.160"
@@ -3863,6 +3604,47 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e1i@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "mitivpn---ss--s---mitivpn-4.global.ssl.fastly.net"
+  - name: "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ukoijji.global.ssl.fastly.net"
+  - name: "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "finalnsdger.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "ios"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "netherji.global.ssl.fastly.net."
   - name: "🇺🇸 🆔capoit 🔒 TR-WS-N/A ❔ XX 41ms"
     type: "trojan"
     server: "ipfast.kingmna.com"
@@ -3876,16 +3658,299 @@ proxies:
       path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
       headers:
         Host: "copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net."
-  - name: "🇺🇸 103-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
     type: "vless"
-    server: "167.82.64.7"
+    server: "ipfast.kingmna.com"
     port: 443
-    uuid: "XpnTeam-6"
+    uuid: "f62b776f-b6c7-48e4-a56f-f10908a9e326"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "community.fastly.steamstatic.com"
+    ws-opts:
+      headers:
+        Host: "looabgermanyoijji.global.ssl.fastly.net"
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
+    type: "vless"
+    server: "199.232.78.159"
+    port: 443
+    uuid: "921b248d-f094-4a59-a794-cdbab080c26a"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "community.fastly.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "canoijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    client-fingerprint: "ios"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "looabomrhesamijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "fraboijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
     udp: true
     tls: true
     network: "xhttp"
     servername: "cdn.akamai.steamstatic.com"
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "kabibe594.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "nazunidi375.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms-1"
+    type: "vless"
+    server: "ipfast.kingmna.com"
+    port: 443
+    uuid: "0b7f8d97-44ed-403b-a8f6-39f49a6160ed"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
     client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "ukoijji.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
+    type: "vless"
+    server: "151.101.193.55"
+    port: 80
+    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/containers/fi"
+      headers:
+        Host: "lexeu.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
+    type: "vless"
+    server: "151.101.129.55"
+    port: 80
+    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/containers/fi"
+      headers:
+        Host: "lexeu.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
+    type: "vless"
+    server: "151.101.65.55"
+    port: 80
+    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/containers/fi"
+      headers:
+        Host: "lexeu.global.ssl.fastly.net"
+  - name: "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
+    type: "vless"
+    server: "151.101.66.219"
+    port: 80
+    uuid: "c9f2daad-32f7-4511-9d8d-7243f2101f6c"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
+    type: "vless"
+    server: "151.101.1.55"
+    port: 80
+    uuid: "20df8c30-c07a-494e-b83d-4af21ee57788"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/containers/fi"
+      headers:
+        Host: "lexeu.global.ssl.fastly.net"
+  - name: "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
+    type: "vless"
+    server: "146.75.119.82"
+    port: 80
+    uuid: "224e5498-7e60-4fdd-81fc-b499684ddfc4"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "rb24.ir"
+  - name: "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
+    type: "vless"
+    server: "167.82.0.1"
+    port: 80
+    uuid: "0058c215-ab1e-400c-a403-b5b2fda7e846"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/?TELEGRAM-MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI_MARAMBASHI?ed=2048"
+      headers:
+        Host: "max-gb1.global.ssl.fastly.net"
+  - name: "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』"
+    type: "trojan"
+    server: "ipfast.kingmna.com"
+    port: 443
+    password: "eCTnqSNIWC46M5Nop8tLIg"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
+      headers:
+        Host: "loosnsj5aboijji.global.ssl.fastly.net"
+  - name: "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-1"
+    type: "trojan"
+    server: "ipfast.kingmna.com"
+    port: 443
+    password: "eCTnqSNIWC46M5Nop8tLIg"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
+      headers:
+        Host: "looazzboijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-2"
+    type: "trojan"
+    server: "ipfast.kingmna.com"
+    port: 443
+    password: "eCTnqSNIWC46M5Nop8tLIg"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
+      headers:
+        Host: "looasaaa2boijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-3"
+    type: "trojan"
+    server: "ipfast.kingmna.com"
+    port: 443
+    password: "eCTnqSNIWC46M5Nop8tLIg"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
+      headers:
+        Host: "looasaaaboijji.global.ssl.fastly.net."
+  - name: "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-4"
+    type: "trojan"
+    server: "ipfast.kingmna.com"
+    port: 443
+    password: "eCTnqSNIWC46M5Nop8tLIg"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
+      headers:
+        Host: "looaboi4jji.global.ssl.fastly.net."
+  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+    type: "vless"
+    server: "151.101.2.219"
+    port: 80
+    uuid: "c9f2daad-32f7-4511-9d8d-7243f2101f6c"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
+    type: "vless"
+    server: "151.101.3.147"
+    port: 80
+    uuid: "24d49ddd-67c1-4821-b5b9-f12107366978"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
+    type: "vless"
+    server: "151.101.3.8"
+    port: 80
+    uuid: "6cb2562a-47c2-4a24-91f3-01a9e8c9f825"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
+    type: "vless"
+    server: "199.232.202.159"
+    port: 80
+    uuid: "dca608f0-3365-4723-b132-1f4cf260684a"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
+    type: "vless"
+    server: "199.232.131.173"
+    port: 80
+    uuid: "af338e79-8259-4662-a0ff-db6df2414501"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
+    type: "vless"
+    server: "151.101.193.194"
+    port: 80
+    uuid: "76083baf-1fb7-44d0-b241-2d9af1191621"
+    udp: true
+    tls: false
+    network: "xhttp"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -3900,105 +3965,90 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.238:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+      - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.129.192:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.36.235:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.239.239:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.0.1:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.228:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.120:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.236.87:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
       - "🇬🇧 🔒 VL-WS-TLS 🇬🇧 GB-151.101.56.6:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.36.88:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.76.31:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.237.79:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.228:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.101.119:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.194.219:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
-      - "🇬🇧 🔒 VL-WS-NA 🇬🇧 GB-151.101.56.7:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.25.242:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
-      - "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
-      - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.160:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.160:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.57.111:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.20:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.27:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.120:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443-1"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.67.98:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.96.58:443"
       - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.159:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.111:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.22.214:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-2"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.46:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+      - "🇺🇸 104-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
       - "🇺🇸 US🇺🇸 | www.firefox.com-443 | 3.49ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.64ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 46.7ms"
@@ -4070,6 +4120,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 45.92ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.7ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.83ms"
+      - "🇬🇧 US🇺🇸 | BankMelat.glObal.ssl.faStly.nEt.-80 | 7.79ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.44ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 44.68ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 45.29ms"
@@ -4084,6 +4135,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 7.58ms"
       - "🇺🇸 US🇺🇸 | live.skornorth.com-80 | 38.6ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 46.73ms"
+      - "🇺🇸 US🇺🇸 | pizzabama.global.ssl.fastly.net-80 | 16.35ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.5ms-1"
       - "🇺🇸 US🇺🇸 | speedtest.net-443 | 1.71ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 7.27ms"
@@ -4105,6 +4157,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 49.37ms"
       - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 8.17ms"
       - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.47ms"
+      - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 5.29ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 69.08ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 4.06ms"
       - "🇺🇸 US🇺🇸 | play.google.com-443 | 3.15ms"
@@ -4141,17 +4194,6 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 42.73ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.49ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.58ms"
-      - "🇺🇸 🇬🇧 | @WhiteDNS | GB56|3.5MB/s|DNSOK|GPT⁺-GB"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms"
       - "🇬🇧 🆔configfa 🔒 TR-WS-N/A ❔ XX 108ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A 🇺🇸 US 2ms"
@@ -4160,8 +4202,36 @@ proxy-groups:
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms-1"
       - "🇬🇧 🆔configfa 🔒 TR-WS-N/A ❔ XX 104ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 3ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
       - "🇺🇸 🆔capoit 🔒 TR-WS-N/A ❔ XX 41ms"
-      - "🇺🇸 103-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms-1"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
+      - "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
+      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-1"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-2"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-3"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-4"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -4170,105 +4240,90 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.238:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+      - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.129.192:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.36.235:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.239.239:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.0.1:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.228:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.120:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.236.87:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
       - "🇬🇧 🔒 VL-WS-TLS 🇬🇧 GB-151.101.56.6:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.36.88:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.76.31:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.237.79:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.228:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.101.119:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.194.219:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
-      - "🇬🇧 🔒 VL-WS-NA 🇬🇧 GB-151.101.56.7:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.25.242:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
-      - "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
-      - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.160:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.160:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.57.111:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.20:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.27:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.120:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443-1"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.67.98:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.96.58:443"
       - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.159:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.111:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.22.214:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-2"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.46:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+      - "🇺🇸 104-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
       - "🇺🇸 US🇺🇸 | www.firefox.com-443 | 3.49ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.64ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 46.7ms"
@@ -4340,6 +4395,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 45.92ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.7ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.83ms"
+      - "🇬🇧 US🇺🇸 | BankMelat.glObal.ssl.faStly.nEt.-80 | 7.79ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.44ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 44.68ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 45.29ms"
@@ -4354,6 +4410,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 7.58ms"
       - "🇺🇸 US🇺🇸 | live.skornorth.com-80 | 38.6ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 46.73ms"
+      - "🇺🇸 US🇺🇸 | pizzabama.global.ssl.fastly.net-80 | 16.35ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.5ms-1"
       - "🇺🇸 US🇺🇸 | speedtest.net-443 | 1.71ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 7.27ms"
@@ -4375,6 +4432,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 49.37ms"
       - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 8.17ms"
       - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.47ms"
+      - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 5.29ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 69.08ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 4.06ms"
       - "🇺🇸 US🇺🇸 | play.google.com-443 | 3.15ms"
@@ -4411,17 +4469,6 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 42.73ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.49ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.58ms"
-      - "🇺🇸 🇬🇧 | @WhiteDNS | GB56|3.5MB/s|DNSOK|GPT⁺-GB"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms"
       - "🇬🇧 🆔configfa 🔒 TR-WS-N/A ❔ XX 108ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A 🇺🇸 US 2ms"
@@ -4430,8 +4477,36 @@ proxy-groups:
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms-1"
       - "🇬🇧 🆔configfa 🔒 TR-WS-N/A ❔ XX 104ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 3ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
       - "🇺🇸 🆔capoit 🔒 TR-WS-N/A ❔ XX 41ms"
-      - "🇺🇸 103-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms-1"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
+      - "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
+      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-1"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-2"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-3"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-4"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -4441,105 +4516,90 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.238:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+      - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.129.192:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.36.235:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.239.239:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.0.1:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.228:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.120:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.236.87:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
       - "🇬🇧 🔒 VL-WS-TLS 🇬🇧 GB-151.101.56.6:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.36.88:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.76.31:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.237.79:443"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.228:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.101.119:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.194.219:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
-      - "🇬🇧 🔒 VL-WS-NA 🇬🇧 GB-151.101.56.7:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-151.101.25.242:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
-      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
-      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
-      - "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
-      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
-      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
-      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
-      - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.6:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.66.133:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.120:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.249.131:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.79.164:443"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.238:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.7:443-1"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.38.6:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
       - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.160:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.160:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.64.47:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.57.111:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.20:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.76.27:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.120:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.78.150:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.193.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.101.251:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.22.214:443-1"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.57.111:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-167.82.79.164:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.1.242:443-1"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.2.133:443-1"
+      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.228:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.159:443-1"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.120:443-1"
-      - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-151.101.110.219:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.239.2:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.160:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.67.98:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.228:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.20.113:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.96.58:443"
       - "🇬🇧 🔒 TR-WS-TLS 🇬🇧 GB-151.101.56.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.129.242:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.78.159:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.78.199:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.111:443"
-      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-199.232.9.254:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.65.242:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.194.133:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.59.186:443-1"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-199.232.22.214:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-1"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-167.82.67.98:443-2"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-146.75.56.210:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.46:443"
+      - "🇺🇸 🔒 VL-XHTTP-TLS 🇺🇸 US-151.101.69.253:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-146.75.57.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-199.232.249.131:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.64.7:443"
+      - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-151.101.130.133:443-1"
+      - "🇺🇸 104-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
       - "🇺🇸 US🇺🇸 | www.firefox.com-443 | 3.49ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.64ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 46.7ms"
@@ -4611,6 +4671,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 45.92ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.7ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.83ms"
+      - "🇬🇧 US🇺🇸 | BankMelat.glObal.ssl.faStly.nEt.-80 | 7.79ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 87.44ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 44.68ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 45.29ms"
@@ -4625,6 +4686,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 7.58ms"
       - "🇺🇸 US🇺🇸 | live.skornorth.com-80 | 38.6ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 46.73ms"
+      - "🇺🇸 US🇺🇸 | pizzabama.global.ssl.fastly.net-80 | 16.35ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.5ms-1"
       - "🇺🇸 US🇺🇸 | speedtest.net-443 | 1.71ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 7.27ms"
@@ -4646,6 +4708,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 49.37ms"
       - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 8.17ms"
       - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.47ms"
+      - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 5.29ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 69.08ms"
       - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 4.06ms"
       - "🇺🇸 US🇺🇸 | play.google.com-443 | 3.15ms"
@@ -4682,17 +4745,6 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 42.73ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.49ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 3.58ms"
-      - "🇺🇸 🇬🇧 | @WhiteDNS | GB56|3.5MB/s|DNSOK|GPT⁺-GB"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
-      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
-      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms"
       - "🇬🇧 🆔configfa 🔒 TR-WS-N/A ❔ XX 108ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A 🇺🇸 US 2ms"
@@ -4701,8 +4753,36 @@ proxy-groups:
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 2ms-1"
       - "🇬🇧 🆔configfa 🔒 TR-WS-N/A ❔ XX 104ms"
       - "🇺🇸 🆔configfa 🔒 TR-WS-N/A ❔ XX 3ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 43ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 9ms"
+      - "🇺🇸 🆔capoit 🔒 VL-WS-N/A ❔ XX 13ms"
       - "🇺🇸 🆔capoit 🔒 TR-WS-N/A ❔ XX 41ms"
-      - "🇺🇸 103-🇫🇷 FR xhttp-tls ✂️@GheychiAmoozesh"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 10ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 2ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 31ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 20ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-XHTTP-N/A ❔ XX 4ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 5ms"
+      - "🇺🇸 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 4ms-1"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.193.55:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.129.55:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.65.55:80"
+      - "🇺🇸 🔒 VL-XHTTP-NA 🇺🇸 US-151.101.66.219:80"
+      - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-151.101.1.55:80"
+      - "🇩🇪 🔒 VL-WS-NA 🇩🇪 DE-146.75.119.82:80"
+      - "🇺🇸 🔒 VL-WS-NONE 🇺🇸 US-167.82.0.1:80"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-1"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-2"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-3"
+      - "🇺🇸 🆔️ | @Eag1e_YT『🇺🇸』-4"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.2.219:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.147:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.3.8:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.202.159:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-199.232.131.173:80"
+      - "🇺🇸 🔒 VL-XHTTP-NONE 🇺🇸 US-151.101.193.194:80"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

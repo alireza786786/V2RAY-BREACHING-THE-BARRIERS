@@ -527,6 +527,15 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇷🇸 🔒 TR-TCP-TLS 🇷🇸 RS-38.180.101.235:5443"
+    type: "trojan"
+    server: "38.180.101.235"
+    port: 5443
+    password: "X00HagvwL8gQXNDAnsxsN8dv1_VdneEo"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "rs.nebulaguard.org"
   - name: "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
     type: "vless"
     server: "185.105.108.92"
@@ -541,30 +550,6 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
-    type: "vless"
-    server: "178.253.233.142"
-    port: 8080
-    uuid: "3e8ff735-35cc-4da7-a777-26e667b49b71"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇸 🔒 TR-TCP-TLS 🇷🇸 RS-38.180.101.235:5443"
-    type: "trojan"
-    server: "38.180.101.235"
-    port: 5443
-    password: "X00HagvwL8gQXNDAnsxsN8dv1_VdneEo"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "rs.nebulaguard.org"
-  - name: "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
-    type: "ss"
-    server: "146.70.221.238"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
   - name: "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.24:443"
     type: "vless"
     server: "150.40.126.24"
@@ -610,6 +595,21 @@ proxies:
       short-id: "35d05b666e2c6cdf"
     grpc-opts:
       grpc-service-name: "edge.v2.FeedService"
+  - name: "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
+    type: "vless"
+    server: "178.253.233.142"
+    port: 8080
+    uuid: "3e8ff735-35cc-4da7-a777-26e667b49b71"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
+    type: "ss"
+    server: "146.70.221.238"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "XF0klw7870vXn3uQIxe19Q"
+    udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -624,13 +624,13 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-      - "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
       - "🇷🇸 🔒 TR-TCP-TLS 🇷🇸 RS-38.180.101.235:5443"
-      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
+      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.24:443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
+      - "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
+      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -639,13 +639,13 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-      - "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
       - "🇷🇸 🔒 TR-TCP-TLS 🇷🇸 RS-38.180.101.235:5443"
-      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
+      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.24:443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
+      - "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
+      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -655,13 +655,13 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
-      - "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
       - "🇷🇸 🔒 TR-TCP-TLS 🇷🇸 RS-38.180.101.235:5443"
-      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
+      - "🇷🇸 🔒 VL-WS-TLS 🇷🇸 RS-185.105.108.92:8443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.24:443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.62:443"
       - "🇷🇸 🔒 VL-GRPC-RLT 🇷🇸 RS-150.40.126.21:443"
+      - "🇷🇸 🔒 VL-TCP-NONE 🇷🇸 RS-178.253.233.142:8080"
+      - "🇷🇸 🔒 SS-TCP-NA 🇷🇸 RS-146.70.221.238:1080"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

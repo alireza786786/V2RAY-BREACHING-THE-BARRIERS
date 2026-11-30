@@ -554,18 +554,34 @@ proxies:
       path: "/fdip"
       headers:
         Host: "snip.edgeoneai.cc.cd"
-  - name: "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
-    type: "vless"
-    server: "5.178.109.174"
-    port: 14430
-    uuid: "80de563a-cac8-40ea-8cb0-4cb082dd92f9"
+  - name: "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
+    type: "trojan"
+    server: "201.58.187.107"
+    port: 8228
+    password: "pHLdtRnEC5stYZvt9GqMyMYx215AskPW"
     udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "5.178.109.174"
+    tls: true
+    network: "grpc"
+    servername: "sw100.marshonet.store"
+    grpc-opts:
+      grpc-service-name: "trgrpc"
+  - name: "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
+    type: "vmess"
+    server: "62.93.166.184"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
+    type: "trojan"
+    server: "95.143.196.97"
+    port: 443
+    password: "FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "connect-se.mimowhat.online"
   - name: "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-89.22.224.146:43788"
     type: "vless"
     server: "89.22.224.146"
@@ -601,18 +617,6 @@ proxies:
     servername: "geo-se.cdnvideo.network"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-193.188.21.253:14430"
-    type: "vless"
-    server: "193.188.21.253"
-    port: 14430
-    uuid: "57f7772d-f5d6-4d8f-992d-5fa5e0d6da55"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "193.188.21.253"
   - name: "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.2:443"
     type: "vless"
     server: "143.246.199.2"
@@ -654,18 +658,6 @@ proxies:
       path: "/@Marisa_kristi"
       headers:
         Host: "ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev"
-  - name: "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
-    type: "vless"
-    server: "13.60.56.123"
-    port: 443
-    uuid: "cffa0e31-7cce-4541-8a2e-4e115873090b"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe"
-      headers:
-        Host: "sajed.kdns.fr"
   - name: "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-202.155.11.249:443"
     type: "vless"
     server: "202.155.11.249"
@@ -694,89 +686,6 @@ proxies:
       - "h2"
       - "http/1.1"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪"
-    type: "ss"
-    server: "138.199.55.243"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-1"
-    type: "vless"
-    server: "sajed.kdns.fr"
-    port: 443
-    uuid: "cffa0e31-7cce-4541-8a2e-4e115873090b"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe"
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-2"
-    type: "vless"
-    server: "136.148.208.221"
-    port: 443
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "8a2e72t.nl20.h1clayd.shop"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA"
-      short-id: "8d0d0679f42ffd98"
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-3"
-    type: "hysteria2"
-    server: "50.7.38.243"
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    sni: "promo.betust.net"
-    skip-cert-verify: true
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-4"
-    type: "hysteria2"
-    server: "50.7.38.243"
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    sni: "promo.betust.net"
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-5"
-    type: "hysteria2"
-    server: "promo.betust.net"
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-6"
-    type: "hysteria2"
-    server: "promo.betust.net"
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    sni: "promo.betust.net"
-  - name: "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-    type: "trojan"
-    server: "201.58.187.107"
-    port: 8228
-    password: "pHLdtRnEC5stYZvt9GqMyMYx215AskPW"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "sw100.marshonet.store"
-    grpc-opts:
-      grpc-service-name: "trgrpc"
-  - name: "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
-    type: "vmess"
-    server: "62.93.166.184"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
-    type: "trojan"
-    server: "95.143.196.97"
-    port: 443
-    password: "FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "connect-se.mimowhat.online"
   - name: "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
     type: "vless"
     server: "se-sto1.connect.accessboy.com"
@@ -840,6 +749,18 @@ proxies:
     reality-opts:
       public-key: "rUTuh-f8bb9pRzYgcKyGthdtDqTr03flDDyX2ZJUaHQ"
       short-id: "aabbccdd"
+  - name: "🇸🇪 SE🇸🇪 | 193.188.21.253-14430 | 158.68ms"
+    type: "vless"
+    server: "193.188.21.253"
+    port: 14430
+    uuid: "57f7772d-f5d6-4d8f-992d-5fa5e0d6da55"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "193.188.21.253"
   - name: "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
     type: "trojan"
     server: "sw100.marshonet.store"
@@ -858,58 +779,12 @@ proxies:
     cipher: "aes-128-gcm"
     password: "517403753b63fd4fac88986bf98b11e0"
     udp: true
-  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
-    type: "vless"
-    server: "177.3.215.83"
-    port: 443
-    uuid: "c6fc18ad-dc32-4d0d-8340-741223ad431e"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "p2-se-01.mdvcore.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "be2LfUOlBNEmO30OTqZrAyZD-hSKRYFMH1DGUgSuhXY"
-      short-id: "09f402a46369773b"
-  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
-    type: "vless"
-    server: "88.216.60.73"
-    port: 443
-    uuid: "a30903dc-1bf0-4be5-8b1b-603a3a56211c"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ns-api-gw.galioncc.com"
-    reality-opts:
-      public-key: "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ"
-      short-id: "a7c92e4b10d6f835"
-  - name: "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-    type: "trojan"
-    server: "77.221.138.199"
-    port: 8443
-    password: "humanity"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.calmlunch.com"
-    ws-opts:
-      path: "/assignment"
-  - name: "🇸🇪 vmess-138.199.55.230:1270"
-    type: "vmess"
-    server: "138.199.55.230"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
-    type: "vmess"
-    server: "leviko-se3307.shopingggg.ir"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇸🇪 🇸🇪 Stockholm, AB, Sweden"
+    type: "ss"
+    server: "138.199.55.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
     type: "vless"
@@ -952,6 +827,131 @@ proxies:
       short-id: "27350908de933e09"
     grpc-opts:
       grpc-service-name: "neurex"
+  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
+    type: "vless"
+    server: "177.3.215.83"
+    port: 443
+    uuid: "c6fc18ad-dc32-4d0d-8340-741223ad431e"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "p2-se-01.mdvcore.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "be2LfUOlBNEmO30OTqZrAyZD-hSKRYFMH1DGUgSuhXY"
+      short-id: "09f402a46369773b"
+  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
+    type: "vless"
+    server: "88.216.60.73"
+    port: 443
+    uuid: "a30903dc-1bf0-4be5-8b1b-603a3a56211c"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ns-api-gw.galioncc.com"
+    reality-opts:
+      public-key: "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ"
+      short-id: "a7c92e4b10d6f835"
+  - name: "🇸🇪 vmess-138.199.55.230:1270"
+    type: "vmess"
+    server: "138.199.55.230"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
+    type: "vmess"
+    server: "leviko-se3307.shopingggg.ir"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+    type: "trojan"
+    server: "77.221.138.199"
+    port: 8443
+    password: "humanity"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.calmlunch.com"
+    ws-opts:
+      path: "/assignment"
+  - name: "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+    type: "vless"
+    server: "5.178.109.174"
+    port: 14430
+    uuid: "80de563a-cac8-40ea-8cb0-4cb082dd92f9"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "5.178.109.174"
+  - name: "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
+    type: "vless"
+    server: "13.60.56.123"
+    port: 443
+    uuid: "cffa0e31-7cce-4541-8a2e-4e115873090b"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe"
+      headers:
+        Host: "sajed.kdns.fr"
+  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪"
+    type: "vless"
+    server: "sajed.kdns.fr"
+    port: 443
+    uuid: "cffa0e31-7cce-4541-8a2e-4e115873090b"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe"
+  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-1"
+    type: "vless"
+    server: "136.148.208.221"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "8a2e72t.nl20.h1clayd.shop"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA"
+      short-id: "8d0d0679f42ffd98"
+  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-2"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-3"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-4"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+  - name: "🇸🇪 @v2FreeHub | Sweden 🇸🇪-5"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -968,42 +968,42 @@ proxy-groups:
     proxies:
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-192.71.82.2:443"
       - "🇸🇪 TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&allowInsecure=0#🔒 VL-WS-TLS 🇸🇪 SE-62.182.192.195:443"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+      - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
+      - "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
+      - "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-89.22.224.146:43788"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-84.32.217.165:443"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-193.188.21.253:14430"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.2:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-138.124.25.25:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-109.120.155.155:444"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-202.155.11.249:443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.64:443"
+      - "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
+      - "🇸🇪 SE🇸🇪 | sajed.kdns.fr-443 | 684.43ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.60.73-443 | 155.31ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 222.96ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 46.246.97.245-8443 | 161.7ms"
+      - "🇸🇪 SE🇸🇪 | 193.188.21.253-14430 | 158.68ms"
+      - "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
+      - "🇸🇪 SE🇸🇪+|+194.59.250.52-18501+|+161.75ms"
+      - "🇸🇪 🇸🇪 Stockholm, AB, Sweden"
+      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
+      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms"
+      - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-79.141.174.123:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
+      - "🇸🇪 vmess-138.199.55.230:1270"
+      - "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
+      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-1"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-2"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-3"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-4"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-5"
-      - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-6"
-      - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-      - "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
-      - "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
-      - "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
-      - "🇸🇪 SE🇸🇪 | sajed.kdns.fr-443 | 684.43ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.60.73-443 | 155.31ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 222.96ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 46.246.97.245-8443 | 161.7ms"
-      - "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
-      - "🇸🇪 SE🇸🇪+|+194.59.250.52-18501+|+161.75ms"
-      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
-      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
-      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-      - "🇸🇪 vmess-138.199.55.230:1270"
-      - "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
-      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
-      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms"
-      - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-79.141.174.123:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1014,42 +1014,42 @@ proxy-groups:
     proxies:
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-192.71.82.2:443"
       - "🇸🇪 TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&allowInsecure=0#🔒 VL-WS-TLS 🇸🇪 SE-62.182.192.195:443"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+      - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
+      - "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
+      - "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-89.22.224.146:43788"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-84.32.217.165:443"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-193.188.21.253:14430"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.2:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-138.124.25.25:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-109.120.155.155:444"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-202.155.11.249:443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.64:443"
+      - "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
+      - "🇸🇪 SE🇸🇪 | sajed.kdns.fr-443 | 684.43ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.60.73-443 | 155.31ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 222.96ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 46.246.97.245-8443 | 161.7ms"
+      - "🇸🇪 SE🇸🇪 | 193.188.21.253-14430 | 158.68ms"
+      - "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
+      - "🇸🇪 SE🇸🇪+|+194.59.250.52-18501+|+161.75ms"
+      - "🇸🇪 🇸🇪 Stockholm, AB, Sweden"
+      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
+      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms"
+      - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-79.141.174.123:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
+      - "🇸🇪 vmess-138.199.55.230:1270"
+      - "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
+      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-1"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-2"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-3"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-4"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-5"
-      - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-6"
-      - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-      - "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
-      - "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
-      - "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
-      - "🇸🇪 SE🇸🇪 | sajed.kdns.fr-443 | 684.43ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.60.73-443 | 155.31ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 222.96ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 46.246.97.245-8443 | 161.7ms"
-      - "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
-      - "🇸🇪 SE🇸🇪+|+194.59.250.52-18501+|+161.75ms"
-      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
-      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
-      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-      - "🇸🇪 vmess-138.199.55.230:1270"
-      - "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
-      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
-      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms"
-      - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-79.141.174.123:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1061,42 +1061,42 @@ proxy-groups:
     proxies:
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-192.71.82.2:443"
       - "🇸🇪 TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560&allowInsecure=0#🔒 VL-WS-TLS 🇸🇪 SE-62.182.192.195:443"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+      - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
+      - "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
+      - "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-89.22.224.146:43788"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-84.32.217.165:443"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-193.188.21.253:14430"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.2:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-138.124.25.25:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-109.120.155.155:444"
-      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-202.155.11.249:443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.64:443"
+      - "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
+      - "🇸🇪 SE🇸🇪 | sajed.kdns.fr-443 | 684.43ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.60.73-443 | 155.31ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 222.96ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 46.246.97.245-8443 | 161.7ms"
+      - "🇸🇪 SE🇸🇪 | 193.188.21.253-14430 | 158.68ms"
+      - "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
+      - "🇸🇪 SE🇸🇪+|+194.59.250.52-18501+|+161.75ms"
+      - "🇸🇪 🇸🇪 Stockholm, AB, Sweden"
+      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
+      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms"
+      - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-79.141.174.123:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
+      - "🇸🇪 vmess-138.199.55.230:1270"
+      - "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
+      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-5.178.109.174:14430"
+      - "🇸🇪 🔒 VL-WS-NONE 🇸🇪 SE-13.60.56.123:443"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-1"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-2"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-3"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-4"
       - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-5"
-      - "🇸🇪 @v2FreeHub | Sweden 🇸🇪-6"
-      - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-      - "🇸🇪 🔒 VM-TCP-TLS 🇸🇪 SE-62.93.166.184:1270"
-      - "🇸🇪 🔒 TR-TCP-TLS 🇸🇪 SE-95.143.196.97:443"
-      - "🇸🇪 REALITY|SE🇸🇪 | se-sto1.connect.accessboy.com-443 | 213.96ms"
-      - "🇸🇪 SE🇸🇪 | sajed.kdns.fr-443 | 684.43ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.60.73-443 | 155.31ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 222.96ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 46.246.97.245-8443 | 161.7ms"
-      - "🇸🇪 SE🇸🇪 | sw100.marshonet.store-8228 | 361.96ms"
-      - "🇸🇪 SE🇸🇪+|+194.59.250.52-18501+|+161.75ms"
-      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-177.3.215.83:443"
-      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-88.216.60.73:443"
-      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-      - "🇸🇪 vmess-138.199.55.230:1270"
-      - "🇸🇪 vmess-leviko-se3307.shopingggg.ir:1270"
-      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 119ms"
-      - "🇸🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 169ms"
-      - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-79.141.174.123:443"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

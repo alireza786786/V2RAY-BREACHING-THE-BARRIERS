@@ -527,13 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇨🇳 @v2FreeHub | China 🇨🇳"
-    type: "ss"
-    server: "103.238.140.162"
-    port: 10002
-    cipher: "2022-blake3-aes-128-gcm"
-    password: "qryl6xVLkWXZlqD7CccpQw=="
-    udp: true
   - name: "🇨🇳 CN🇨🇳 | 39.108.113.127-10086 | 197.03ms"
     type: "vmess"
     server: "39.108.113.127"
@@ -574,6 +567,13 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇨🇳 @v2FreeHub | China 🇨🇳"
+    type: "ss"
+    server: "103.238.140.162"
+    port: 10002
+    cipher: "2022-blake3-aes-128-gcm"
+    password: "qryl6xVLkWXZlqD7CccpQw=="
+    udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -588,12 +588,12 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇨🇳 @v2FreeHub | China 🇨🇳"
       - "🇨🇳 CN🇨🇳 | 39.108.113.127-10086 | 197.03ms"
       - "🇨🇳 CN🇨🇳 | 120.48.133.162-10086 | 210.42ms"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-112.132.215.108:50002"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-106.15.107.224:54321"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-150.242.244.116:2648"
+      - "🇨🇳 @v2FreeHub | China 🇨🇳"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -602,12 +602,12 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇨🇳 @v2FreeHub | China 🇨🇳"
       - "🇨🇳 CN🇨🇳 | 39.108.113.127-10086 | 197.03ms"
       - "🇨🇳 CN🇨🇳 | 120.48.133.162-10086 | 210.42ms"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-112.132.215.108:50002"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-106.15.107.224:54321"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-150.242.244.116:2648"
+      - "🇨🇳 @v2FreeHub | China 🇨🇳"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -617,12 +617,12 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇨🇳 @v2FreeHub | China 🇨🇳"
       - "🇨🇳 CN🇨🇳 | 39.108.113.127-10086 | 197.03ms"
       - "🇨🇳 CN🇨🇳 | 120.48.133.162-10086 | 210.42ms"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-112.132.215.108:50002"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-106.15.107.224:54321"
       - "🇨🇳 🔒 VM-TCP-NA 🇨🇳 CN-150.242.244.116:2648"
+      - "🇨🇳 @v2FreeHub | China 🇨🇳"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
