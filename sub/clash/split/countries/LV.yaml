@@ -636,6 +636,35 @@ proxies:
     cipher: "aes-128-gcm"
     password: "EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS7"
     udp: true
+  - name: "🇱🇻 >>@oneclickvpnkeys::XX"
+    type: "vless"
+    server: "89.36.161.222"
+    port: 2083
+    uuid: "70e20b2e-3b1f-4c25-9a3d-9240570391bb"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "laoye.in-gect.fun"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇱🇻 >>@oneclickvpnkeys::XX-1"
+    type: "vless"
+    server: "89.36.161.222"
+    port: 2096
+    uuid: "70e20b2e-3b1f-4c25-9a3d-9240570391bb"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "laoye.in-gect.fun"
+  - name: "🇱🇻 >>@oneclickvpnkeys::LV"
+    type: "hysteria2"
+    server: "hy2-latvia2.unlimited-access.ru"
+    port: 443
+    password: "GSPOBvG-ZwYcBFMr0ekFGO_Zga3wK6v_"
+    sni: "hy2-latvia2.unlimited-access.ru"
   - name: "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
     type: "ss"
     server: "185.135.86.175"
@@ -719,6 +748,18 @@ proxies:
     cipher: "aes-256-cfb"
     password: "hbtvgUz5uNYyB3Rf"
     udp: true
+  - name: "🇱🇻 54. 🇱🇻 Latvia"
+    type: "vless"
+    server: "85.159.228.223"
+    port: 443
+    uuid: "454431fc-71e2-42b1-b375-5b55dd06666a"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "example.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -743,6 +784,9 @@ proxy-groups:
       - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+153.73ms"
       - "🇱🇻 LV🇱🇻+|+109.248.148.141-11471+|+148.57ms"
       - "🇱🇻 LV🇱🇻+|+109.248.148.141-11471+|+147.15ms"
+      - "🇱🇻 >>@oneclickvpnkeys::XX"
+      - "🇱🇻 >>@oneclickvpnkeys::XX-1"
+      - "🇱🇻 >>@oneclickvpnkeys::LV"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-195.123.209.159:1080"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
@@ -753,6 +797,7 @@ proxy-groups:
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9086"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9068"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9036"
+      - "🇱🇻 54. 🇱🇻 Latvia"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -771,6 +816,9 @@ proxy-groups:
       - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+153.73ms"
       - "🇱🇻 LV🇱🇻+|+109.248.148.141-11471+|+148.57ms"
       - "🇱🇻 LV🇱🇻+|+109.248.148.141-11471+|+147.15ms"
+      - "🇱🇻 >>@oneclickvpnkeys::XX"
+      - "🇱🇻 >>@oneclickvpnkeys::XX-1"
+      - "🇱🇻 >>@oneclickvpnkeys::LV"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-195.123.209.159:1080"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
@@ -781,6 +829,7 @@ proxy-groups:
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9086"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9068"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9036"
+      - "🇱🇻 54. 🇱🇻 Latvia"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -800,6 +849,9 @@ proxy-groups:
       - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+153.73ms"
       - "🇱🇻 LV🇱🇻+|+109.248.148.141-11471+|+148.57ms"
       - "🇱🇻 LV🇱🇻+|+109.248.148.141-11471+|+147.15ms"
+      - "🇱🇻 >>@oneclickvpnkeys::XX"
+      - "🇱🇻 >>@oneclickvpnkeys::XX-1"
+      - "🇱🇻 >>@oneclickvpnkeys::LV"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-195.123.209.159:1080"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
@@ -810,6 +862,7 @@ proxy-groups:
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9086"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9068"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9036"
+      - "🇱🇻 54. 🇱🇻 Latvia"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
