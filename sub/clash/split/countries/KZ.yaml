@@ -573,6 +573,7 @@ proxies:
     tls: true
     network: "ws"
     servername: "3h-kazakhstan1.09vpn.com"
+    client-fingerprint: "chrome"
     ws-opts:
       path: "/vless/"
   - name: "🇰🇿 🔒 VL-XHTTP-TLS 🇰🇿 KZ-196.198.111.146:443"
@@ -633,14 +634,6 @@ proxies:
     servername: "usr-6b09ce88-api-v3.alcors.net"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
-  - name: "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
-    type: "vless"
-    server: "194.76.18.2"
-    port: 8880
-    uuid: "bb5f4b63-0b91-4f2c-8a02-66c3f99c1aaa"
-    udp: true
-    tls: false
-    network: "ws"
   - name: "🇰🇿 🔒 VL-XHTTP-TLS 🇰🇿 KZ-196.198.111.130:443"
     type: "vless"
     server: "196.198.111.130"
@@ -677,6 +670,17 @@ proxies:
     ws-opts:
       headers:
         Host: "xi.tbv.ccwu.cc"
+  - name: "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
+    type: "vless"
+    server: "38.107.234.57"
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "3h-kazakhstan1.09vpn.com"
+    ws-opts:
+      path: "/vless/"
   - name: "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-104.238.24.152:443"
     type: "vless"
     server: "104.238.24.152"
@@ -704,17 +708,6 @@ proxies:
     ws-opts:
       headers:
         Host: "xi.tbv.ccwu.cc"
-  - name: "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
-    type: "vless"
-    server: "185.176.26.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime06.workers.dev"
   - name: "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.179:8443"
     type: "vless"
     server: "196.198.111.179"
@@ -739,18 +732,58 @@ proxies:
     ws-opts:
       headers:
         Host: "xi.tbv.ccwu.cc"
-  - name: "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
+  - name: "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
     type: "vless"
-    server: "38.107.234.57"
+    server: "196.198.111.173"
     port: 8443
-    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     udp: true
     tls: true
-    network: "ws"
-    servername: "3h-kazakhstan1.09vpn.com"
+    network: "tcp"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "196.198.111.181"
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
     client-fingerprint: "chrome"
-    ws-opts:
-      path: "/vless/"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "77.73.232.61"
+    port: 19747
+    uuid: "2a9ed01e-5455-44b4-a66a-76ee8165f0ac"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "yahoo.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ZO9dTeg1slvTXgVsBsaJ1BDvz_YUImTLJjbHs-GdVyM"
+      short-id: "2001"
+  - name: "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "212.111.85.1"
+    port: 8443
+    uuid: "80115515-eb00-4d28-8f02-66b3e3e6a515"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "m.vk.ru"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "Qddpg8luihgzgx4g4uMJklXzlrMCd8L1igJSWrRUvSc"
+      short-id: "1929ef620e9b34f5"
   - name: "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-80 | 276.65ms"
     type: "vmess"
     server: "38.107.234.57"
@@ -814,6 +847,34 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/vless/"
+  - name: "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
+    type: "vless"
+    server: "95.57.50.157"
+    port: 443
+    uuid: "63d90679-8c8d-4e13-9687-c544127b7db3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "kz1.sky-vault.top"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0"
+      short-id: "ae64c9b46bff174a"
+  - name: "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
+    type: "vless"
+    server: "45.8.98.88"
+    port: 443
+    uuid: "403eb770-0355-4406-be4a-4f73ffc83b71"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "stats.vk-portal.net"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc"
+      short-id: "e76f536369f582ce"
   - name: "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.42.57:443"
     type: "vless"
     server: "5.180.42.57"
@@ -856,6 +917,25 @@ proxies:
     reality-opts:
       public-key: "F7mvBNloFGXZ0-wXflHOw1oWE5BCXx9Ogqxs1Dmneko"
       short-id: "2bc7a805ad91b932"
+  - name: "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
+    type: "vless"
+    server: "194.76.18.2"
+    port: 8880
+    uuid: "bb5f4b63-0b91-4f2c-8a02-66c3f99c1aaa"
+    udp: true
+    tls: false
+    network: "ws"
+  - name: "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
+    type: "vless"
+    server: "185.176.26.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime06.workers.dev"
   - name: "🇰🇿 🇰🇿 | @WhiteDNS | KZ16|2.0MB/s|DNSOK|GPT⁺-KZ"
     type: "vless"
     server: "45.8.98.88"
@@ -870,86 +950,6 @@ proxies:
     reality-opts:
       public-key: "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc"
       short-id: "e76f536369f582ce"
-  - name: "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
-    type: "vless"
-    server: "95.57.50.157"
-    port: 443
-    uuid: "63d90679-8c8d-4e13-9687-c544127b7db3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "kz1.sky-vault.top"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0"
-      short-id: "ae64c9b46bff174a"
-  - name: "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
-    type: "vless"
-    server: "45.8.98.88"
-    port: 443
-    uuid: "403eb770-0355-4406-be4a-4f73ffc83b71"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "stats.vk-portal.net"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc"
-      short-id: "e76f536369f582ce"
-  - name: "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "196.198.111.173"
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "usr-6b09ce88-api-v3.alcors.net"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "196.198.111.181"
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "usr-6b09ce88-api-v3.alcors.net"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-  - name: "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "77.73.232.61"
-    port: 19747
-    uuid: "2a9ed01e-5455-44b4-a66a-76ee8165f0ac"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "yahoo.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "ZO9dTeg1slvTXgVsBsaJ1BDvz_YUImTLJjbHs-GdVyM"
-      short-id: "2001"
-  - name: "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "212.111.85.1"
-    port: 8443
-    uuid: "80115515-eb00-4d28-8f02-66b3e3e6a515"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "m.vk.ru"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "Qddpg8luihgzgx4g4uMJklXzlrMCd8L1igJSWrRUvSc"
-      short-id: "1929ef620e9b34f5"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -973,32 +973,32 @@ proxy-groups:
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.182:8443"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.190:8443"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.166:8443"
-      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
       - "🇰🇿 🔒 VL-XHTTP-TLS 🇰🇿 KZ-196.198.111.130:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.20:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.36:443"
+      - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-104.238.24.152:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.8:443"
-      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.179:8443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.137:443"
-      - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
+      - "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+      - "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+      - "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
+      - "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
       - "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-80 | 276.65ms"
       - "🇰🇿 KZ🇰🇿 | 38.107.234.57-80 | 221.32ms"
       - "🇰🇿 REALITY|KZ🇰🇿 | 109.248.170.119-13447 | 211.82ms"
       - "🇰🇿 REALITY|KZ🇰🇿 | 38.180.206.44-48982 | 200.83ms"
       - "🇰🇿 KZ🇰🇿 | kz1.vpnjantit.com-10002 | 327.34ms"
       - "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-8443 | 245ms"
+      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
+      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.42.57:443"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.27.134:443"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-31.77.217.158:35591"
+      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
+      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
       - "🇰🇿 🇰🇿 | @WhiteDNS | KZ16|2.0MB/s|DNSOK|GPT⁺-KZ"
-      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
-      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
-      - "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-      - "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-      - "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
-      - "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1016,32 +1016,32 @@ proxy-groups:
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.182:8443"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.190:8443"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.166:8443"
-      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
       - "🇰🇿 🔒 VL-XHTTP-TLS 🇰🇿 KZ-196.198.111.130:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.20:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.36:443"
+      - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-104.238.24.152:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.8:443"
-      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.179:8443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.137:443"
-      - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
+      - "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+      - "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+      - "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
+      - "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
       - "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-80 | 276.65ms"
       - "🇰🇿 KZ🇰🇿 | 38.107.234.57-80 | 221.32ms"
       - "🇰🇿 REALITY|KZ🇰🇿 | 109.248.170.119-13447 | 211.82ms"
       - "🇰🇿 REALITY|KZ🇰🇿 | 38.180.206.44-48982 | 200.83ms"
       - "🇰🇿 KZ🇰🇿 | kz1.vpnjantit.com-10002 | 327.34ms"
       - "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-8443 | 245ms"
+      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
+      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.42.57:443"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.27.134:443"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-31.77.217.158:35591"
+      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
+      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
       - "🇰🇿 🇰🇿 | @WhiteDNS | KZ16|2.0MB/s|DNSOK|GPT⁺-KZ"
-      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
-      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
-      - "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-      - "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-      - "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
-      - "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1060,32 +1060,32 @@ proxy-groups:
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.182:8443"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.190:8443"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.166:8443"
-      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
       - "🇰🇿 🔒 VL-XHTTP-TLS 🇰🇿 KZ-196.198.111.130:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.20:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.36:443"
+      - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-104.238.24.152:443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.8:443"
-      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
       - "🇰🇿 🔒 VL-TCP-TLS 🇰🇿 KZ-196.198.111.179:8443"
       - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-31.43.179.137:443"
-      - "🇰🇿 🔒 VL-WS-TLS 🇰🇿 KZ-38.107.234.57:8443-1"
+      - "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+      - "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
+      - "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
+      - "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
       - "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-80 | 276.65ms"
       - "🇰🇿 KZ🇰🇿 | 38.107.234.57-80 | 221.32ms"
       - "🇰🇿 REALITY|KZ🇰🇿 | 109.248.170.119-13447 | 211.82ms"
       - "🇰🇿 REALITY|KZ🇰🇿 | 38.180.206.44-48982 | 200.83ms"
       - "🇰🇿 KZ🇰🇿 | kz1.vpnjantit.com-10002 | 327.34ms"
       - "🇰🇿 KZ🇰🇿 | 3h-kazakhstan1.09vpn.com-8443 | 245ms"
+      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
+      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.42.57:443"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-5.180.27.134:443"
       - "🇰🇿 🔒 VL-TCP-RLT 🇰🇿 KZ-31.77.217.158:35591"
+      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-194.76.18.2:8880"
+      - "🇰🇿 🔒 VL-WS-NONE 🇰🇿 KZ-185.176.26.50:8880"
       - "🇰🇿 🇰🇿 | @WhiteDNS | KZ16|2.0MB/s|DNSOK|GPT⁺-KZ"
-      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 239ms"
-      - "🇰🇿 🆔ar14n24b 🔒 VL-TCP- ❔ XX 244ms"
-      - "🇰🇿 128-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-      - "🇰🇿 130-🇪🇪 EE tcp-tls ✂️@GheychiAmoozesh"
-      - "🇰🇿 152-tcp-reality ✂️@GheychiAmoozesh"
-      - "🇰🇿 172-tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

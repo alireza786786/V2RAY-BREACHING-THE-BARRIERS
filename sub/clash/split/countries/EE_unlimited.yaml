@@ -527,29 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-    type: "vless"
-    server: "45.80.110.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime51.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-    type: "vless"
-    server: "45.80.110.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime51.workers.dev"
   - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-45.83.182.80:443"
     type: "vless"
     server: "45.83.182.80"
@@ -563,18 +540,13 @@ proxies:
       path: "/"
       headers:
         Host: "fs.qicai99.com"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-    type: "vless"
-    server: "185.159.247.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime59.workers.dev"
+  - name: "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+    type: "hysteria2"
+    server: "es2b.h1cloud.club"
+    port: 25232
+    password: "6345ee32-7b62-4584-902d-07cfe588a02e"
+    sni: "03e488t.es9.h1clayd.click"
+    skip-cert-verify: true
   - name: "🇪🇪 REALITY|EE🇪🇪 | play.femboy.click-44378 | 170.94ms"
     type: "vless"
     server: "play.femboy.click"
@@ -682,6 +654,21 @@ proxies:
     reality-opts:
       public-key: "m3opvubdy_gjBiBkXnAw3eDUP4alVeVWxKkvZHIINjs"
       short-id: "426165a0badade80"
+  - name: "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
+    type: "vless"
+    server: "13.143.239.223"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
   - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.51:443"
     type: "vless"
     server: "185.215.184.51"
@@ -752,12 +739,6 @@ proxies:
     reality-opts:
       public-key: "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs"
       short-id: "428ef87fd47a3a32"
-  - name: "🇪🇪 United States/New York [TG]"
-    type: "socks5"
-    server: "ee-tal.pvdata.host"
-    port: 1080
-    username: "bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg"
-    password: ""
   - name: "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
     type: "trojan"
     server: "185.36.141.81"
@@ -769,28 +750,47 @@ proxies:
     servername: "www.calmlunch.com"
     ws-opts:
       path: "/assignment"
-  - name: "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
     type: "vless"
-    server: "13.143.239.223"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    server: "45.80.110.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
-    tls: true
-    network: "grpc"
-    servername: "15b171g.nl7.h1clayd.click"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
-      short-id: "50a749f0eccb628c"
-    grpc-opts:
-      grpc-service-name: "5b79e8a94241"
-  - name: "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-    type: "hysteria2"
-    server: "es2b.h1cloud.club"
-    port: 25232
-    password: "6345ee32-7b62-4584-902d-07cfe588a02e"
-    sni: "03e488t.es9.h1clayd.click"
-    skip-cert-verify: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime51.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+    type: "vless"
+    server: "45.80.110.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime51.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+    type: "vless"
+    server: "185.159.247.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime59.workers.dev"
+  - name: "🇪🇪 United States/New York [TG]"
+    type: "socks5"
+    server: "ee-tal.pvdata.host"
+    port: 1080
+    username: "bEJ1M1MwS0N3dGdMQzlIaVdxTkZyNnV2OjFATW9qaXZwbg"
+    password: ""
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -805,10 +805,8 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
       - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-45.83.182.80:443"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
       - "🇪🇪 REALITY|EE🇪🇪 | play.femboy.click-44378 | 170.94ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 76574ct.nl7.h1clayd.click-443 | 785.44ms"
       - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 355.69ms"
@@ -817,15 +815,17 @@ proxy-groups:
       - "🇪🇪 REALITY|EE🇪🇪 | 89.125.13.161-8443 | 144.94ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 185.225.205.53-443 | 143.67ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
+      - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.51:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-5.181.201.36:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.80:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.87:443"
-      - "🇪🇪 United States/New York [TG]"
       - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-      - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
-      - "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 United States/New York [TG]"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -834,10 +834,8 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
       - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-45.83.182.80:443"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
       - "🇪🇪 REALITY|EE🇪🇪 | play.femboy.click-44378 | 170.94ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 76574ct.nl7.h1clayd.click-443 | 785.44ms"
       - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 355.69ms"
@@ -846,15 +844,17 @@ proxy-groups:
       - "🇪🇪 REALITY|EE🇪🇪 | 89.125.13.161-8443 | 144.94ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 185.225.205.53-443 | 143.67ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
+      - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.51:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-5.181.201.36:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.80:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.87:443"
-      - "🇪🇪 United States/New York [TG]"
       - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-      - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
-      - "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 United States/New York [TG]"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -864,10 +864,8 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
       - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-45.83.182.80:443"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
       - "🇪🇪 REALITY|EE🇪🇪 | play.femboy.click-44378 | 170.94ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 76574ct.nl7.h1clayd.click-443 | 785.44ms"
       - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 355.69ms"
@@ -876,15 +874,17 @@ proxy-groups:
       - "🇪🇪 REALITY|EE🇪🇪 | 89.125.13.161-8443 | 144.94ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 185.225.205.53-443 | 143.67ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 95.85.243.72-443 | 152.82ms"
+      - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.51:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-5.181.201.36:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.80:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.87:443"
-      - "🇪🇪 United States/New York [TG]"
       - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-      - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-13.143.239.223:443"
-      - "🇪🇪 113-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 United States/New York [TG]"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

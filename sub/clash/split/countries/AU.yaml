@@ -527,18 +527,15 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
-    type: "vless"
-    server: "103.169.142.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+  - name: "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-162.4.84.241:443"
+    type: "trojan"
+    server: "162.4.84.241"
+    port: 443
+    password: "4863e1b2-ec2f-4c71-b862-ce533028e57e"
     udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime38.workers.dev"
+    tls: true
+    network: "tcp"
+    servername: "trus.moonfree.top"
   - name: "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
     type: "vless"
     server: "152.67.101.72"
@@ -552,6 +549,15 @@ proxies:
     ws-opts:
       headers:
         Host: "cdn8848.776676.xyz"
+  - name: "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-103.224.212.211:443"
+    type: "trojan"
+    server: "103.224.212.211"
+    port: 443
+    password: "81d93f62-15a2-4994-adb9-0b5d906aac7e"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "60.72img.xyz"
   - name: "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
     type: "vless"
     server: "202.166.187.132"
@@ -566,18 +572,6 @@ proxies:
       path: "/"
       headers:
         Host: "f.yoptybla.ru"
-  - name: "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
-    type: "vless"
-    server: "192.65.217.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime37.workers.dev"
   - name: "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
     type: "vless"
     server: "123.51.23.113"
@@ -592,24 +586,6 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-162.4.84.241:443"
-    type: "trojan"
-    server: "162.4.84.241"
-    port: 443
-    password: "4863e1b2-ec2f-4c71-b862-ce533028e57e"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "trus.moonfree.top"
-  - name: "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-103.224.212.211:443"
-    type: "trojan"
-    server: "103.224.212.211"
-    port: 443
-    password: "81d93f62-15a2-4994-adb9-0b5d906aac7e"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "60.72img.xyz"
   - name: "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 226.52ms"
     type: "vless"
     server: "leg.goodmaximum.com"
@@ -628,6 +604,30 @@ proxies:
   - name: "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 136.99ms"
     type: "vless"
     server: "leg.goodmaximum.com"
+    port: 443
+    uuid: "62c82c17-c70f-000f-95e4-e52a67a435ef"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "cloud.nimhogoa.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "fPSR5GZpxhOV6Rh7VzMtS4AeRN7ipyNX4waG9JzJzxQ"
+    grpc-opts:
+      grpc-service-name: "QToNrKDvQT5AfnFM"
+  - name: "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+    type: "vless"
+    server: "82.117.225.12"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "kuruish.org"
+    client-fingerprint: "chrome"
+  - name: "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
+    type: "vless"
+    server: "103.147.152.18"
     port: 443
     uuid: "62c82c17-c70f-000f-95e4-e52a67a435ef"
     udp: true
@@ -689,30 +689,30 @@ proxies:
     tls: true
     network: "ws"
     servername: "vless.herogoing.top"
-  - name: "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
+  - name: "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
     type: "vless"
-    server: "103.147.152.18"
-    port: 443
-    uuid: "62c82c17-c70f-000f-95e4-e52a67a435ef"
+    server: "103.169.142.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
-    tls: true
-    network: "grpc"
-    servername: "cloud.nimhogoa.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "fPSR5GZpxhOV6Rh7VzMtS4AeRN7ipyNX4waG9JzJzxQ"
-    grpc-opts:
-      grpc-service-name: "QToNrKDvQT5AfnFM"
-  - name: "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime38.workers.dev"
+  - name: "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
     type: "vless"
-    server: "82.117.225.12"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    server: "192.65.217.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
-    tls: true
-    network: "tcp"
-    servername: "kuruish.org"
-    client-fingerprint: "chrome"
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime37.workers.dev"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -727,22 +727,22 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
-      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
       - "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-162.4.84.241:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
       - "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-103.224.212.211:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
       - "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 226.52ms"
       - "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 136.99ms"
+      - "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+      - "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
       - "🇦🇺 🔒 SS-TCP-NA 🇦🇺 AU-45.32.246.180:8388"
       - "🇦🇺 🔒 VL-TCP-RLT 🇦🇺 AU-15.135.139.179:20270"
       - "🇦🇺 🔒 VL-TCP-RLT 🇦🇺 AU-34.87.229.148:443"
       - "🇦🇺 🔒 SS-TCP-NA 🇦🇺 AU-95.173.193.201:1080"
       - "🇦🇺 🔒 TR-WS-NA 🇦🇺 AU-162.4.84.247:443"
-      - "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
-      - "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
+      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -751,22 +751,22 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
-      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
       - "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-162.4.84.241:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
       - "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-103.224.212.211:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
       - "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 226.52ms"
       - "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 136.99ms"
+      - "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+      - "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
       - "🇦🇺 🔒 SS-TCP-NA 🇦🇺 AU-45.32.246.180:8388"
       - "🇦🇺 🔒 VL-TCP-RLT 🇦🇺 AU-15.135.139.179:20270"
       - "🇦🇺 🔒 VL-TCP-RLT 🇦🇺 AU-34.87.229.148:443"
       - "🇦🇺 🔒 SS-TCP-NA 🇦🇺 AU-95.173.193.201:1080"
       - "🇦🇺 🔒 TR-WS-NA 🇦🇺 AU-162.4.84.247:443"
-      - "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
-      - "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
+      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -776,22 +776,22 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
-      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
-      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
       - "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-162.4.84.241:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-152.67.101.72:23010"
       - "🇦🇺 🔒 TR-TCP-TLS 🇦🇺 AU-103.224.212.211:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-202.166.187.132:443"
+      - "🇦🇺 🔒 VL-WS-TLS 🇦🇺 AU-123.51.23.113:443"
       - "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 226.52ms"
       - "🇦🇺 REALITY|AU🇦🇺 | leg.goodmaximum.com-443 | 136.99ms"
+      - "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+      - "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
       - "🇦🇺 🔒 SS-TCP-NA 🇦🇺 AU-45.32.246.180:8388"
       - "🇦🇺 🔒 VL-TCP-RLT 🇦🇺 AU-15.135.139.179:20270"
       - "🇦🇺 🔒 VL-TCP-RLT 🇦🇺 AU-34.87.229.148:443"
       - "🇦🇺 🔒 SS-TCP-NA 🇦🇺 AU-95.173.193.201:1080"
       - "🇦🇺 🔒 TR-WS-NA 🇦🇺 AU-162.4.84.247:443"
-      - "🇦🇺 🔒 VL-GRPC-RLT 🇦🇺 AU-103.147.152.18:443"
-      - "🇦🇺 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 158ms"
+      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-103.169.142.30:8880"
+      - "🇦🇺 🔒 VL-WS-NONE 🇦🇺 AU-192.65.217.30:8880"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

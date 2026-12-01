@@ -527,6 +527,15 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.79:443"
+    type: "trojan"
+    server: "216.152.147.79"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "blog.connectingpeoplewithgreatjobs.com"
   - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
     type: "vless"
     server: "148.113.196.75"
@@ -538,51 +547,6 @@ proxies:
     servername: "ov-canada1.09vpn.com"
     ws-opts:
       path: "/vless/"
-  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-    type: "vless"
-    server: "51.222.158.206"
-    port: 80
-    uuid: "cef1e956-e92b-4dbb-999a-6524679f8a40"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-      headers:
-        Host: "---@ShadowProxy66---@ShadowProxy66---"
-  - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-    type: "vless"
-    server: "23.227.39.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime17.workers.dev"
-  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
-    type: "vless"
-    server: "23.227.60.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime18.workers.dev"
-  - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.79:443"
-    type: "trojan"
-    server: "216.152.147.79"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "blog.connectingpeoplewithgreatjobs.com"
   - name: "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
     type: "trojan"
     server: "216.152.147.85"
@@ -619,6 +583,61 @@ proxies:
     tls: true
     network: "tcp"
     servername: "resources.connectingpeoplewithgreatjobs.com"
+  - name: "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+  - name: "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+  - name: "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+  - name: "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
   - name: "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 42.22ms"
     type: "vmess"
     server: "23.162.200.198"
@@ -784,6 +803,36 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "575hiopq2h28yao6"
     udp: true
+  - name: "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
+    type: "ss"
+    server: "54.39.96.233"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "gpw3chbi1bquce0s"
+    udp: true
+  - name: "🇨🇦 🇨🇦 QC, Canada"
+    type: "ss"
+    server: "51.222.136.236"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
+    type: "ss"
+    server: "15.235.121.109"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "bel7vxco6e742k9y"
+    udp: true
+  - name: "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
+    type: "vless"
+    server: "66.163.113.197"
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "kuruish.org"
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
     type: "ss"
     server: "38.113.188.118"
@@ -821,13 +870,6 @@ proxies:
     port: 9443
     cipher: "aes-256-gcm"
     password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.136.236:8882"
-    type: "ss"
-    server: "51.222.136.236"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
     udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
     type: "ss"
@@ -937,6 +979,42 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
     udp: true
+  - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+    type: "vless"
+    server: "23.227.39.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime17.workers.dev"
+  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+    type: "vless"
+    server: "51.222.158.206"
+    port: 80
+    uuid: "cef1e956-e92b-4dbb-999a-6524679f8a40"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "---@ShadowProxy66---@ShadowProxy66---"
+  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+    type: "vless"
+    server: "23.227.60.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime18.workers.dev"
   - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
     type: "vless"
     server: "66.70.179.124"
@@ -965,84 +1043,6 @@ proxies:
     reality-opts:
       public-key: "wo417FrFdjy7ZhccQ-VWGZEKcoCHSEfyWcJT1pIVc1Y"
       short-id: "3d3c1e645f763ee3"
-  - name: "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
-    type: "vless"
-    server: "66.163.113.197"
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "kuruish.org"
-  - name: "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
-    type: "ss"
-    server: "54.39.96.233"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "gpw3chbi1bquce0s"
-    udp: true
-  - name: "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
-    type: "ss"
-    server: "15.235.121.109"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "bel7vxco6e742k9y"
-    udp: true
-  - name: "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
-  - name: "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
-  - name: "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
-  - name: "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -1057,15 +1057,16 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.79:443"
+      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
+      - "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 42.22ms"
       - "🇨🇦 US🇺🇸 | google.com-80 | 14.39ms"
       - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 45.36ms"
@@ -1087,11 +1088,14 @@ proxy-groups:
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+44.89ms"
       - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+46.91ms"
       - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+50.05ms"
+      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
+      - "🇨🇦 🇨🇦 QC, Canada"
+      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
+      - "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.87:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.136.236:8882"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-66.70.179.198:2053"
@@ -1104,15 +1108,11 @@ proxy-groups:
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
-      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
-      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
-      - "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1121,15 +1121,16 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.79:443"
+      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
+      - "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 42.22ms"
       - "🇨🇦 US🇺🇸 | google.com-80 | 14.39ms"
       - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 45.36ms"
@@ -1151,11 +1152,14 @@ proxy-groups:
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+44.89ms"
       - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+46.91ms"
       - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+50.05ms"
+      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
+      - "🇨🇦 🇨🇦 QC, Canada"
+      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
+      - "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.87:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.136.236:8882"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-66.70.179.198:2053"
@@ -1168,15 +1172,11 @@ proxy-groups:
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
-      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
-      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
-      - "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1186,15 +1186,16 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.79:443"
+      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.85:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.74:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.152:443"
       - "🇨🇦 🔒 TR-TCP-TLS 🇨🇦 CA-216.152.147.201:443"
+      - "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 42.22ms"
       - "🇨🇦 US🇺🇸 | google.com-80 | 14.39ms"
       - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 45.36ms"
@@ -1216,11 +1217,14 @@ proxy-groups:
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+44.89ms"
       - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+46.91ms"
       - "🇨🇦 CA🇨🇦+|+15.235.121.109-8080+|+50.05ms"
+      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
+      - "🇨🇦 🇨🇦 QC, Canada"
+      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
+      - "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-209.200.246.148:443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.87:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.136.236:8882"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
       - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-66.70.179.198:2053"
@@ -1233,15 +1237,11 @@ proxy-groups:
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-184.75.221.134:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 🆔ar14n24b 🔒 VL-TCP-N/A ❔ XX 63ms"
-      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada"
-      - "🇨🇦 🇨🇦 Beauharnois, QC, Canada-1"
-      - "🇨🇦 224-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 225-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 226-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 227-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
