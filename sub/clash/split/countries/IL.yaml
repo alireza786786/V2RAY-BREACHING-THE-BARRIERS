@@ -527,20 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.159.75.65:443"
-    type: "vless"
-    server: "185.159.75.65"
-    port: 443
-    uuid: "bedea47f-393b-4064-a80d-443ffb1b4e10"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "weikeduo.dpdns.org"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/pyip=ProxyIP.SE.CMLiussss.net"
-      headers:
-        Host: "weikeduo.dpdns.org"
   - name: "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
     type: "trojan"
     server: "185.239.48.207"
@@ -629,7 +615,6 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.159.75.65:443"
       - "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
       - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 7.98ms"
       - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 9.11ms"
@@ -644,7 +629,6 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.159.75.65:443"
       - "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
       - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 7.98ms"
       - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 9.11ms"
@@ -660,7 +644,6 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇮🇱 🔒 VL-WS-TLS 🇮🇱 IL-185.159.75.65:443"
       - "🇮🇱 🔒 TR-WS-TLS 🇮🇱 IL-185.239.48.207:443"
       - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 7.98ms"
       - "🇮🇱 REALITY|IL🇮🇱 | 185.95.231.156-443 | 9.11ms"
