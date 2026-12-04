@@ -527,18 +527,19 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+  - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
     type: "vless"
-    server: "212.183.88.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "193.219.97.198"
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
     udp: true
-    tls: false
+    tls: true
     network: "ws"
-    servername: "212.183.88.30"
+    servername: "fs.qicai99.com"
     ws-opts:
+      path: "/"
       headers:
-        Host: "vms.lifetime23.workers.dev"
+        Host: "fs.qicai99.com"
   - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
     type: "vless"
     server: "185.175.58.196"
@@ -553,19 +554,18 @@ proxies:
       path: "/"
       headers:
         Host: "v5-4b5.pages.dev"
-  - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+  - name: "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
     type: "vless"
-    server: "193.219.97.198"
-    port: 443
-    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    server: "212.183.88.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
-    tls: true
+    tls: false
     network: "ws"
-    servername: "fs.qicai99.com"
+    servername: "212.183.88.30"
     ws-opts:
-      path: "/"
       headers:
-        Host: "fs.qicai99.com"
+        Host: "vms.lifetime23.workers.dev"
   - name: "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
     type: "trojan"
     server: "86.106.119.23"
@@ -652,9 +652,9 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 133.2ms"
       - "🇦🇹 AT🇦🇹+|+152.53.1.57-8388+|+132.75ms"
@@ -671,9 +671,9 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 133.2ms"
       - "🇦🇹 AT🇦🇹+|+152.53.1.57-8388+|+132.75ms"
@@ -691,9 +691,9 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
+      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 133.2ms"
       - "🇦🇹 AT🇦🇹+|+152.53.1.57-8388+|+132.75ms"

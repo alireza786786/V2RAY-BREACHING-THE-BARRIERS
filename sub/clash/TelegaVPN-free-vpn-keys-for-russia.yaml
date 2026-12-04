@@ -527,47 +527,46 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🛡️+Белый+список+РФ+#01+•+VLESS+(3660ms)"
+  - name: "🛡️+Белый+список+РФ+#01+•+VLESS+(1701ms)"
     type: "vless"
-    server: "168.113.141.180"
+    server: "66.90.92.141"
     port: 443
-    uuid: "d6f86ea2-e932-1b5a-aa54-e5203d42c173"
+    uuid: "06adca5b-8767-4f71-998d-e67659526060"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "06adca5b.ferrin.uk"
+    client-fingerprint: "edge"
+    alpn:
+      - "h2"
+  - name: "🛡️+Белый+список+РФ+#02+•+VLESS+(938ms)"
+    type: "vless"
+    server: "80.13.135.11"
+    port: 2083
+    uuid: "c00e621e-4292-4800-a9e4-a0e6c3e32534"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "mama147.baklajann.ru"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+  - name: "🛡️+Белый+список+РФ+#03+•+VLESS+(2884ms)"
+    type: "vless"
+    server: "176.108.248.203"
+    port: 9443
+    uuid: "277dd0f2-2a43-43bd-b5f1-a5c5d44c3124"
     udp: true
     tls: true
     network: "tcp"
-    servername: "charts.larchstatic.com"
+    servername: "www.io.ozone.ru"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw"
-      short-id: "165001f96060b6bd"
-  - name: "🛡️+Белый+список+РФ+#02+•+VLESS+(1560ms)"
-    type: "vless"
-    server: "185.86.147.204"
-    port: 14443
-    uuid: "32a4a5ea-c444-4487-abb1-77ba7dcb9819"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "gas.rtkdvbr.cc"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/euapws"
-  - name: "🛡️+Белый+список+РФ+#03+•+VLESS+(249ms)"
-    type: "vless"
-    server: "185.134.203.106"
-    port: 443
-    uuid: "3af3f8f0-569f-4dd3-be99-2ef4bfe7867c"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "api.vk.me"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
-  - name: "🛡️+Белый+список+РФ+#04+•+VLESS+(3692ms)"
+      public-key: "im7-98zxWz_OGimQfeoN_Y5p1tAy8KoZCxOe2wOeWS4"
+  - name: "🛡️+Белый+список+РФ+#04+•+VLESS+(1131ms)"
     type: "vless"
     server: "104.21.33.59"
     port: 443
@@ -581,20 +580,20 @@ proxies:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🛡️+Белый+список+РФ+#05+•+VLESS+(1998ms)"
+  - name: "🛡️+Белый+список+РФ+#05+•+VLESS+(765ms)"
     type: "vless"
-    server: "95.129.236.149"
-    port: 443
-    uuid: "774c9b17-929d-464a-bff6-08fa22cc5742"
+    server: "51.21.53.110"
+    port: 34827
+    uuid: "2e5fbe96-76c9-41f4-b738-6fb5e45b2748"
     udp: true
     tls: true
-    network: "ws"
-    servername: "d.nehtar.ru"
+    network: "xhttp"
+    servername: "gateway-sandbox.icloud.com"
     client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "VnuAoDT_z-ZWi-hGp64BIcN5dvIkgMfU9eKxpXolzUc"
+      short-id: "43e7"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -609,11 +608,11 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🛡️+Белый+список+РФ+#01+•+VLESS+(3660ms)"
-      - "🛡️+Белый+список+РФ+#02+•+VLESS+(1560ms)"
-      - "🛡️+Белый+список+РФ+#03+•+VLESS+(249ms)"
-      - "🛡️+Белый+список+РФ+#04+•+VLESS+(3692ms)"
-      - "🛡️+Белый+список+РФ+#05+•+VLESS+(1998ms)"
+      - "🛡️+Белый+список+РФ+#01+•+VLESS+(1701ms)"
+      - "🛡️+Белый+список+РФ+#02+•+VLESS+(938ms)"
+      - "🛡️+Белый+список+РФ+#03+•+VLESS+(2884ms)"
+      - "🛡️+Белый+список+РФ+#04+•+VLESS+(1131ms)"
+      - "🛡️+Белый+список+РФ+#05+•+VLESS+(765ms)"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -622,11 +621,11 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🛡️+Белый+список+РФ+#01+•+VLESS+(3660ms)"
-      - "🛡️+Белый+список+РФ+#02+•+VLESS+(1560ms)"
-      - "🛡️+Белый+список+РФ+#03+•+VLESS+(249ms)"
-      - "🛡️+Белый+список+РФ+#04+•+VLESS+(3692ms)"
-      - "🛡️+Белый+список+РФ+#05+•+VLESS+(1998ms)"
+      - "🛡️+Белый+список+РФ+#01+•+VLESS+(1701ms)"
+      - "🛡️+Белый+список+РФ+#02+•+VLESS+(938ms)"
+      - "🛡️+Белый+список+РФ+#03+•+VLESS+(2884ms)"
+      - "🛡️+Белый+список+РФ+#04+•+VLESS+(1131ms)"
+      - "🛡️+Белый+список+РФ+#05+•+VLESS+(765ms)"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -636,11 +635,11 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🛡️+Белый+список+РФ+#01+•+VLESS+(3660ms)"
-      - "🛡️+Белый+список+РФ+#02+•+VLESS+(1560ms)"
-      - "🛡️+Белый+список+РФ+#03+•+VLESS+(249ms)"
-      - "🛡️+Белый+список+РФ+#04+•+VLESS+(3692ms)"
-      - "🛡️+Белый+список+РФ+#05+•+VLESS+(1998ms)"
+      - "🛡️+Белый+список+РФ+#01+•+VLESS+(1701ms)"
+      - "🛡️+Белый+список+РФ+#02+•+VLESS+(938ms)"
+      - "🛡️+Белый+список+РФ+#03+•+VLESS+(2884ms)"
+      - "🛡️+Белый+список+РФ+#04+•+VLESS+(1131ms)"
+      - "🛡️+Белый+список+РФ+#05+•+VLESS+(765ms)"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
