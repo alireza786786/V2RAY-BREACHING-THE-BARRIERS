@@ -527,9 +527,22 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
+  - name: "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
     type: "vless"
-    server: "95.173.199.78"
+    server: "45.85.118.16"
+    port: 2087
+    uuid: "38a43f18-b4d9-443f-9ff1-4cf9de3d666e"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "valid22.validbv9501.ir"
+    ws-opts:
+      path: "/eyJqdW5rIjoiS0ZJaGhSaG14Z0NMeCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbIjE0Ni4xMDMuMTE0LjEzNCJdfQ"
+      headers:
+        Host: "valid22.validbv9501.ir"
+  - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
+    type: "vless"
+    server: "95.173.199.85"
     port: 8443
     uuid: "394f6981-a782-4779-9a85-e6cf22935d93"
     udp: true
@@ -537,18 +550,6 @@ proxies:
     network: "tcp"
     servername: "ams1.fromblancwithlove.com"
     client-fingerprint: "chrome"
-  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
-    type: "vless"
-    server: "45.85.118.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime55.workers.dev"
   - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
     type: "vless"
     server: "45.12.30.40"
@@ -572,54 +573,9 @@ proxies:
       path: "/"
       headers:
         Host: "vms.lifetime28.workers.dev"
-  - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
+  - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
     type: "vless"
-    server: "95.173.199.85"
-    port: 8443
-    uuid: "394f6981-a782-4779-9a85-e6cf22935d93"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ams1.fromblancwithlove.com"
-    client-fingerprint: "chrome"
-  - name: "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
-    type: "vless"
-    server: "103.126.50.196"
-    port: 8443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8020
-    uuid: "902fb12b-ca33-4575-9a3e-2fbd1ad1a3ba"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
-    type: "vless"
-    server: "45.85.118.16"
-    port: 2087
-    uuid: "38a43f18-b4d9-443f-9ff1-4cf9de3d666e"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "valid22.validbv9501.ir"
-    ws-opts:
-      path: "/eyJqdW5rIjoiS0ZJaGhSaG14Z0NMeCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbIjE0Ni4xMDMuMTE0LjEzNCJdfQ"
-      headers:
-        Host: "valid22.validbv9501.ir"
-  - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
-    type: "vless"
-    server: "95.173.199.118"
+    server: "95.173.199.78"
     port: 8443
     uuid: "394f6981-a782-4779-9a85-e6cf22935d93"
     udp: true
@@ -641,6 +597,50 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
+  - name: "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+    type: "vless"
+    server: "103.126.50.196"
+    port: 8443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
+  - name: "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+    type: "vless"
+    server: "95.173.199.118"
+    port: 8443
+    uuid: "394f6981-a782-4779-9a85-e6cf22935d93"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ams1.fromblancwithlove.com"
+    client-fingerprint: "chrome"
+  - name: "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
+    type: "vless"
+    server: "82.152.132.211"
+    port: 8020
+    uuid: "257aa58b-0b6c-49cb-9bbf-8ef2d5b93177"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
+    type: "vless"
+    server: "45.85.118.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime55.workers.dev"
   - name: "🇷🇴 Romania 🇷🇴"
     type: "ss"
     server: "82.152.132.211"
@@ -678,7 +678,19 @@ proxies:
     tls: true
     network: "tcp"
     servername: "bu2.freeguard.org"
-  - name: "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 114.66ms"
+  - name: "🇷🇴 REALITY|RO🇷🇴 | 38.79.154.181-8443 | 179.71ms"
+    type: "vless"
+    server: "38.79.154.181"
+    port: 8443
+    uuid: "640bc89e-24e6-415c-a995-a00d2835fb5f"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.google.com"
+    reality-opts:
+      public-key: "bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M"
+      short-id: "49d12c44b3fcce8a"
+  - name: "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 173.95ms"
     type: "vless"
     server: "81.180.93.75"
     port: 858
@@ -698,13 +710,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
     udp: true
-  - name: "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-82.152.132.211:8044"
-    type: "ss"
+  - name: "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-82.152.132.211:8025"
+    type: "vless"
     server: "82.152.132.211"
-    port: 8044
-    cipher: "chacha20-ietf-poly1305"
-    password: "DZkFb9Iu0-ccluHbtCL5-jNYxfMc49TG"
+    port: 8025
+    uuid: "41b50b86-1a49-452d-80d7-7eb727ae9b65"
     udp: true
+    tls: true
+    network: "tcp"
+    servername: "graphs.4cdn.de"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U_791618-RYZ65fYbSDqgQsoqwzNck43b8hxdD0wgxg"
+      short-id: "532b4f45fc9993ba"
   - name: "🇷🇴 🌱 - Tel:  @Hddify - 3"
     type: "trojan"
     server: "hakime-kos2.karamoz2.ir"
@@ -714,19 +732,6 @@ proxies:
     tls: true
     network: "xhttp"
     servername: "low-lvl.karamoz2.ir"
-  - name: "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
-    type: "vless"
-    server: "37.46.196.85"
-    port: 8443
-    uuid: "4fb82973-a7f1-4fc2-9958-cb21f5162f06"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "s3.netavex.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Gu_QdtOX6E8pZcYvDWgHKA5dxcit7hrpU27sizCEWXg"
-      short-id: "e0"
   - name: "🇷🇴 >>@oneclickvpnkeys::AE"
     type: "hysteria2"
     server: "85.204.107.178"
@@ -775,15 +780,15 @@ proxies:
     type: "vless"
     server: "82.152.132.211"
     port: 8020
-    uuid: "6703330f-355c-4e68-8a46-66ea48f5447d"
+    uuid: "902fb12b-ca33-4575-9a3e-2fbd1ad1a3ba"
     udp: true
     tls: false
     network: "tcp"
-  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 118ms"
+  - name: "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms-1"
     type: "vless"
     server: "82.152.132.211"
     port: 8020
-    uuid: "257aa58b-0b6c-49cb-9bbf-8ef2d5b93177"
+    uuid: "6703330f-355c-4e68-8a46-66ea48f5447d"
     udp: true
     tls: false
     network: "tcp"
@@ -792,19 +797,6 @@ proxies:
     server: "82.152.132.211"
     port: 8025
     uuid: "54b28771-157e-4d6b-9d6f-31906a59250d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "graphs.4cdn.de"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "U_791618-RYZ65fYbSDqgQsoqwzNck43b8hxdD0wgxg"
-      short-id: "532b4f45fc9993ba"
-  - name: "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 125ms"
-    type: "vless"
-    server: "82.152.132.211"
-    port: 8025
-    uuid: "41b50b86-1a49-452d-80d7-7eb727ae9b65"
     udp: true
     tls: true
     network: "tcp"
@@ -833,6 +825,14 @@ proxies:
     network: "tcp"
     servername: "cdn3-87.vk-cdnvideo.com"
     client-fingerprint: "chrome"
+  - name: "🇷🇴 VLESS 102 t.me/iProxyChannel"
+    type: "vless"
+    server: "cdn3-87.vk-cdnvideo.com"
+    port: 8443
+    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
+    udp: true
+    tls: true
+    network: "tcp"
   - name: "🇷🇴 VLESS 70 t.me/iProxyChannel"
     type: "vless"
     server: "162.249.126.73"
@@ -934,6 +934,15 @@ proxies:
     network: "tcp"
     servername: "cdn7-09.vk-cdnvideo.com"
     client-fingerprint: "chrome"
+  - name: "🇷🇴 VLESS 145 t.me/iProxyChannel"
+    type: "vless"
+    server: "cdn7-09.vk-cdnvideo.com"
+    port: 8443
+    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cdn7-09.vk-cdnvideo.com"
   - name: "🇷🇴 VLESS 170 t.me/iProxyChannel"
     type: "vless"
     server: "77.74.123.168"
@@ -991,6 +1000,15 @@ proxies:
     network: "tcp"
     servername: "cdn3-87.vk-cdnvideo.com"
     client-fingerprint: "chrome"
+  - name: "🇷🇴 VLESS 44 t.me/iProxyChannel"
+    type: "vless"
+    server: "cdn3-87.vk-cdnvideo.com"
+    port: 8443
+    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cdn3-87.vk-cdnvideo.com"
   - name: "🇷🇴 VLESS 98 t.me/iProxyChannel"
     type: "vless"
     server: "162.249.126.69"
@@ -1011,32 +1029,6 @@ proxies:
     network: "tcp"
     servername: "cdn3-87.vk-cdnvideo.com"
     client-fingerprint: "chrome"
-  - name: "🇷🇴 VLESS 117 t.me/iProxyChannel"
-    type: "vless"
-    server: "cdn7-39.vk-cdnvideo.com"
-    port: 8443
-    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
-    udp: true
-    tls: true
-    network: "tcp"
-  - name: "🇷🇴 VLESS 156 t.me/iProxyChannel"
-    type: "vless"
-    server: "cdn7-39.vk-cdnvideo.com"
-    port: 8443
-    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
-    udp: true
-    tls: true
-    network: "tcp"
-    client-fingerprint: "safari"
-  - name: "🇷🇴 VLESS 228 t.me/iProxyChannel"
-    type: "vless"
-    server: "cdn7-39.vk-cdnvideo.com"
-    port: 8443
-    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
-    udp: true
-    tls: true
-    network: "tcp"
-    client-fingerprint: "chrome"
   - name: "🇷🇴 VLESS 122 t.me/iProxyChannel"
     type: "vless"
     server: "cdn9-33.vk-cdnvideo.com"
@@ -1046,6 +1038,16 @@ proxies:
     tls: true
     network: "tcp"
     servername: "cdn9-33.vk-cdnvideo.com"
+    client-fingerprint: "chrome"
+  - name: "🇷🇴 VLESS 89 t.me/iProxyChannel"
+    type: "vless"
+    server: "cdn7-09.vk-cdnvideo.com"
+    port: 8443
+    uuid: "931729a8-3c20-4841-89a1-f18dc9ce0a6f"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cdn7-09.vk-cdnvideo.com"
     client-fingerprint: "chrome"
   - name: "🇷🇴 VLESS 115 t.me/iProxyChannel"
     type: "vless"
@@ -1075,6 +1077,13 @@ proxies:
     network: "tcp"
     servername: "cdn7-39.vk-cdnvideo.com"
     client-fingerprint: "chrome"
+  - name: "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 124ms"
+    type: "ss"
+    server: "82.152.132.211"
+    port: 8044
+    cipher: "chacha20-ietf-poly1305"
+    password: "DZkFb9Iu0-ccluHbtCL5-jNYxfMc49TG"
+    udp: true
   - name: "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 121ms"
     type: "ss"
     server: "82.152.132.211"
@@ -1082,19 +1091,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "6c2PctxQ3UGsUSZVlJnAor_aoI4T5VY4"
     udp: true
-  - name: "🇷🇴 261-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "46.28.67.55"
-    port: 443
-    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
-      short-id: "d06d78e974491b6e"
   - name: "🇷🇴 262-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "46.28.67.55"
@@ -1104,7 +1100,6 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
@@ -1118,12 +1113,26 @@ proxies:
     tls: true
     network: "raw"
     servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
       short-id: "d06d78e974491b6e"
   - name: "🇷🇴 264-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "46.28.67.55"
+    port: 443
+    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU"
+      short-id: "d06d78e974491b6e"
+  - name: "🇷🇴 265-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "46.28.67.55"
     port: 443
@@ -1151,25 +1160,25 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
+      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
       - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
       - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
-      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
-      - "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
-      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-154.46.31.118:443"
+      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+      - "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
       - "🇷🇴 Romania 🇷🇴"
       - "🇷🇴 Romania 🇷🇴-1"
       - "🇷🇴 Romania 🇷🇴-2"
       - "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-      - "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 114.66ms"
+      - "🇷🇴 REALITY|RO🇷🇴 | 38.79.154.181-8443 | 179.71ms"
+      - "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 173.95ms"
       - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-146.70.254.238:1080"
-      - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-82.152.132.211:8044"
+      - "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-82.152.132.211:8025"
       - "🇷🇴 🌱 - Tel:  @Hddify - 3"
-      - "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
       - "🇷🇴 >>@oneclickvpnkeys::AE"
       - "🇷🇴 >>@oneclickvpnkeys::AE-1"
       - "🇷🇴 >>@oneclickvpnkeys::NL"
@@ -1177,11 +1186,11 @@ proxy-groups:
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 120ms"
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 124ms"
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 118ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms-1"
       - "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 122ms"
-      - "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 125ms"
       - "🇷🇴 VLESS 205 t.me/iProxyChannel"
       - "🇷🇴 VLESS 50 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 102 t.me/iProxyChannel"
       - "🇷🇴 VLESS 70 t.me/iProxyChannel"
       - "🇷🇴 VLESS 211 t.me/iProxyChannel"
       - "🇷🇴 VLESS 203 t.me/iProxyChannel"
@@ -1192,26 +1201,27 @@ proxy-groups:
       - "🇷🇴 VLESS 225 t.me/iProxyChannel"
       - "🇷🇴 VLESS 119 t.me/iProxyChannel"
       - "🇷🇴 VLESS 93 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 145 t.me/iProxyChannel"
       - "🇷🇴 VLESS 170 t.me/iProxyChannel"
       - "🇷🇴 VLESS 116 t.me/iProxyChannel"
       - "🇷🇴 VLESS 129 t.me/iProxyChannel"
       - "🇷🇴 VLESS 71 t.me/iProxyChannel"
       - "🇷🇴 VLESS 130 t.me/iProxyChannel"
       - "🇷🇴 VLESS 33 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 44 t.me/iProxyChannel"
       - "🇷🇴 VLESS 98 t.me/iProxyChannel"
       - "🇷🇴 VLESS 73 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 117 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 156 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 228 t.me/iProxyChannel"
       - "🇷🇴 VLESS 122 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 89 t.me/iProxyChannel"
       - "🇷🇴 VLESS 115 t.me/iProxyChannel"
       - "🇷🇴 VLESS 100 t.me/iProxyChannel"
       - "🇷🇴 VLESS 107 t.me/iProxyChannel"
+      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 124ms"
       - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 121ms"
-      - "🇷🇴 261-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 262-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 263-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 264-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 265-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1220,25 +1230,25 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
+      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
       - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
       - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
-      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
-      - "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
-      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-154.46.31.118:443"
+      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+      - "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
       - "🇷🇴 Romania 🇷🇴"
       - "🇷🇴 Romania 🇷🇴-1"
       - "🇷🇴 Romania 🇷🇴-2"
       - "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-      - "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 114.66ms"
+      - "🇷🇴 REALITY|RO🇷🇴 | 38.79.154.181-8443 | 179.71ms"
+      - "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 173.95ms"
       - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-146.70.254.238:1080"
-      - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-82.152.132.211:8044"
+      - "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-82.152.132.211:8025"
       - "🇷🇴 🌱 - Tel:  @Hddify - 3"
-      - "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
       - "🇷🇴 >>@oneclickvpnkeys::AE"
       - "🇷🇴 >>@oneclickvpnkeys::AE-1"
       - "🇷🇴 >>@oneclickvpnkeys::NL"
@@ -1246,11 +1256,11 @@ proxy-groups:
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 120ms"
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 124ms"
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 118ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms-1"
       - "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 122ms"
-      - "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 125ms"
       - "🇷🇴 VLESS 205 t.me/iProxyChannel"
       - "🇷🇴 VLESS 50 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 102 t.me/iProxyChannel"
       - "🇷🇴 VLESS 70 t.me/iProxyChannel"
       - "🇷🇴 VLESS 211 t.me/iProxyChannel"
       - "🇷🇴 VLESS 203 t.me/iProxyChannel"
@@ -1261,26 +1271,27 @@ proxy-groups:
       - "🇷🇴 VLESS 225 t.me/iProxyChannel"
       - "🇷🇴 VLESS 119 t.me/iProxyChannel"
       - "🇷🇴 VLESS 93 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 145 t.me/iProxyChannel"
       - "🇷🇴 VLESS 170 t.me/iProxyChannel"
       - "🇷🇴 VLESS 116 t.me/iProxyChannel"
       - "🇷🇴 VLESS 129 t.me/iProxyChannel"
       - "🇷🇴 VLESS 71 t.me/iProxyChannel"
       - "🇷🇴 VLESS 130 t.me/iProxyChannel"
       - "🇷🇴 VLESS 33 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 44 t.me/iProxyChannel"
       - "🇷🇴 VLESS 98 t.me/iProxyChannel"
       - "🇷🇴 VLESS 73 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 117 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 156 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 228 t.me/iProxyChannel"
       - "🇷🇴 VLESS 122 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 89 t.me/iProxyChannel"
       - "🇷🇴 VLESS 115 t.me/iProxyChannel"
       - "🇷🇴 VLESS 100 t.me/iProxyChannel"
       - "🇷🇴 VLESS 107 t.me/iProxyChannel"
+      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 124ms"
       - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 121ms"
-      - "🇷🇴 261-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 262-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 263-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 264-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 265-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1290,25 +1301,25 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
-      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
+      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
       - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.40:8880"
       - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.12.30.30:8880"
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.85:8443"
-      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
-      - "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
-      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-45.85.118.16:2087"
-      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.78:8443"
       - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-154.46.31.118:443"
+      - "🇷🇴 🔒 VL-WS-TLS 🇷🇴 RO-103.126.50.196:8443"
+      - "🇷🇴 🔒 VL-TCP-TLS 🇷🇴 RO-95.173.199.118:8443"
+      - "🇷🇴 🔒 VL-TCP-NONE 🇷🇴 RO-82.152.132.211:8020"
+      - "🇷🇴 🔒 VL-WS-NONE 🇷🇴 RO-45.85.118.50:8880"
       - "🇷🇴 Romania 🇷🇴"
       - "🇷🇴 Romania 🇷🇴-1"
       - "🇷🇴 Romania 🇷🇴-2"
       - "🇷🇴 🔒 TR-TCP-TLS 🇷🇴 RO-38.180.35.145:443"
-      - "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 114.66ms"
+      - "🇷🇴 REALITY|RO🇷🇴 | 38.79.154.181-8443 | 179.71ms"
+      - "🇷🇴 REALITY|RO🇷🇴 | 81.180.93.75-858 | 173.95ms"
       - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-146.70.254.238:1080"
-      - "🇷🇴 🔒 SS-TCP-NA 🇷🇴 RO-82.152.132.211:8044"
+      - "🇷🇴 🔒 VL-TCP-RLT 🇷🇴 RO-82.152.132.211:8025"
       - "🇷🇴 🌱 - Tel:  @Hddify - 3"
-      - "🇷🇴 🔒 VL-XHTTP-RLT 🇷🇴 RO-37.46.196.85:8443"
       - "🇷🇴 >>@oneclickvpnkeys::AE"
       - "🇷🇴 >>@oneclickvpnkeys::AE-1"
       - "🇷🇴 >>@oneclickvpnkeys::NL"
@@ -1316,11 +1327,11 @@ proxy-groups:
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 120ms"
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 124ms"
       - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms"
-      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 118ms"
+      - "🇷🇴 🆔madshopx 🔓 VL-TCP-N/A ❔ XX 125ms-1"
       - "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 122ms"
-      - "🇷🇴 🆔madshopx 🔒 VL-TCP- ❔ XX 125ms"
       - "🇷🇴 VLESS 205 t.me/iProxyChannel"
       - "🇷🇴 VLESS 50 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 102 t.me/iProxyChannel"
       - "🇷🇴 VLESS 70 t.me/iProxyChannel"
       - "🇷🇴 VLESS 211 t.me/iProxyChannel"
       - "🇷🇴 VLESS 203 t.me/iProxyChannel"
@@ -1331,26 +1342,27 @@ proxy-groups:
       - "🇷🇴 VLESS 225 t.me/iProxyChannel"
       - "🇷🇴 VLESS 119 t.me/iProxyChannel"
       - "🇷🇴 VLESS 93 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 145 t.me/iProxyChannel"
       - "🇷🇴 VLESS 170 t.me/iProxyChannel"
       - "🇷🇴 VLESS 116 t.me/iProxyChannel"
       - "🇷🇴 VLESS 129 t.me/iProxyChannel"
       - "🇷🇴 VLESS 71 t.me/iProxyChannel"
       - "🇷🇴 VLESS 130 t.me/iProxyChannel"
       - "🇷🇴 VLESS 33 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 44 t.me/iProxyChannel"
       - "🇷🇴 VLESS 98 t.me/iProxyChannel"
       - "🇷🇴 VLESS 73 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 117 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 156 t.me/iProxyChannel"
-      - "🇷🇴 VLESS 228 t.me/iProxyChannel"
       - "🇷🇴 VLESS 122 t.me/iProxyChannel"
+      - "🇷🇴 VLESS 89 t.me/iProxyChannel"
       - "🇷🇴 VLESS 115 t.me/iProxyChannel"
       - "🇷🇴 VLESS 100 t.me/iProxyChannel"
       - "🇷🇴 VLESS 107 t.me/iProxyChannel"
+      - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 124ms"
       - "🇷🇴 🆔madshopx 🔒 SS-TCP-TLS ❔ XX 121ms"
-      - "🇷🇴 261-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 262-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 263-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
       - "🇷🇴 264-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
+      - "🇷🇴 265-🇷🇴 RO tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
