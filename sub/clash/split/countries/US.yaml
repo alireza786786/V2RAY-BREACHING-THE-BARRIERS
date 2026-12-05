@@ -6001,13 +6001,6 @@ proxies:
     client-fingerprint: "unsafe"
     ws-opts:
       path: "/tyxyws"
-  - name: "🇺🇸 Hong Kong 🇭🇰-1"
-    type: "hysteria2"
-    server: "vpn-hk-004.fastervpn.world"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "vpn-hk-004.fastervpn.world"
-    skip-cert-verify: true
   - name: "🇺🇸 United States 🇺🇸-144"
     type: "hysteria2"
     server: "64.32.13.230"
@@ -6099,24 +6092,6 @@ proxies:
       path: "/pulse"
       headers:
         Host: "parsa-panel-u48we.wotic15356.workers.dev"
-  - name: "🇺🇸 United Kingdom 🇬🇧"
-    type: "trojan"
-    server: "sclass-b1.catcat321.com"
-    port: 20020
-    password: "d7563108-615c-4338-a7bd-77f359869a4a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "hk.catxstar.com"
-  - name: "🇺🇸 United Kingdom 🇬🇧-1"
-    type: "trojan"
-    server: "sclass-01.catcat321.com"
-    port: 20128
-    password: "d7563108-615c-4338-a7bd-77f359869a4a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "hk.catxstar.com"
   - name: "🇺🇸 🔒 TR-TCP-TLS 🇺🇸 US-216.152.156.81:443"
     type: "trojan"
     server: "216.152.156.81"
@@ -10401,6 +10376,43 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI"
+  - name: "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.09ms"
+    type: "vless"
+    server: "167.82.0.1"
+    port: 80
+    uuid: "0058c215-ab1e-400c-a403-b5b2fda7e846"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "max-gb1.global.ssl.fastly.net"
+  - name: "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 48.73ms"
+    type: "trojan"
+    server: "199.232.78.160"
+    port: 443
+    password: "mitivpn"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.akamai.steamstatic.com"
+    ws-opts:
+      headers:
+        Host: "blog----mitivpn.global.ssl.fastly.net"
+  - name: "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 6.1ms"
+    type: "trojan"
+    server: "199.232.78.160"
+    port: 443
+    password: "mitivpn"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "community.fastly.steamstatic.com"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "mitivpn-mitivpn.ac.ir"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -10859,7 +10871,6 @@ proxy-groups:
       - "🇺🇸 Brazil 🇧🇷-1"
       - "🇺🇸 Germany 🇩🇪-2"
       - "🇺🇸 United States 🇺🇸-143"
-      - "🇺🇸 Hong Kong 🇭🇰-1"
       - "🇺🇸 United States 🇺🇸-144"
       - "🇺🇸 United States 🇺🇸-145"
       - "🇺🇸 United States 🇺🇸-146"
@@ -10872,8 +10883,6 @@ proxy-groups:
       - "🇺🇸 United States 🇺🇸-153"
       - "🇺🇸 United States 🇺🇸-154"
       - "🇺🇸 United States 🇺🇸-155"
-      - "🇺🇸 United Kingdom 🇬🇧"
-      - "🇺🇸 United Kingdom 🇬🇧-1"
       - "🇺🇸 🔒 TR-TCP-TLS 🇺🇸 US-216.152.156.81:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-216.24.57.1:443"
@@ -11215,6 +11224,9 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 12.71ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 12.56ms"
       - "🇺🇸 REALITY|US🇺🇸 | xray2-direct-mci1-fs-ce.freesocks.work-443 | 29.26ms"
+      - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.09ms"
+      - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 48.73ms"
+      - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 6.1ms"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -11667,7 +11679,6 @@ proxy-groups:
       - "🇺🇸 Brazil 🇧🇷-1"
       - "🇺🇸 Germany 🇩🇪-2"
       - "🇺🇸 United States 🇺🇸-143"
-      - "🇺🇸 Hong Kong 🇭🇰-1"
       - "🇺🇸 United States 🇺🇸-144"
       - "🇺🇸 United States 🇺🇸-145"
       - "🇺🇸 United States 🇺🇸-146"
@@ -11680,8 +11691,6 @@ proxy-groups:
       - "🇺🇸 United States 🇺🇸-153"
       - "🇺🇸 United States 🇺🇸-154"
       - "🇺🇸 United States 🇺🇸-155"
-      - "🇺🇸 United Kingdom 🇬🇧"
-      - "🇺🇸 United Kingdom 🇬🇧-1"
       - "🇺🇸 🔒 TR-TCP-TLS 🇺🇸 US-216.152.156.81:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-216.24.57.1:443"
@@ -12023,6 +12032,9 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 12.71ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 12.56ms"
       - "🇺🇸 REALITY|US🇺🇸 | xray2-direct-mci1-fs-ce.freesocks.work-443 | 29.26ms"
+      - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.09ms"
+      - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 48.73ms"
+      - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 6.1ms"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -12476,7 +12488,6 @@ proxy-groups:
       - "🇺🇸 Brazil 🇧🇷-1"
       - "🇺🇸 Germany 🇩🇪-2"
       - "🇺🇸 United States 🇺🇸-143"
-      - "🇺🇸 Hong Kong 🇭🇰-1"
       - "🇺🇸 United States 🇺🇸-144"
       - "🇺🇸 United States 🇺🇸-145"
       - "🇺🇸 United States 🇺🇸-146"
@@ -12489,8 +12500,6 @@ proxy-groups:
       - "🇺🇸 United States 🇺🇸-153"
       - "🇺🇸 United States 🇺🇸-154"
       - "🇺🇸 United States 🇺🇸-155"
-      - "🇺🇸 United Kingdom 🇬🇧"
-      - "🇺🇸 United Kingdom 🇬🇧-1"
       - "🇺🇸 🔒 TR-TCP-TLS 🇺🇸 US-216.152.156.81:443"
       - "🇺🇸 🔒 TR-WS-TLS 🇺🇸 US-167.82.101.75:443"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-216.24.57.1:443"
@@ -12832,6 +12841,9 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 12.71ms"
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 12.56ms"
       - "🇺🇸 REALITY|US🇺🇸 | xray2-direct-mci1-fs-ce.freesocks.work-443 | 29.26ms"
+      - "🇺🇸 US🇺🇸 | max-gb1.global.ssl.fastly.net-80 | 6.09ms"
+      - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 48.73ms"
+      - "🇺🇸 US🇺🇸 | community.fastly.steamstatic.com-443 | 6.1ms"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
