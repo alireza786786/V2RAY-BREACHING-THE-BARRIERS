@@ -599,27 +599,15 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇮🇳 US🇺🇸 | play.google.com-443 | 5.41ms"
-    type: "vless"
-    server: "49.50.76.194"
-    port: 443
-    uuid: "a2d7890a-5451-4470-9300-a059792924bb"
+  - name: "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 256.37ms"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇮🇳 REALITY|IN🇮🇳 | 178.212.35.198-443 | 219.88ms"
-    type: "vless"
-    server: "178.212.35.198"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+236ms"
+  - name: "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+239.78ms"
     type: "ss"
     server: "64.227.160.216"
     port: 12502
@@ -646,15 +634,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "f8f7aCzcPKbsF8p3"
     udp: true
-  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN45|1.7MB/s|DNSOK|GPT⁺"
-    type: "vmess"
-    server: "152.67.8.205"
-    port: 80
-    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+    type: "vless"
+    server: "178.212.35.198"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     udp: true
-  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN50|608KB/s|DNSOK|GPT⁺-IN"
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN40|1.7MB/s|DNSOK|GPT⁺-IN"
     type: "vless"
     server: "13.140.56.100"
     port: 14430
@@ -664,6 +656,19 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/vless"
+  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN41|850KB/s|DNSOK|GPT⁺-IN"
+    type: "vless"
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    udp: true
+    tls: false
+    network: "ws"
+    servername: "13.140.56.100"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "13.140.56.100"
   - name: "🇮🇳 Rose | 🇮🇳 IN | SS | 384"
     type: "ss"
     server: "64.227.160.216"
@@ -671,6 +676,20 @@ proxies:
     cipher: "aes-128-gcm"
     password: "Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH"
     udp: true
+  - name: "🇮🇳 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 233ms"
+    type: "vless"
+    server: "wallweb-f078.shipzo.tech"
+    port: 443
+    uuid: "781d1198-acd2-4aa9-a823-6452b469a330"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "wallweb-f078.shipzo.tech"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "wallweb-f078.shipzo.tech"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -691,14 +710,15 @@ proxy-groups:
       - "🇮🇳 France 🇫🇷"
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
-      - "🇮🇳 US🇺🇸 | play.google.com-443 | 5.41ms"
-      - "🇮🇳 REALITY|IN🇮🇳 | 178.212.35.198-443 | 219.88ms"
-      - "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+236ms"
+      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 256.37ms"
+      - "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+239.78ms"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN45|1.7MB/s|DNSOK|GPT⁺"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN50|608KB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN40|1.7MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN41|850KB/s|DNSOK|GPT⁺-IN"
       - "🇮🇳 Rose | 🇮🇳 IN | SS | 384"
+      - "🇮🇳 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 233ms"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -713,14 +733,15 @@ proxy-groups:
       - "🇮🇳 France 🇫🇷"
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
-      - "🇮🇳 US🇺🇸 | play.google.com-443 | 5.41ms"
-      - "🇮🇳 REALITY|IN🇮🇳 | 178.212.35.198-443 | 219.88ms"
-      - "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+236ms"
+      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 256.37ms"
+      - "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+239.78ms"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN45|1.7MB/s|DNSOK|GPT⁺"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN50|608KB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN40|1.7MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN41|850KB/s|DNSOK|GPT⁺-IN"
       - "🇮🇳 Rose | 🇮🇳 IN | SS | 384"
+      - "🇮🇳 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 233ms"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -736,14 +757,15 @@ proxy-groups:
       - "🇮🇳 France 🇫🇷"
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
-      - "🇮🇳 US🇺🇸 | play.google.com-443 | 5.41ms"
-      - "🇮🇳 REALITY|IN🇮🇳 | 178.212.35.198-443 | 219.88ms"
-      - "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+236ms"
+      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 256.37ms"
+      - "🇮🇳 IN🇮🇳+|+64.227.160.216-12502+|+239.78ms"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN45|1.7MB/s|DNSOK|GPT⁺"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN50|608KB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN40|1.7MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN41|850KB/s|DNSOK|GPT⁺-IN"
       - "🇮🇳 Rose | 🇮🇳 IN | SS | 384"
+      - "🇮🇳 🆔ar14n24b 🔒 VL-WS-N/A ❔ XX 233ms"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
