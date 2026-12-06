@@ -527,31 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
-    type: "vless"
-    server: "92.53.188.36"
-    port: 443
-    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "pqh23v4.hiddendom.shop"
-    alpn:
-      - "h3"
-      - "h2"
-      - "http/1.1"
-  - name: "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
-    type: "vless"
-    server: "92.53.189.40"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime19.workers.dev"
   - name: "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
     type: "vless"
     server: "92.53.188.30"
@@ -564,21 +539,19 @@ proxies:
       path: "/"
       headers:
         Host: "vms.lifetime18.workers.dev"
-  - name: "🇸🇮 🇩🇪 | @WhiteDNS | DE479|23.8MB/s|DNSOK|GPT⁺-DE"
+  - name: "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
     type: "vless"
-    server: "92.53.191.123"
-    port: 443
-    uuid: "1d16c6e0-1bbe-435b-b661-90043fee999c"
+    server: "92.53.189.40"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
     udp: true
-    tls: true
+    tls: false
     network: "ws"
-    servername: "notls.lukongtou.eu.org"
-    client-fingerprint: "chrome"
     ws-opts:
-      path: "/Telegram-WangCai2"
+      path: "/"
       headers:
-        Host: "notls.lukongtou.eu.org"
-  - name: "🇸🇮 052-🇩🇪 DE ws-tls ✂️@GheychiAmoozesh"
+        Host: "vms.lifetime19.workers.dev"
+  - name: "🇸🇮 Slovenia 🇸🇮"
     type: "vless"
     server: "xray-bzvhnc.cranl.net"
     port: 443
@@ -587,11 +560,24 @@ proxies:
     tls: true
     network: "ws"
     servername: "xray-bzvhnc.cranl.net"
-    client-fingerprint: "chrome"
     ws-opts:
       path: "/vless"
       headers:
         Host: "xray-bzvhnc.cranl.net"
+  - name: "🇸🇮 052-🇩🇪 DE ws-tls ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "xray-c02-3pkt1e.cranl.net"
+    port: 443
+    uuid: "7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "xray-c02-3pkt1e.cranl.net"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "xray-c02-3pkt1e.cranl.net"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -606,10 +592,9 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
-      - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
-      - "🇸🇮 🇩🇪 | @WhiteDNS | DE479|23.8MB/s|DNSOK|GPT⁺-DE"
+      - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
+      - "🇸🇮 Slovenia 🇸🇮"
       - "🇸🇮 052-🇩🇪 DE ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
@@ -619,10 +604,9 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
-      - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
-      - "🇸🇮 🇩🇪 | @WhiteDNS | DE479|23.8MB/s|DNSOK|GPT⁺-DE"
+      - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
+      - "🇸🇮 Slovenia 🇸🇮"
       - "🇸🇮 052-🇩🇪 DE ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
@@ -633,10 +617,9 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇸🇮 🔒 VL-GRPC-TLS 🇸🇮 SI-92.53.188.36:443"
-      - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
       - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.188.30:8880"
-      - "🇸🇮 🇩🇪 | @WhiteDNS | DE479|23.8MB/s|DNSOK|GPT⁺-DE"
+      - "🇸🇮 🔒 VL-WS-NONE 🇸🇮 SI-92.53.189.40:8880"
+      - "🇸🇮 Slovenia 🇸🇮"
       - "🇸🇮 052-🇩🇪 DE ws-tls ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
