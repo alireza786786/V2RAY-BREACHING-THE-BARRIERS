@@ -527,30 +527,36 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🛡️+Белый+список+РФ+#11+•+HYSTERIA2+(2192ms)"
-    type: "hysteria2"
-    server: "31.58.118.183"
+  - name: "🛡️+Белый+список+РФ+#01+•+VLESS+(3308ms)"
+    type: "vless"
+    server: "185.91.52.241"
     port: 443
-    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
-    sni: "dc1.evilnet.lat"
-  - name: "🛡️+Белый+список+РФ+#20+•+HYSTERIA2+(2705ms)"
-    type: "hysteria2"
-    server: "128.254.186.113"
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "mother-earth.fyi"
-  - name: "🛡️+Белый+список+РФ+#21+•+HYSTERIA2+(345ms)"
-    type: "hysteria2"
-    server: "91.211.27.231"
-    port: 42848
-    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
-  - name: "🛡️+Белый+список+РФ+#22+•+HYSTERIA2+(2354ms)"
-    type: "hysteria2"
-    server: "hy2.u-xo.ru"
-    port: 25443
-    password: "BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA"
-    sni: "hy2.u-xo.ru"
-  - name: "🛡️+Белый+список+РФ+#01+•+VLESS+(1798ms)"
+    uuid: "97d77144-5d92-41dd-994c-c4a3004fe4f0"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "termonix.org"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "1G7F-iW6LyXQcTzQhLhA_BavfAHoxpbTlCa2r96GgnM"
+      short-id: "2366307c5e311f9f"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🛡️+Белый+список+РФ+#02+•+VLESS+(414ms)"
+    type: "vless"
+    server: "46.243.235.0"
+    port: 443
+    uuid: "bfb5689c-90f4-4a0e-99fb-5f44f4faca92"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "api-maps.yandex.ru"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg"
+      short-id: "9400f1b21cb5"
+  - name: "🛡️+Белый+список+РФ+#03+•+VLESS+(997ms)"
     type: "vless"
     server: "196.242.10.64"
     port: 443
@@ -565,11 +571,38 @@ proxies:
       short-id: "93dc5bd3c245edc3"
     grpc-opts:
       grpc-service-name: "6b8f273de0a8"
-  - name: "🛡️+Белый+список+РФ+#02+•+VLESS+(1639ms)"
+  - name: "🛡️+Белый+список+РФ+#04+•+VLESS+(2343ms)"
+    type: "vless"
+    server: "188.225.39.147"
+    port: 443
+    uuid: "1f1998e4-6714-44bb-85e0-3e67a4ea3d58"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "community-13c.paruscamp.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "xIKQBj2hC56m7ybt0JVWWeuxYtkVf9vxHNOLDOuLqVE"
+      short-id: "a11c5d3e82b04719"
+  - name: "🛡️+Белый+список+РФ+#05+•+VLESS+(1507ms)"
+    type: "vless"
+    server: "82.202.180.133"
+    port: 443
+    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "smart-api02.burevestnik.io"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI"
+  - name: "🛡️+Белый+список+РФ+#06+•+VLESS+(996ms)"
     type: "vless"
     server: "185.178.208.140"
     port: 443
-    uuid: "4746edeb-a879-4f9d-aea6-890e927d202a"
+    uuid: "90dff88b-715c-46e9-b3e1-3752582a4163"
     udp: true
     tls: true
     network: "ws"
@@ -579,34 +612,85 @@ proxies:
       - "http/1.1"
     ws-opts:
       path: "/api/v2/client/session/connect"
-  - name: "🛡️+Белый+список+РФ+#03+•+VLESS+(1653ms)"
+  - name: "🛡️+Белый+список+РФ+#08+•+VLESS+(1458ms)"
     type: "vless"
-    server: "37.139.42.179"
-    port: 443
-    uuid: "82a74b8f-761b-43fe-9d9e-ac55b38d8c7d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "vivozim.vyvoz-musora.cc"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/e8ws"
-  - name: "🛡️+Белый+список+РФ+#04+•+VLESS+(3958ms)"
-    type: "vless"
-    server: "zzzzzzzz.66-02.kdns.fr"
+    server: "0.66-02.kdns.fr"
     port: 443
     uuid: "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
     udp: true
     tls: true
     network: "grpc"
-    servername: "zzzzzzzz.66-02.kdns.fr"
+    servername: "0.66-02.kdns.fr"
     client-fingerprint: "firefox"
     alpn:
       - "h2"
       - "http/1.1"
     grpc-opts:
       grpc-service-name: "h7T8PrjRuTRhenY9KLDNo"
-  - name: "🛡️+Белый+список+РФ+#05+•+VLESS+(2921ms)"
+  - name: "🛡️+Белый+список+РФ+#09+•+VLESS+(879ms)"
+    type: "vless"
+    server: "185.178.208.167"
+    port: 443
+    uuid: "c2b17066-5386-0001-803b-5e652c0528f9"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "trx.tools"
+    client-fingerprint: "firefox"
+    ws-opts:
+      path: "/session"
+      headers:
+        Host: "api.14887277.xyz"
+  - name: "🛡️+Белый+список+РФ+#10+•+VLESS+(486ms)"
+    type: "vless"
+    server: "165.22.99.110"
+    port: 443
+    uuid: "9e6de9ae-8c01-403b-a4eb-0ce846d3734c"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "6t.us.ci"
+    client-fingerprint: "firefox"
+    ws-opts:
+      path: "/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048"
+      headers:
+        Host: "6t.us.ci"
+  - name: "🛡️+Белый+список+РФ+#11+•+VLESS+(992ms)"
+    type: "vless"
+    server: "37.139.42.179"
+    port: 443
+    uuid: "14185c26-c66d-450b-ac76-8718af263464"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "vivozim.vyvoz-musora.cc"
+    client-fingerprint: "edge"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/e8ws"
+  - name: "🛡️+Белый+список+РФ+#12+•+VLESS+(1067ms)"
+    type: "vless"
+    server: "188.225.72.206"
+    port: 443
+    uuid: "9f53c7ca-9f9e-4eff-8c10-5efd7f1e4ee9"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "biodzen.com"
+    client-fingerprint: "firefox"
+  - name: "🛡️+Белый+список+РФ+#13+•+VLESS+(1070ms)"
+    type: "vless"
+    server: "196.198.111.213"
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "6b128932-v4.cervantes.org.uk"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+  - name: "🛡️+Белый+список+РФ+#14+•+VLESS+(474ms)"
     type: "vless"
     server: "188.225.77.179"
     port: 54002
@@ -620,176 +704,151 @@ proxies:
     reality-opts:
       public-key: "1WWCm1gHVrghowSVLWlBq_ofcJThgEYUclB1oR22bBg"
       short-id: "3190c903"
-  - name: "🛡️+Белый+список+РФ+#06+•+VLESS+(833ms)"
+  - name: "🛡️+Белый+список+РФ+#15+•+VLESS+(896ms)"
     type: "vless"
-    server: "5.45.82.23"
-    port: 443
-    uuid: "a7970b8b-800b-45b6-8533-0ba6c37bd18b"
+    server: "185.112.59.174"
+    port: 8454
+    uuid: "db8494dd-389e-4bda-985a-14f79ccabe79"
     udp: true
     tls: true
     network: "tcp"
-    servername: "tr.staticedge.cloud"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4"
-      short-id: "3019a6f3ed332ef1"
-  - name: "🛡️+Белый+список+РФ+#07+•+VLESS+(344ms)"
-    type: "vless"
-    server: "95.174.92.199"
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "user-ru24.nfnpx.online"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30"
-      short-id: "ce4cd8d433634055"
-  - name: "🛡️+Белый+список+РФ+#08+•+VLESS+(354ms)"
-    type: "vless"
-    server: "nl-ams-ovh-01.kolhoz.fuck-rkn.xyz"
-    port: 443
-    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "crops-video.download"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-  - name: "🛡️+Белый+список+РФ+#09+•+VLESS+(564ms)"
-    type: "vless"
-    server: "80.71.227.88"
-    port: 443
-    uuid: "a23ac1b5-6644-4140-901f-bb5b2d509578"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "www.google.com"
+    servername: "browser.yandex.com"
     client-fingerprint: "qq"
+    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "H_r0aNSJpwtE5qVyYymI0bQt2p3FA6OWfwEss7Qo734"
-      short-id: "8826"
-  - name: "🛡️+Белый+список+РФ+#10+•+VLESS+(795ms)"
+      public-key: "U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw"
+  - name: "🛡️+Белый+список+РФ+#16+•+VLESS+(1256ms)"
     type: "vless"
-    server: "55661dt.nl9.hopnode.icu"
+    server: "188.225.27.143"
+    port: 12496
+    uuid: "bac054cd-b0b1-4d0f-8fad-bd5bc9f674b8"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "wn-pl48.static-s3.org"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JdsB3W33JqOi3Qrch0ygwdmaOQoIvQB3k8PuI6Jb5wo"
+      short-id: "5890d1f2e89b470f"
+  - name: "🛡️+Белый+список+РФ+#17+•+VLESS+(905ms)"
+    type: "vless"
+    server: "45.144.221.119"
+    port: 8443
+    uuid: "26d880d8-d25e-4ef6-8df7-d011cc890ddd"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "uk.premgame.ru"
+    client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "AtXqS-L1r3dSuJJnrsChZ9owoREXOUEp5OtKx_5pA3E"
+      short-id: "da6e2825797e4402"
+  - name: "🛡️+Белый+список+РФ+#18+•+VLESS+(1691ms)"
+    type: "vless"
+    server: "82.29.36.252"
+    port: 443
+    uuid: "df0afe5d-4300-43fa-ae10-fece8bc90ee4"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.mtr.com.hk"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "N-fcZsehZk3eIoo3bfjCdtYXsy1luM9Iz6LscVEr33U"
+  - name: "🛡️+Белый+список+РФ+#19+•+VLESS+(971ms)"
+    type: "vless"
+    server: "a5f590g.nl9.hopnode.icu"
     port: 443
     uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "55661dt.nl9.hopnode.icu"
+    network: "grpc"
+    servername: "a5f590g.nl9.hopnode.icu"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-  - name: "🛡️+Белый+список+РФ+#12+•+VLESS+(1240ms)"
+      public-key: "i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ"
+      short-id: "fc8e5fe34703dbb7"
+    grpc-opts:
+      grpc-service-name: "929bd1552ca3"
+  - name: "🛡️+Белый+список+РФ+#20+•+VLESS+(371ms)"
     type: "vless"
-    server: "104.21.33.59"
+    server: "116.206.93.33"
+    port: 443
+    uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.apple.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI"
+      short-id: "9b395e284c122848"
+  - name: "🛡️+Белый+список+РФ+#21+•+VLESS+(660ms)"
+    type: "vless"
+    server: "v.bitfabric.cam"
+    port: 8443
+    uuid: "cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.samsung.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "t3_lYwAzOxawbJchuplGhZ0rrVHWdZ7WL9I6rtdrj2Q"
+      short-id: "e7d6981b4dbfd021"
+  - name: "🛡️+Белый+список+РФ+#22+•+VLESS+(702ms)"
+    type: "vless"
+    server: "213.226.112.202"
+    port: 443
+    uuid: "b18f514c-091b-494b-ab66-9f8c984cda80"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "max.ru"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "gACz-GEVoZItAhyJvEXgqT1CVP_yUkFnL1LRSvPy2S4"
+      short-id: "c9fc444a"
+  - name: "🛡️+Белый+список+РФ+#23+•+VLESS+(266ms)"
+    type: "vless"
+    server: "132.243.65.32"
+    port: 443
+    uuid: "60fd22ae-bae4-4813-9232-398b22652bd8"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "player.vimeo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI"
+  - name: "🛡️+Белый+список+РФ+#24+•+VLESS+(3498ms)"
+    type: "vless"
+    server: "104.16.111.202"
     port: 443
     uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
     udp: true
     tls: true
     network: "ws"
     servername: "jp3.yohototo.top"
-    client-fingerprint: "firefox"
+    client-fingerprint: "edge"
     ws-opts:
       path: "/tyxyws"
       headers:
         Host: "jp3.yohototo.top"
-  - name: "🛡️+Белый+список+РФ+#13+•+VLESS+(573ms)"
-    type: "vless"
-    server: "nl.alpheratzz.org"
-    port: 8443
-    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+  - name: "🛡️+Белый+список+РФ+#07+•+TROJAN+(1441ms)"
+    type: "trojan"
+    server: "46.173.17.131"
+    port: 443
+    password: "O7F9vNndhp"
     udp: true
     tls: true
     network: "tcp"
-    servername: "api-v2-6b128932.vmagnum.win"
-    client-fingerprint: "safari"
-    flow: "xtls-rprx-vision"
-  - name: "🛡️+Белый+список+РФ+#14+•+VLESS+(3196ms)"
-    type: "vless"
-    server: "95.129.236.76"
-    port: 443
-    uuid: "06fb0c3d-0678-4364-9212-e0e8a3668efa"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "data.gitpacket.pro"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  - name: "🛡️+Белый+список+РФ+#15+•+VLESS+(829ms)"
-    type: "vless"
-    server: "net-v.bitfabric.cam"
-    port: 443
-    uuid: "cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "net-v.bitfabric.cam"
-    client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/c97ad0fae176"
-      headers:
-        Host: "net-v.bitfabric.cam"
-  - name: "🛡️+Белый+список+РФ+#16+•+VLESS+(274ms)"
-    type: "vless"
-    server: "196.240.5.23"
-    port: 443
-    uuid: "7c22b419-0b90-4cde-a197-88fc6a7aaeef"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "7c22b419.ferrin.uk"
-    client-fingerprint: "firefox"
-  - name: "🛡️+Белый+список+РФ+#17+•+VLESS+(511ms)"
-    type: "vless"
-    server: "45.145.56.45"
-    port: 443
-    uuid: "c23c9520-ae93-4380-8328-921fd7bedc5f"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "45.145.56.78"
-    client-fingerprint: "edge"
-    alpn:
-      - "http/1.1"
-  - name: "🛡️+Белый+список+РФ+#18+•+VLESS+(1528ms)"
-    type: "vless"
-    server: "45.38.143.210"
-    port: 30584
-    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "m.vk.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
-      short-id: "67ece882d65d0f1a"
-  - name: "🛡️+Белый+список+РФ+#19+•+VLESS+(287ms)"
-    type: "vless"
-    server: "195.216.168.239"
-    port: 9543
-    uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "storage.yandexcloud.net"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
-      short-id: "123abcdf"
+    servername: "46.173.17.131"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -804,28 +863,30 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🛡️+Белый+список+РФ+#11+•+HYSTERIA2+(2192ms)"
-      - "🛡️+Белый+список+РФ+#20+•+HYSTERIA2+(2705ms)"
-      - "🛡️+Белый+список+РФ+#21+•+HYSTERIA2+(345ms)"
-      - "🛡️+Белый+список+РФ+#22+•+HYSTERIA2+(2354ms)"
-      - "🛡️+Белый+список+РФ+#01+•+VLESS+(1798ms)"
-      - "🛡️+Белый+список+РФ+#02+•+VLESS+(1639ms)"
-      - "🛡️+Белый+список+РФ+#03+•+VLESS+(1653ms)"
-      - "🛡️+Белый+список+РФ+#04+•+VLESS+(3958ms)"
-      - "🛡️+Белый+список+РФ+#05+•+VLESS+(2921ms)"
-      - "🛡️+Белый+список+РФ+#06+•+VLESS+(833ms)"
-      - "🛡️+Белый+список+РФ+#07+•+VLESS+(344ms)"
-      - "🛡️+Белый+список+РФ+#08+•+VLESS+(354ms)"
-      - "🛡️+Белый+список+РФ+#09+•+VLESS+(564ms)"
-      - "🛡️+Белый+список+РФ+#10+•+VLESS+(795ms)"
-      - "🛡️+Белый+список+РФ+#12+•+VLESS+(1240ms)"
-      - "🛡️+Белый+список+РФ+#13+•+VLESS+(573ms)"
-      - "🛡️+Белый+список+РФ+#14+•+VLESS+(3196ms)"
-      - "🛡️+Белый+список+РФ+#15+•+VLESS+(829ms)"
-      - "🛡️+Белый+список+РФ+#16+•+VLESS+(274ms)"
-      - "🛡️+Белый+список+РФ+#17+•+VLESS+(511ms)"
-      - "🛡️+Белый+список+РФ+#18+•+VLESS+(1528ms)"
-      - "🛡️+Белый+список+РФ+#19+•+VLESS+(287ms)"
+      - "🛡️+Белый+список+РФ+#01+•+VLESS+(3308ms)"
+      - "🛡️+Белый+список+РФ+#02+•+VLESS+(414ms)"
+      - "🛡️+Белый+список+РФ+#03+•+VLESS+(997ms)"
+      - "🛡️+Белый+список+РФ+#04+•+VLESS+(2343ms)"
+      - "🛡️+Белый+список+РФ+#05+•+VLESS+(1507ms)"
+      - "🛡️+Белый+список+РФ+#06+•+VLESS+(996ms)"
+      - "🛡️+Белый+список+РФ+#08+•+VLESS+(1458ms)"
+      - "🛡️+Белый+список+РФ+#09+•+VLESS+(879ms)"
+      - "🛡️+Белый+список+РФ+#10+•+VLESS+(486ms)"
+      - "🛡️+Белый+список+РФ+#11+•+VLESS+(992ms)"
+      - "🛡️+Белый+список+РФ+#12+•+VLESS+(1067ms)"
+      - "🛡️+Белый+список+РФ+#13+•+VLESS+(1070ms)"
+      - "🛡️+Белый+список+РФ+#14+•+VLESS+(474ms)"
+      - "🛡️+Белый+список+РФ+#15+•+VLESS+(896ms)"
+      - "🛡️+Белый+список+РФ+#16+•+VLESS+(1256ms)"
+      - "🛡️+Белый+список+РФ+#17+•+VLESS+(905ms)"
+      - "🛡️+Белый+список+РФ+#18+•+VLESS+(1691ms)"
+      - "🛡️+Белый+список+РФ+#19+•+VLESS+(971ms)"
+      - "🛡️+Белый+список+РФ+#20+•+VLESS+(371ms)"
+      - "🛡️+Белый+список+РФ+#21+•+VLESS+(660ms)"
+      - "🛡️+Белый+список+РФ+#22+•+VLESS+(702ms)"
+      - "🛡️+Белый+список+РФ+#23+•+VLESS+(266ms)"
+      - "🛡️+Белый+список+РФ+#24+•+VLESS+(3498ms)"
+      - "🛡️+Белый+список+РФ+#07+•+TROJAN+(1441ms)"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -834,28 +895,30 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🛡️+Белый+список+РФ+#11+•+HYSTERIA2+(2192ms)"
-      - "🛡️+Белый+список+РФ+#20+•+HYSTERIA2+(2705ms)"
-      - "🛡️+Белый+список+РФ+#21+•+HYSTERIA2+(345ms)"
-      - "🛡️+Белый+список+РФ+#22+•+HYSTERIA2+(2354ms)"
-      - "🛡️+Белый+список+РФ+#01+•+VLESS+(1798ms)"
-      - "🛡️+Белый+список+РФ+#02+•+VLESS+(1639ms)"
-      - "🛡️+Белый+список+РФ+#03+•+VLESS+(1653ms)"
-      - "🛡️+Белый+список+РФ+#04+•+VLESS+(3958ms)"
-      - "🛡️+Белый+список+РФ+#05+•+VLESS+(2921ms)"
-      - "🛡️+Белый+список+РФ+#06+•+VLESS+(833ms)"
-      - "🛡️+Белый+список+РФ+#07+•+VLESS+(344ms)"
-      - "🛡️+Белый+список+РФ+#08+•+VLESS+(354ms)"
-      - "🛡️+Белый+список+РФ+#09+•+VLESS+(564ms)"
-      - "🛡️+Белый+список+РФ+#10+•+VLESS+(795ms)"
-      - "🛡️+Белый+список+РФ+#12+•+VLESS+(1240ms)"
-      - "🛡️+Белый+список+РФ+#13+•+VLESS+(573ms)"
-      - "🛡️+Белый+список+РФ+#14+•+VLESS+(3196ms)"
-      - "🛡️+Белый+список+РФ+#15+•+VLESS+(829ms)"
-      - "🛡️+Белый+список+РФ+#16+•+VLESS+(274ms)"
-      - "🛡️+Белый+список+РФ+#17+•+VLESS+(511ms)"
-      - "🛡️+Белый+список+РФ+#18+•+VLESS+(1528ms)"
-      - "🛡️+Белый+список+РФ+#19+•+VLESS+(287ms)"
+      - "🛡️+Белый+список+РФ+#01+•+VLESS+(3308ms)"
+      - "🛡️+Белый+список+РФ+#02+•+VLESS+(414ms)"
+      - "🛡️+Белый+список+РФ+#03+•+VLESS+(997ms)"
+      - "🛡️+Белый+список+РФ+#04+•+VLESS+(2343ms)"
+      - "🛡️+Белый+список+РФ+#05+•+VLESS+(1507ms)"
+      - "🛡️+Белый+список+РФ+#06+•+VLESS+(996ms)"
+      - "🛡️+Белый+список+РФ+#08+•+VLESS+(1458ms)"
+      - "🛡️+Белый+список+РФ+#09+•+VLESS+(879ms)"
+      - "🛡️+Белый+список+РФ+#10+•+VLESS+(486ms)"
+      - "🛡️+Белый+список+РФ+#11+•+VLESS+(992ms)"
+      - "🛡️+Белый+список+РФ+#12+•+VLESS+(1067ms)"
+      - "🛡️+Белый+список+РФ+#13+•+VLESS+(1070ms)"
+      - "🛡️+Белый+список+РФ+#14+•+VLESS+(474ms)"
+      - "🛡️+Белый+список+РФ+#15+•+VLESS+(896ms)"
+      - "🛡️+Белый+список+РФ+#16+•+VLESS+(1256ms)"
+      - "🛡️+Белый+список+РФ+#17+•+VLESS+(905ms)"
+      - "🛡️+Белый+список+РФ+#18+•+VLESS+(1691ms)"
+      - "🛡️+Белый+список+РФ+#19+•+VLESS+(971ms)"
+      - "🛡️+Белый+список+РФ+#20+•+VLESS+(371ms)"
+      - "🛡️+Белый+список+РФ+#21+•+VLESS+(660ms)"
+      - "🛡️+Белый+список+РФ+#22+•+VLESS+(702ms)"
+      - "🛡️+Белый+список+РФ+#23+•+VLESS+(266ms)"
+      - "🛡️+Белый+список+РФ+#24+•+VLESS+(3498ms)"
+      - "🛡️+Белый+список+РФ+#07+•+TROJAN+(1441ms)"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -865,28 +928,30 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🛡️+Белый+список+РФ+#11+•+HYSTERIA2+(2192ms)"
-      - "🛡️+Белый+список+РФ+#20+•+HYSTERIA2+(2705ms)"
-      - "🛡️+Белый+список+РФ+#21+•+HYSTERIA2+(345ms)"
-      - "🛡️+Белый+список+РФ+#22+•+HYSTERIA2+(2354ms)"
-      - "🛡️+Белый+список+РФ+#01+•+VLESS+(1798ms)"
-      - "🛡️+Белый+список+РФ+#02+•+VLESS+(1639ms)"
-      - "🛡️+Белый+список+РФ+#03+•+VLESS+(1653ms)"
-      - "🛡️+Белый+список+РФ+#04+•+VLESS+(3958ms)"
-      - "🛡️+Белый+список+РФ+#05+•+VLESS+(2921ms)"
-      - "🛡️+Белый+список+РФ+#06+•+VLESS+(833ms)"
-      - "🛡️+Белый+список+РФ+#07+•+VLESS+(344ms)"
-      - "🛡️+Белый+список+РФ+#08+•+VLESS+(354ms)"
-      - "🛡️+Белый+список+РФ+#09+•+VLESS+(564ms)"
-      - "🛡️+Белый+список+РФ+#10+•+VLESS+(795ms)"
-      - "🛡️+Белый+список+РФ+#12+•+VLESS+(1240ms)"
-      - "🛡️+Белый+список+РФ+#13+•+VLESS+(573ms)"
-      - "🛡️+Белый+список+РФ+#14+•+VLESS+(3196ms)"
-      - "🛡️+Белый+список+РФ+#15+•+VLESS+(829ms)"
-      - "🛡️+Белый+список+РФ+#16+•+VLESS+(274ms)"
-      - "🛡️+Белый+список+РФ+#17+•+VLESS+(511ms)"
-      - "🛡️+Белый+список+РФ+#18+•+VLESS+(1528ms)"
-      - "🛡️+Белый+список+РФ+#19+•+VLESS+(287ms)"
+      - "🛡️+Белый+список+РФ+#01+•+VLESS+(3308ms)"
+      - "🛡️+Белый+список+РФ+#02+•+VLESS+(414ms)"
+      - "🛡️+Белый+список+РФ+#03+•+VLESS+(997ms)"
+      - "🛡️+Белый+список+РФ+#04+•+VLESS+(2343ms)"
+      - "🛡️+Белый+список+РФ+#05+•+VLESS+(1507ms)"
+      - "🛡️+Белый+список+РФ+#06+•+VLESS+(996ms)"
+      - "🛡️+Белый+список+РФ+#08+•+VLESS+(1458ms)"
+      - "🛡️+Белый+список+РФ+#09+•+VLESS+(879ms)"
+      - "🛡️+Белый+список+РФ+#10+•+VLESS+(486ms)"
+      - "🛡️+Белый+список+РФ+#11+•+VLESS+(992ms)"
+      - "🛡️+Белый+список+РФ+#12+•+VLESS+(1067ms)"
+      - "🛡️+Белый+список+РФ+#13+•+VLESS+(1070ms)"
+      - "🛡️+Белый+список+РФ+#14+•+VLESS+(474ms)"
+      - "🛡️+Белый+список+РФ+#15+•+VLESS+(896ms)"
+      - "🛡️+Белый+список+РФ+#16+•+VLESS+(1256ms)"
+      - "🛡️+Белый+список+РФ+#17+•+VLESS+(905ms)"
+      - "🛡️+Белый+список+РФ+#18+•+VLESS+(1691ms)"
+      - "🛡️+Белый+список+РФ+#19+•+VLESS+(971ms)"
+      - "🛡️+Белый+список+РФ+#20+•+VLESS+(371ms)"
+      - "🛡️+Белый+список+РФ+#21+•+VLESS+(660ms)"
+      - "🛡️+Белый+список+РФ+#22+•+VLESS+(702ms)"
+      - "🛡️+Белый+список+РФ+#23+•+VLESS+(266ms)"
+      - "🛡️+Белый+список+РФ+#24+•+VLESS+(3498ms)"
+      - "🛡️+Белый+список+РФ+#07+•+TROJAN+(1441ms)"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

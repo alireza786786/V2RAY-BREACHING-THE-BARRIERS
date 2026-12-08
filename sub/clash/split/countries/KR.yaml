@@ -895,7 +895,7 @@ proxies:
     reality-opts:
       public-key: "DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms"
       short-id: "3c4041d3"
-  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR48|2.2MB/s|DNSOK|GPT⁺-KR"
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR54|2.0MB/s|DNSOK|GPT⁺-KR"
     type: "vmess"
     server: "132.145.80.230"
     port: 80
@@ -903,42 +903,44 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR53|1.3MB/s|DNSOK|GPT⁺-KR"
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR56|2.0MB/s|DNSOK|GPT⁺-KR"
+    type: "vmess"
+    server: "217.142.138.61"
+    port: 80
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR60|1.6MB/s|DNSOK|GPT⁺-KR"
+    type: "vless"
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "152.69.226.63"
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.6MB/s|DNSOK|GPT⁺-KR"
+    type: "vless"
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    udp: true
+    tls: false
+    network: "ws"
+    servername: "152.69.226.63"
+    ws-opts:
+      path: "/"
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.3MB/s|DNSOK|GPT⁺-KR"
     type: "ss"
     server: "49.254.204.133"
     port: 1774
     cipher: "aes-256-cfb"
     password: "1234!@#$"
     udp: true
-  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR55|1.3MB/s|DNSOK|GPT⁺-KR"
-    type: "ss"
-    server: "49.254.204.134"
-    port: 1774
-    cipher: "aes-256-cfb"
-    password: "1234!@#$"
-    udp: true
-  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
-    type: "vmess"
-    server: "20.196.226.100"
-    port: 36803
-    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
-    type: "vless"
-    server: "3.39.4.109"
-    port: 13672
-    uuid: "814bd064-544d-4255-a070-5705c03f6da9"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
-      short-id: "48050fab"
   - name: "🇰🇷 >>@shadowproxy66::XX"
     type: "ss"
     server: "141.164.45.187"
@@ -981,14 +983,28 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "12242"
     udp: true
-  - name: "🇰🇷 vmess-217.142.138.61:80"
+  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
     type: "vmess"
-    server: "217.142.138.61"
-    port: 80
-    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    server: "20.196.226.100"
+    port: 36803
+    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+    type: "vless"
+    server: "3.39.4.109"
+    port: 13672
+    uuid: "814bd064-544d-4255-a070-5705c03f6da9"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
+      short-id: "48050fab"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -1043,18 +1059,19 @@ proxy-groups:
       - "🇰🇷 🔒 SS-TCP-NA 🇰🇷 KR-203.236.144.48:8388"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-54.180.249.252:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-47.80.19.173:2053"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR48|2.2MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR53|1.3MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR55|1.3MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
-      - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR54|2.0MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR56|2.0MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR60|1.6MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.6MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.3MB/s|DNSOK|GPT⁺-KR"
       - "🇰🇷 >>@shadowproxy66::XX"
       - "🇰🇷 >>@shadowproxy66::KR"
       - "🇰🇷 >>@shadowproxy66::XX-1"
       - "🇰🇷 >>@oneclickvpnkeys::KR"
       - "🇰🇷 Rose | 🇰🇷 KR | SS | 434"
       - "🇰🇷 Rose | 🇰🇷 KR | SS | 3470"
-      - "🇰🇷 vmess-217.142.138.61:80"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
+      - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1103,18 +1120,19 @@ proxy-groups:
       - "🇰🇷 🔒 SS-TCP-NA 🇰🇷 KR-203.236.144.48:8388"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-54.180.249.252:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-47.80.19.173:2053"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR48|2.2MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR53|1.3MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR55|1.3MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
-      - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR54|2.0MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR56|2.0MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR60|1.6MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.6MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.3MB/s|DNSOK|GPT⁺-KR"
       - "🇰🇷 >>@shadowproxy66::XX"
       - "🇰🇷 >>@shadowproxy66::KR"
       - "🇰🇷 >>@shadowproxy66::XX-1"
       - "🇰🇷 >>@oneclickvpnkeys::KR"
       - "🇰🇷 Rose | 🇰🇷 KR | SS | 434"
       - "🇰🇷 Rose | 🇰🇷 KR | SS | 3470"
-      - "🇰🇷 vmess-217.142.138.61:80"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
+      - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1164,18 +1182,19 @@ proxy-groups:
       - "🇰🇷 🔒 SS-TCP-NA 🇰🇷 KR-203.236.144.48:8388"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-54.180.249.252:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-47.80.19.173:2053"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR48|2.2MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR53|1.3MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR55|1.3MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
-      - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR54|2.0MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR56|2.0MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR60|1.6MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.6MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.3MB/s|DNSOK|GPT⁺-KR"
       - "🇰🇷 >>@shadowproxy66::XX"
       - "🇰🇷 >>@shadowproxy66::KR"
       - "🇰🇷 >>@shadowproxy66::XX-1"
       - "🇰🇷 >>@oneclickvpnkeys::KR"
       - "🇰🇷 Rose | 🇰🇷 KR | SS | 434"
       - "🇰🇷 Rose | 🇰🇷 KR | SS | 3470"
-      - "🇰🇷 vmess-217.142.138.61:80"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.196.226.100:36803"
+      - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

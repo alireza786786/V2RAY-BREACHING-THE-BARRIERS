@@ -1475,18 +1475,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇯🇵 CN🇨🇳 | baidu.com-443 | 658.23ms"
-    type: "vless"
-    server: "jp1.78b6f218-a566-9905-b660-cd30c9ea0e03.2516ef7d.the-best-airport.com"
-    port: 443
-    uuid: "8c77c9ba-92ee-4869-88b3-ab37a57631ac"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "baidu.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-  - name: "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 390ms"
+  - name: "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 328.83ms"
     type: "vless"
     server: "nl5.hap-plus.ru"
     port: 8443
@@ -1495,14 +1484,12 @@ proxies:
     tls: true
     network: "ws"
     servername: "nl5.hap-plus.ru"
-    client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
+    client-fingerprint: "chrome"
     ws-opts:
       path: "/api/v1/events"
       headers:
         Host: "nl5.hap-plus.ru"
-  - name: "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 198.49ms"
+  - name: "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 51.41ms"
     type: "trojan"
     server: "154.197.121.253"
     port: 443
@@ -1515,16 +1502,9 @@ proxies:
       path: "/?ed=2560"
       headers:
         Host: "trojan.freenods.sbs"
-  - name: "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+135.22ms"
+  - name: "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+112.31ms"
     type: "ss"
     server: "8.216.18.139"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 JP🇯🇵+|+8.211.130.59-5555+|+135.21ms"
-    type: "ss"
-    server: "8.211.130.59"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -1668,6 +1648,13 @@ proxies:
     port: 36609
     cipher: "aes-128-gcm"
     password: "577ee7ab-417b-4719-98d8-bed0728a2941"
+    udp: true
+  - name: "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-8.211.130.59:5555"
+    type: "ss"
+    server: "8.211.130.59"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
     udp: true
   - name: "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36603"
     type: "ss"
@@ -1818,76 +1805,34 @@ proxies:
     cipher: "aes-128-gcm"
     password: "adbc1e8c-184e-4d02-b0e0-f0cb70b377df"
     udp: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP188|2.7MB/s|DNSOK|GPT⁺-JP"
-    type: "hysteria2"
-    server: "129.225.181.46"
-    port: 8443
-    password: "oracle_hy2_pass_2026"
-    skip-cert-verify: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP189|2.5MB/s|DNSOK|GPT⁺-JP"
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP307|2.5MB/s|DNSOK|GPT⁺-JP"
     type: "hysteria2"
     server: "129.225.181.46"
     port: 8443
     password: "oracle_hy2_pass_2026"
     sni: "129.225.181.46"
     skip-cert-verify: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP190|2.3MB/s|DNSOK|GPT⁺-JP"
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP308|2.5MB/s|DNSOK|GPT⁺-JP"
+    type: "hysteria2"
+    server: "129.225.181.46"
+    port: 8443
+    password: "oracle_hy2_pass_2026"
+    skip-cert-verify: true
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP309|2.4MB/s|DNSOK|GPT⁺-JP"
     type: "hysteria2"
     server: "129.225.181.46"
     port: 8443
     password: "oracle_hy2_pass_2026"
     sni: "bing.com"
     skip-cert-verify: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP194|2.0MB/s|DNSOK|GPT⁺-JP"
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP313|2.0MB/s|DNSOK|GPT⁺-JP"
     type: "ss"
     server: "47.74.18.249"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP196|2.0MB/s|DNSOK|GPT⁺-JP"
-    type: "vless"
-    server: "13.114.108.233"
-    port: 443
-    uuid: "df0afe5d-4300-43fa-ae10-fece8bc90ee4"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "aws.amazon.com"
-    client-fingerprint: "edge"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "xwkEH5osg5Zk3siBK27n1J0fBYaxpyC0m-Ej-scYaG4"
-      short-id: "9ddcab5e786c7b87"
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP198|2.0MB/s|DNSOK|GPT⁺-JP"
-    type: "ss"
-    server: "jp.sth-outline.giize.com"
-    port: 1081
-    cipher: "chacha20-ietf-poly1305"
-    password: "l687GgWVkR2hOKCmp799zA"
-    udp: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP199|2.0MB/s|DNSOK|GPT⁺-JP"
-    type: "ss"
-    server: "172.237.13.73"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "86d13a1c9e334f6b9e0373de70c51847"
-    udp: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP203|2.0MB/s|DNSOK|GPT⁺-JP"
-    type: "ss"
-    server: "47.74.27.11"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP205|1.9MB/s|DNSOK|GPT⁺-JP"
-    type: "ss"
-    server: "jp.sth-outline.giize.com"
-    port: 1081
-    cipher: "chacha20-ietf-poly1305"
-    password: "r711ALsXTIQgmPTvUCqVkw"
-    udp: true
-  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP213|912KB/s|DNSOK|GPT⁺-JP"
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP315|1.9MB/s|DNSOK|GPT⁺-JP"
     type: "vmess"
     server: "168.110.63.247"
     port: 8081
@@ -1895,88 +1840,22 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇯🇵 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 165ms"
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP323|1.7MB/s|DNSOK|GPT⁺-JP"
     type: "vmess"
-    server: "172.111.146.64"
+    server: "168.138.43.75"
     port: 80
-    uuid: "05b8c783-7f59-47f9-9923-06a465679f6a"
+    uuid: "11c3627f-31e8-4695-dfbd-34076e2f1f5d"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
-    type: "trojan"
-    server: "52.195.213.128"
-    port: 20230
-    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.alibaba.com"
-  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
-    type: "trojan"
-    server: "13.113.219.180"
-    port: 20230
-    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.alibaba.com"
-  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
-    type: "trojan"
-    server: "52.193.232.206"
-    port: 20230
-    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.alibaba.com"
-  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
-    type: "trojan"
-    server: "18.183.142.155"
-    port: 20230
-    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.alibaba.com"
-  - name: "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
-    type: "vmess"
-    server: "20.210.55.148"
-    port: 36822
-    uuid: "4f198ea9-311e-3dcf-910c-896de6cb160b"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
-    type: "vmess"
-    server: "43.165.174.252"
-    port: 8998
-    uuid: "4b019faa-38b0-473d-bc49-60bb68151c34"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
-    type: "vmess"
-    server: "48.218.95.174"
-    port: 36802
-    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+  - name: "🇯🇵 🇯🇵 | @WhiteDNS | JP326|1.6MB/s|DNSOK|GPT⁺-JP"
     type: "vless"
-    server: "3.114.220.22"
-    port: 19645
-    uuid: "814bd064-544d-4255-a070-5705c03f6da9"
+    server: "168.110.21.56"
+    port: 18461
+    uuid: "0314428a-6fe4-4f90-ab0e-559ac1f8a190"
     udp: true
-    tls: true
-    network: "raw"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
-      short-id: "48050fab"
+    tls: false
+    network: "tcp"
   - name: "🇯🇵 Rose | 🇯🇵 JP | SS | 124"
     type: "ss"
     server: "149.22.87.240"
@@ -1998,6 +1877,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵 Rose | 🇯🇵 JP | SS | 131"
+    type: "ss"
+    server: "47.74.27.11"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
   - name: "🇯🇵 Rose | 🇯🇵 JP | SS | 385"
     type: "ss"
     server: "149.22.87.241"
@@ -2012,6 +1898,20 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵 Rose | 🇯🇵 JP | SS | 458"
+    type: "ss"
+    server: "jp.sth-outline.giize.com"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "l687GgWVkR2hOKCmp799zA"
+    udp: true
+  - name: "🇯🇵 Rose | 🇯🇵 JP | SS | 465"
+    type: "ss"
+    server: "jp.sth-outline.giize.com"
+    port: 1081
+    cipher: "chacha20-ietf-poly1305"
+    password: "r711ALsXTIQgmPTvUCqVkw"
+    udp: true
   - name: "🇯🇵 Rose | 🇯🇵 JP | SS | 2263"
     type: "ss"
     server: "8.216.7.10"
@@ -2019,23 +1919,90 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: true
+  - name: "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
+    type: "vmess"
+    server: "20.210.55.148"
+    port: 36822
+    uuid: "4f198ea9-311e-3dcf-910c-896de6cb160b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
+    type: "trojan"
+    server: "52.195.213.128"
+    port: 20230
+    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.alibaba.com"
+  - name: "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
+    type: "vmess"
+    server: "43.165.174.252"
+    port: 8998
+    uuid: "4b019faa-38b0-473d-bc49-60bb68151c34"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
+    type: "trojan"
+    server: "13.113.219.180"
+    port: 20230
+    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.alibaba.com"
+  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
+    type: "trojan"
+    server: "52.193.232.206"
+    port: 20230
+    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.alibaba.com"
+  - name: "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
+    type: "vmess"
+    server: "48.218.95.174"
+    port: 36802
+    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
+    type: "trojan"
+    server: "18.183.142.155"
+    port: 20230
+    password: "2ba7e4d0-f2f9-456e-a43e-f5a724d7e367"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "www.alibaba.com"
   - name: "🇯🇵 🇯🇵 Tokyo, 13, Japan"
     type: "ss"
-    server: "ipv4.ap-northeast-1.aws.proxy.moslb.com"
+    server: "54.64.16.147"
     port: 8087
     cipher: "chacha20-ietf-poly1305"
     password: "fuckfuckxjpgfw"
     udp: true
   - name: "🇯🇵 🇯🇵 Tokyo, 13, Japan-1"
     type: "ss"
-    server: "8.216.15.46"
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
+    server: "ipv4.ap-northeast-1.aws.proxy.moslb.com"
+    port: 8087
+    cipher: "chacha20-ietf-poly1305"
+    password: "fuckfuckxjpgfw"
     udp: true
   - name: "🇯🇵 🇯🇵 Tokyo, 13, Japan-2"
     type: "ss"
     server: "47.74.40.243"
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "🇯🇵 🇯🇵 Tokyo, 13, Japan-3"
+    type: "ss"
+    server: "8.216.15.46"
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -2180,21 +2147,21 @@ proxies:
     reality-opts:
       public-key: "QVkd5uoSbUA7rHVLtIoJB4iRp4l0zuw0H9qzQBh3lHs"
       short-id: "7a3f9e2b1c8d4f6a"
-  - name: "🇯🇵 103.115.18.88"
-    type: "ss"
-    server: "103.115.18.88"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "0B3jjobcauNj7T9MQvjvls"
+  - name: "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+    type: "vless"
+    server: "3.114.220.22"
+    port: 19645
+    uuid: "814bd064-544d-4255-a070-5705c03f6da9"
     udp: true
-  - name: "🇯🇵 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 163ms"
-    type: "ss"
-    server: "138.2.6.122"
-    port: 10001
-    cipher: "aes-128-gcm"
-    password: "Vk1Zid3Cjybl80vYCWPk/g=="
-    udp: true
-  - name: "🇯🇵 164-ws-tls ✂️@GheychiAmoozesh"
+    tls: true
+    network: "raw"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
+      short-id: "48050fab"
+  - name: "🇯🇵 166-ws-tls ✂️@GheychiAmoozesh"
     type: "vless"
     server: "47.79.149.247"
     port: 19443
@@ -2205,7 +2172,7 @@ proxies:
     servername: "tc01.999894.xyz"
     ws-opts:
       path: "%2F"
-  - name: "🇯🇵 181-ws-tls ✂️@GheychiAmoozesh"
+  - name: "🇯🇵 183-ws-tls ✂️@GheychiAmoozesh"
     type: "vless"
     server: "172.105.209.25"
     port: 443
@@ -2342,11 +2309,9 @@ proxy-groups:
       - "🇯🇵 Japan 🇯🇵-91"
       - "🇯🇵 🔒 TR-TCP-TLS 🇯🇵 JP-152.175.36.33:2053"
       - "🇯🇵 🔒 VM-WS-TLS 🇯🇵 JP-140.83.57.20:13118"
-      - "🇯🇵 CN🇨🇳 | baidu.com-443 | 658.23ms"
-      - "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 390ms"
-      - "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 198.49ms"
-      - "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+135.22ms"
-      - "🇯🇵 JP🇯🇵+|+8.211.130.59-5555+|+135.21ms"
+      - "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 328.83ms"
+      - "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 51.41ms"
+      - "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+112.31ms"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-45.192.242.211:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-89.187.160.73:1080"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-57.182.235.51:443"
@@ -2360,6 +2325,7 @@ proxy-groups:
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10931"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-160.16.109.149:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36609"
+      - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-8.211.130.59:5555"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36603"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36608"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10929"
@@ -2375,34 +2341,33 @@ proxy-groups:
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10913"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-16.76.153.28:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10927"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP188|2.7MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP189|2.5MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP190|2.3MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP194|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP196|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP198|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP199|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP203|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP205|1.9MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP213|912KB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 165ms"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
-      - "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP307|2.5MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP308|2.5MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP309|2.4MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP313|2.0MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP315|1.9MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP323|1.7MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP326|1.6MB/s|DNSOK|GPT⁺-JP"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 124"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 125"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 129"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 131"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 385"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 406"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 458"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 465"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 2263"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan-1"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan-2"
+      - "🇯🇵 🇯🇵 Tokyo, 13, Japan-3"
       - "🇯🇵 👉🆔@v2ray_configs_pool📡🇬🇧®️United Kingdom©️Martlesham (Martlesham Heath)🅿️ping:244.45ms"
       - "🇯🇵 VLESS 151 t.me/iProxyChannel"
       - "🇯🇵 VLESS 221 t.me/iProxyChannel"
@@ -2413,10 +2378,9 @@ proxy-groups:
       - "🇯🇵 VLESS 166 t.me/iProxyChannel"
       - "🇯🇵 VLESS 172 t.me/iProxyChannel"
       - "🇯🇵 VLESS 219 t.me/iProxyChannel"
-      - "🇯🇵 103.115.18.88"
-      - "🇯🇵 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 163ms"
-      - "🇯🇵 164-ws-tls ✂️@GheychiAmoozesh"
-      - "🇯🇵 181-ws-tls ✂️@GheychiAmoozesh"
+      - "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+      - "🇯🇵 166-ws-tls ✂️@GheychiAmoozesh"
+      - "🇯🇵 183-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -2537,11 +2501,9 @@ proxy-groups:
       - "🇯🇵 Japan 🇯🇵-91"
       - "🇯🇵 🔒 TR-TCP-TLS 🇯🇵 JP-152.175.36.33:2053"
       - "🇯🇵 🔒 VM-WS-TLS 🇯🇵 JP-140.83.57.20:13118"
-      - "🇯🇵 CN🇨🇳 | baidu.com-443 | 658.23ms"
-      - "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 390ms"
-      - "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 198.49ms"
-      - "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+135.22ms"
-      - "🇯🇵 JP🇯🇵+|+8.211.130.59-5555+|+135.21ms"
+      - "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 328.83ms"
+      - "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 51.41ms"
+      - "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+112.31ms"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-45.192.242.211:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-89.187.160.73:1080"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-57.182.235.51:443"
@@ -2555,6 +2517,7 @@ proxy-groups:
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10931"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-160.16.109.149:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36609"
+      - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-8.211.130.59:5555"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36603"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36608"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10929"
@@ -2570,34 +2533,33 @@ proxy-groups:
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10913"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-16.76.153.28:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10927"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP188|2.7MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP189|2.5MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP190|2.3MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP194|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP196|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP198|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP199|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP203|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP205|1.9MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP213|912KB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 165ms"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
-      - "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP307|2.5MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP308|2.5MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP309|2.4MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP313|2.0MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP315|1.9MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP323|1.7MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP326|1.6MB/s|DNSOK|GPT⁺-JP"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 124"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 125"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 129"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 131"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 385"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 406"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 458"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 465"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 2263"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan-1"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan-2"
+      - "🇯🇵 🇯🇵 Tokyo, 13, Japan-3"
       - "🇯🇵 👉🆔@v2ray_configs_pool📡🇬🇧®️United Kingdom©️Martlesham (Martlesham Heath)🅿️ping:244.45ms"
       - "🇯🇵 VLESS 151 t.me/iProxyChannel"
       - "🇯🇵 VLESS 221 t.me/iProxyChannel"
@@ -2608,10 +2570,9 @@ proxy-groups:
       - "🇯🇵 VLESS 166 t.me/iProxyChannel"
       - "🇯🇵 VLESS 172 t.me/iProxyChannel"
       - "🇯🇵 VLESS 219 t.me/iProxyChannel"
-      - "🇯🇵 103.115.18.88"
-      - "🇯🇵 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 163ms"
-      - "🇯🇵 164-ws-tls ✂️@GheychiAmoozesh"
-      - "🇯🇵 181-ws-tls ✂️@GheychiAmoozesh"
+      - "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+      - "🇯🇵 166-ws-tls ✂️@GheychiAmoozesh"
+      - "🇯🇵 183-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -2733,11 +2694,9 @@ proxy-groups:
       - "🇯🇵 Japan 🇯🇵-91"
       - "🇯🇵 🔒 TR-TCP-TLS 🇯🇵 JP-152.175.36.33:2053"
       - "🇯🇵 🔒 VM-WS-TLS 🇯🇵 JP-140.83.57.20:13118"
-      - "🇯🇵 CN🇨🇳 | baidu.com-443 | 658.23ms"
-      - "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 390ms"
-      - "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 198.49ms"
-      - "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+135.22ms"
-      - "🇯🇵 JP🇯🇵+|+8.211.130.59-5555+|+135.21ms"
+      - "🇯🇵 JP🇯🇵 | nl5.hap-plus.ru-8443 | 328.83ms"
+      - "🇯🇵 US🇺🇸 | trojan.freenods.sbs-443 | 51.41ms"
+      - "🇯🇵 JP🇯🇵+|+8.216.18.139-5555+|+112.31ms"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-45.192.242.211:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-89.187.160.73:1080"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-57.182.235.51:443"
@@ -2751,6 +2710,7 @@ proxy-groups:
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10931"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-160.16.109.149:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36609"
+      - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-8.211.130.59:5555"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36603"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:36608"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10929"
@@ -2766,34 +2726,33 @@ proxy-groups:
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10913"
       - "🇯🇵 🔒 VL-TCP-RLT 🇯🇵 JP-16.76.153.28:443"
       - "🇯🇵 🔒 SS-TCP-NA 🇯🇵 JP-152.175.137.81:10927"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP188|2.7MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP189|2.5MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP190|2.3MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP194|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP196|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP198|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP199|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP203|2.0MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP205|1.9MB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🇯🇵 | @WhiteDNS | JP213|912KB/s|DNSOK|GPT⁺-JP"
-      - "🇯🇵 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 165ms"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
-      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
-      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
-      - "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP307|2.5MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP308|2.5MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP309|2.4MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP313|2.0MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP315|1.9MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP323|1.7MB/s|DNSOK|GPT⁺-JP"
+      - "🇯🇵 🇯🇵 | @WhiteDNS | JP326|1.6MB/s|DNSOK|GPT⁺-JP"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 124"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 125"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 129"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 131"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 385"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 406"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 458"
+      - "🇯🇵 Rose | 🇯🇵 JP | SS | 465"
       - "🇯🇵 Rose | 🇯🇵 JP | SS | 2263"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-20.210.55.148:36822"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.195.213.128:20230"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-43.165.174.252:8998"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-13.113.219.180:20230"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-52.193.232.206:20230"
+      - "🇯🇵 🔒 VM-WS-NA 🇯🇵 JP-48.218.95.174:36802"
+      - "🇯🇵 🔒 TR-WS-NA 🇯🇵 JP-18.183.142.155:20230"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan-1"
       - "🇯🇵 🇯🇵 Tokyo, 13, Japan-2"
+      - "🇯🇵 🇯🇵 Tokyo, 13, Japan-3"
       - "🇯🇵 👉🆔@v2ray_configs_pool📡🇬🇧®️United Kingdom©️Martlesham (Martlesham Heath)🅿️ping:244.45ms"
       - "🇯🇵 VLESS 151 t.me/iProxyChannel"
       - "🇯🇵 VLESS 221 t.me/iProxyChannel"
@@ -2804,10 +2763,9 @@ proxy-groups:
       - "🇯🇵 VLESS 166 t.me/iProxyChannel"
       - "🇯🇵 VLESS 172 t.me/iProxyChannel"
       - "🇯🇵 VLESS 219 t.me/iProxyChannel"
-      - "🇯🇵 103.115.18.88"
-      - "🇯🇵 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 163ms"
-      - "🇯🇵 164-ws-tls ✂️@GheychiAmoozesh"
-      - "🇯🇵 181-ws-tls ✂️@GheychiAmoozesh"
+      - "🇯🇵 🔒 VL-RAW-RLT 🇯🇵 JP-3.114.220.22:19645"
+      - "🇯🇵 166-ws-tls ✂️@GheychiAmoozesh"
+      - "🇯🇵 183-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
