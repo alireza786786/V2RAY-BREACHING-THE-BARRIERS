@@ -527,15 +527,34 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇷🇺 RU | 136.148.83.71"
+  - name: "🇨🇦 CA | 188.114.97.6"
     type: "vless"
-    server: "136.148.83.71"
+    server: "188.114.97.6"
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
+    uuid: "03790b11-e3d9-4966-859b-4e524bb04645"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/vl/DfvlLmSkjWX3nTYInEaKodZ33E4cvX?ed=2560"
+      headers:
+        Host: "vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev"
+  - name: "🇳🇱 NL | 147.45.61.144"
+    type: "vless"
+    server: "147.45.61.144"
+    port: 443
+    uuid: "04812b68-47ad-48ee-b96d-ab9127679634"
     udp: true
     tls: true
     network: "tcp"
-    servername: "wccfu-ru-79dc.my-fade.cloud"
+    servername: "s2.frenchymyrsep.click"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "tmiOsPsVgiWU7usQWetCpVdEp3ZTWl9tPY-r399JdCs"
+      short-id: "b725584749527b07"
   - name: "🇺🇸 US | 172.66.213.209"
     type: "vless"
     server: "172.66.213.209"
@@ -591,7 +610,7 @@ proxies:
       - "http/1.1"
       - "h2"
       - "h3"
-  - name: "🇺🇸 US | 104.17.147.22"
+  - name: "🇺🇸 US | 104.17.148.22"
     type: "vless"
     server: "www.speedtest.net"
     port: 2095
@@ -599,35 +618,45 @@ proxies:
     udp: true
     tls: false
     network: "httpupgrade"
-  - name: "🇵🇱 PL | 212.2.34.164"
-    type: "vless"
-    server: "55661dt.nl9.hopnode.icu"
-    port: 443
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "55661dt.nl9.hopnode.icu"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
   - name: "🇳🇱 NL | 2.27.12.161"
     type: "vless"
-    server: "nl-egl-1.opentun.net"
-    port: 8443
+    server: "2.27.12.161"
+    port: 443
     uuid: "1b62ebfb-0329-42c5-b26c-358c9efa8a14"
     udp: true
     tls: true
-    network: "grpc"
+    network: "tcp"
     servername: "www.bing.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA"
       short-id: "be7988e8"
+  - name: "🇩🇪 DE | 91.98.99.101"
+    type: "vless"
+    server: "www.pexqelo.ir"
+    port: 443
+    uuid: "1ca992ad-f170-403c-bdbe-f9bcce8ed655"
+    udp: true
+    tls: true
+    network: "grpc"
     grpc-opts:
-      grpc-service-name: "opentun-grpc"
-  - name: "🇺🇸 US | 104.17.148.22"
+      grpc-service-name: "@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,"
+  - name: "🇩🇪 DE | 177.3.216.57"
+    type: "vless"
+    server: "177.3.216.57"
+    port: 443
+    uuid: "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "tradingview.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38"
+      short-id: "8f3c6e2a1b5d4f09"
+  - name: "🇺🇸 US | 104.17.148.22-1"
     type: "vless"
     server: "www.speedtest.net"
     port: 2095
@@ -648,6 +677,19 @@ proxies:
     reality-opts:
       public-key: "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA"
       short-id: "1b430b2d"
+  - name: "🇩🇪 DE | 153.56.228.241"
+    type: "vless"
+    server: "153.56.228.241"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
   - name: "🇳🇪 NE | 196.196.148.227"
     type: "vless"
     server: "196.196.148.227"
@@ -661,17 +703,43 @@ proxies:
     reality-opts:
       public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
       short-id: "5d790b096b251cd7"
-  - name: "🇺🇸 US | 104.18.12.178"
+  - name: "🇺🇸 US | 84.75.64.239"
     type: "vless"
-    server: "104.18.12.178"
+    server: "8d3887t.nl25.h1clayd.shop"
     port: 443
-    uuid: "326145ce-3a76-410d-9c40-6b1e0efcc3e8"
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
     udp: true
     tls: true
-    network: "ws"
-    servername: "kfz.enzonic.dev"
-    ws-opts:
-      path: "/"
+    network: "tcp"
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  - name: "🇺🇸 US | 84.75.64.239-1"
+    type: "vless"
+    server: "8d3887t.nl25.h1clayd.shop"
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "8d3887t.nl25.h1clayd.shop"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  - name: "🇳🇱 NL | 72.57.78.170"
+    type: "vless"
+    server: "72.57.78.170"
+    port: 443
+    uuid: "30371d35-af2a-4ed4-a7c7-d45a03a37a4d"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.samsung.com"
+    reality-opts:
+      public-key: "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y"
+      short-id: "fced7dc1d1f38b1e"
   - name: "🇫🇮 FI | 13.140.92.21"
     type: "vless"
     server: "13.140.92.21"
@@ -686,7 +754,7 @@ proxies:
     reality-opts:
       public-key: "rtYs5r9380Y2zvtXBFfaBbnypJQ7_1x_uYu0cLpOXk4"
       short-id: "d8fee47b2d3d94"
-  - name: "🇺🇸 US | 104.17.147.22-1"
+  - name: "🇺🇸 US | 104.17.148.22-2"
     type: "vless"
     server: "www.speedtest.net"
     port: 443
@@ -699,19 +767,58 @@ proxies:
       path: "/@Prime_Verse?ed=2560"
       headers:
         Host: "MydigiKala.pAges.dEv"
-  - name: "🇺🇸 US | 104.26.13.31"
+  - name: "🇬🇧 GB | 2a06:98c1:3120::"
     type: "vless"
-    server: "104.26.13.31"
-    port: 8080
-    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    server: "res.plumstatic.com"
+    port: 443
+    uuid: "397ed0a1-5afd-472b-b3d8-3112146bceef"
     udp: true
-    tls: false
+    tls: true
     network: "ws"
-    servername: "ip.sb"
+    servername: "res.plumstatic.com"
+    client-fingerprint: "chrome"
     ws-opts:
-      path: "/"
+      path: "/ws"
+  - name: "🇮🇷 IR | 212.80.9.143"
+    type: "vless"
+    server: "sos.zompen.ir"
+    port: 2087
+    uuid: "3c100886-f0c3-49da-9b0d-626201511d35"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "sos.zompen.ir"
+    client-fingerprint: "chrome"
+  - name: "🇱🇻 LV | 91.108.189.10"
+    type: "vless"
+    server: "91.108.189.10"
+    port: 443
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "91-108-189-10.sslip.io"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M"
+      short-id: "cf24c8ef2fb0a005"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇨🇦 CA | 188.114.97.6-1"
+    type: "vless"
+    server: "188.114.97.6"
+    port: 443
+    uuid: "41750e18-7143-49a3-bdac-4edcb3c8b8f3"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "h3hadzojqmjxwseayj0dwe4o0.ade-1018.workers.dev"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/vl/ml3Epzqnzr8r2cTPtolbD5lTi1GWsZOP?ed=2560"
       headers:
-        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+        Host: "h3hadzojqmjxwseayj0dwe4o0.ade-1018.workers.dev"
   - name: "🇬🇧 GB | 132.243.163.125"
     type: "vless"
     server: "132.243.163.125"
@@ -781,7 +888,7 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "🇳🇱 NL | 51.158.206.34"
+  - name: "🏴☠️ UN | 51.158.206.34"
     type: "vless"
     server: "51.158.206.34"
     port: 23576
@@ -790,6 +897,7 @@ proxies:
     tls: true
     network: "tcp"
     servername: "fuck.rkn"
+    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
@@ -821,7 +929,7 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "🇫🇷 FR | 62.210.91.10"
+  - name: "🏴☠️ UN | 62.210.91.10"
     type: "vless"
     server: "62.210.91.10"
     port: 23576
@@ -857,18 +965,6 @@ proxies:
     reality-opts:
       public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
       short-id: "01"
-  - name: "🇷🇺 RU | 196.240.4.22"
-    type: "vless"
-    server: "196.240.4.22"
-    port: 443
-    uuid: "4c922a45-0f84-449e-8bc9-99d9e2b7cf06"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "4c922a45.ferrin.uk"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
   - name: "🇪🇸 ES | 185.18.250.67"
     type: "vless"
     server: "185.18.250.67"
@@ -877,7 +973,7 @@ proxies:
     udp: true
     tls: false
     network: "xhttp"
-  - name: "🇺🇸 US | 172.66.47.175"
+  - name: "🏴☠️ UN | 172.66.47.175"
     type: "vless"
     server: "172.66.47.175"
     port: 2083
@@ -891,19 +987,6 @@ proxies:
       path: "/lZU7WqWIDqC1jRn6?ed=2560"
       headers:
         Host: "azadnet05.pages.dev"
-  - name: "🇵🇱 PL | 144.31.4.91"
-    type: "vless"
-    server: "144.31.4.91"
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "pl2.nfnpx.online"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4"
-      short-id: "c47eebaddf019503"
   - name: "🇮🇷 IR | 109.122.248.85"
     type: "vless"
     server: "op.morafest.com"
@@ -933,7 +1016,7 @@ proxies:
       path: "/admins?ed=2560"
       headers:
         Host: "9.neshaan.org"
-  - name: "🇨🇦 CA | 188.114.97.6"
+  - name: "🇨🇦 CA | 188.114.97.6-2"
     type: "vless"
     server: "188.114.97.6"
     port: 443
@@ -962,18 +1045,6 @@ proxies:
       path: "/SiNAVM-SiNAVM-SiNAVM-SiNAVM"
       headers:
         Host: "sinavm2.soft10.ir"
-  - name: "🇺🇸 US | 172.67.156.116"
-    type: "vless"
-    server: "172.67.156.116"
-    port: 2052
-    uuid: "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/rain1226"
-      headers:
-        Host: "eu02.123450908.xyz"
   - name: "🇺🇸 US | 172.66.156.81"
     type: "vless"
     server: "172.66.156.81"
@@ -994,6 +1065,22 @@ proxies:
     udp: true
     tls: false
     network: "tcp"
+  - name: "🇮🇷 IR | 5.202.5.146"
+    type: "vless"
+    server: "mooz.arman-a.ir"
+    port: 35454
+    uuid: "5df000b6-0279-47e6-8210-2716232884a6"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "vip.skplshop.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+      - "http/1.1"
+    ws-opts:
+      path: "/"
   - name: "🇺🇸 US | 104.20.0.89"
     type: "vless"
     server: "104.20.0.89"
@@ -1003,8 +1090,9 @@ proxies:
     tls: true
     network: "ws"
     servername: "farsnewsir.pages.dev"
+    client-fingerprint: "edge"
     ws-opts:
-      path: "/"
+      path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
       headers:
         Host: "farsnewsir.pages.dev"
   - name: "🇨🇦 CA | 188.114.98.0-1"
@@ -1020,19 +1108,33 @@ proxies:
       path: "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
       headers:
         Host: "farsnewsir.pages.dev"
-  - name: "🇨🇦 CA | 188.114.98.0-2"
+  - name: "🇷🇺 RU | 5.23.53.44"
     type: "vless"
-    server: "188.114.98.0"
+    server: "baza221.wba-pn.ru"
     port: 443
-    uuid: "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
+    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
     udp: true
     tls: true
     network: "ws"
+    servername: "baza221.wba-pn.ru"
     client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
     ws-opts:
-      headers:
-        Host: "farsnewsir.pages.dev"
-  - name: "🇮🇷 IR | 185.143.234.122"
+      path: "/"
+  - name: "🇷🇺 RU | 5.23.53.44-1"
+    type: "vless"
+    server: "baza221.wba-pn.ru"
+    port: 443
+    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "baza221.wba-pn.ru"
+    client-fingerprint: "random"
+    ws-opts:
+      path: "/"
+  - name: "🏴☠️ UN | snapp.ir"
     type: "vless"
     server: "snapp.ir"
     port: 80
@@ -1044,34 +1146,6 @@ proxies:
       path: "/"
       headers:
         Host: "vpi.mgshoponline.ir"
-  - name: "🇺🇸 US | 149.40.57.135"
-    type: "vless"
-    server: "149.40.57.135"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇨🇭 CH | 186.190.215.47"
-    type: "vless"
-    server: "186.190.215.47"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇺🇸 US | 104.17.89.154"
     type: "vless"
     server: "104.17.89.154"
@@ -1085,7 +1159,7 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-  - name: "🇨🇦 CA | 188.114.97.0"
+  - name: "🏴☠️ UN | 188.114.97.0"
     type: "vless"
     server: "188.114.97.0"
     port: 443
@@ -1187,7 +1261,7 @@ proxies:
       - "http/1.1"
     ws-opts:
       path: "/"
-  - name: "🇷🇺 RU | 196.240.4.26"
+  - name: "🇷🇺 RU | 196.240.5.28"
     type: "vless"
     server: "api.ferrin.uk"
     port: 443
@@ -1199,7 +1273,7 @@ proxies:
     client-fingerprint: "firefox"
     alpn:
       - "h2"
-  - name: "🇷🇺 RU | 196.240.5.28"
+  - name: "🇷🇺 RU | 196.240.4.28"
     type: "vless"
     server: "api.ferrin.uk"
     port: 443
@@ -1221,6 +1295,19 @@ proxies:
     network: "tcp"
     servername: "szqbx-ru-77dc.my-fade.cloud"
     client-fingerprint: "chrome"
+  - name: "🇧🇬 BG | 131.123.37.152"
+    type: "vless"
+    server: "areal1.greewebservices.ir"
+    port: 2425
+    uuid: "805176fb-9aef-4dd9-88de-ffa8d66d7b83"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "play.googleapis.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o"
+      short-id: "9b60d3"
   - name: "🇷🇺 RU | 45.67.32.147"
     type: "vless"
     server: "torless.duckdns.org"
@@ -1235,19 +1322,6 @@ proxies:
       path: "/getupdates"
       headers:
         Host: "torless.duckdns.org"
-  - name: "🇳🇱 NL | 185.114.157.11"
-    type: "vless"
-    server: "185.114.157.11"
-    port: 443
-    uuid: "8238d8c0-d56b-493e-8a5a-85586dd129b3"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "nl.vitalbest.site"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-      - "http/1.1"
   - name: "🇳🇱 NL | 151.101.204.190"
     type: "vless"
     server: "151.101.204.190"
@@ -1281,28 +1355,19 @@ proxies:
     network: "tcp"
     servername: "namasha.com"
     client-fingerprint: "chrome"
-  - name: "🇩🇪 DE | 159.195.207.238"
+  - name: "🇩🇪 DE | 167.233.170.35"
     type: "vless"
-    server: "159.195.207.238"
-    port: 49313
-    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇳🇱 NL | 152.70.58.201"
-    type: "vless"
-    server: "152.70.58.201"
-    port: 443
-    uuid: "8892e34a-339b-4526-b88d-cf68c516231c"
+    server: "4263735de24626gem.garluma.ir"
+    port: 3393
+    uuid: "845f5627-0cbb-4bd1-b1ce-f50836a18ee9"
     udp: true
     tls: true
     network: "tcp"
-    servername: "www.nvidia.com"
+    servername: "www.hetzner.com"
     client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28"
-      short-id: "52c723e0fad49689"
+      public-key: "UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE"
+      short-id: "9791feaccc1ca4d8"
   - name: "🇺🇸 US | 199.232.78.160"
     type: "vless"
     server: "199.232.78.160"
@@ -1315,6 +1380,15 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
+  - name: "🇷🇺 RU | 147.45.157.234"
+    type: "vless"
+    server: "ru-nltw1.wemakecode.ru"
+    port: 443
+    uuid: "8b068a65-22c3-47bc-9adf-177cb7b96b8d"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "ru-nltw1.wemakecode.ru"
   - name: "🇺🇸 US | 146.75.59.186"
     type: "vless"
     server: "146.75.59.186"
@@ -1342,30 +1416,6 @@ proxies:
     reality-opts:
       public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
       short-id: "123abcdf"
-  - name: "🇮🇷 IR | 5.202.8.2"
-    type: "vless"
-    server: "s4.tehranionliine.ir"
-    port: 80
-    uuid: "937dde02-4ce6-4f0d-a3be-27aef7d3ef46"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-  - name: "🇩🇪 DE | 91.98.102.65"
-    type: "vless"
-    server: "static.65.102.98.91.clients.your-server.de"
-    port: 443
-    uuid: "93e81c90-4691-4020-85d1-1f04706f0da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "static.214.145.90.157.clients.your-server.de"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    flow: "xtls-rprx-vision"
   - name: "🇺🇸 US | 8.6.112.0-1"
     type: "vless"
     server: "8.6.112.0"
@@ -1393,7 +1443,7 @@ proxies:
     reality-opts:
       public-key: "6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU"
       short-id: "f8d0271b4b5f9efc"
-  - name: "🇨🇦 CA | 188.114.97.6-1"
+  - name: "🇨🇦 CA | 188.114.97.6-3"
     type: "vless"
     server: "188.114.97.6"
     port: 443
@@ -1407,7 +1457,7 @@ proxies:
       - "h3"
       - "h2"
       - "http/1.1"
-  - name: "🇺🇸 US | 104.17.148.22-1"
+  - name: "🇺🇸 US | 104.17.148.22-3"
     type: "vless"
     server: "www.speedtest.net"
     port: 2052
@@ -1415,7 +1465,7 @@ proxies:
     udp: true
     tls: false
     network: "httpupgrade"
-  - name: "🇺🇸 US | 104.17.148.22-2"
+  - name: "🇺🇸 US | 104.17.147.22"
     type: "vless"
     server: "www.speedtest.net"
     port: 2052
@@ -1427,7 +1477,7 @@ proxies:
       path: "/tm-Digiv2-__teldIGIv2__-DIGiv"
       headers:
         Host: "www.speedtest.net.ftp.debian.org.www.digikala.com.cloudflare.com.farsr0id.ir."
-  - name: "🇺🇸 US | 172.67.160.192"
+  - name: "🏴☠️ UN | 172.67.160.192"
     type: "vless"
     server: "172.67.160.192"
     port: 2086
@@ -1452,9 +1502,9 @@ proxies:
       path: "/ws"
       headers:
         Host: "newgen14.hozheen.ir"
-  - name: "🇰🇿 KZ | 196.198.111.197"
+  - name: "🇰🇿 KZ | 196.198.111.244"
     type: "vless"
-    server: "196.198.111.197"
+    server: "196.198.111.244"
     port: 8443
     uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
     udp: true
@@ -1471,7 +1521,7 @@ proxies:
     udp: true
     tls: false
     network: "tcp"
-  - name: "🇨🇦 CA | 188.114.97.6-2"
+  - name: "🇨🇦 CA | 188.114.97.6-4"
     type: "vless"
     server: "188.114.97.6"
     port: 443
@@ -1492,6 +1542,14 @@ proxies:
       path: "/"
       headers:
         Host: "drrfddgbv.turbooserver.net.tr"
+  - name: "🇺🇸 US | 104.21.7.147"
+    type: "vless"
+    server: "104.21.7.147"
+    port: 8880
+    uuid: "b54fbd00-dc57-46d0-8bc0-d5546b977012"
+    udp: true
+    tls: false
+    network: "httpupgrade"
   - name: "🇫🇷 FR | 149.202.58.99"
     type: "vless"
     server: "149.202.58.99"
@@ -1506,7 +1564,7 @@ proxies:
       path: "/vws/"
       headers:
         Host: "bab-6.site"
-  - name: "🇩🇪 DE | 91.98.99.101"
+  - name: "🇩🇪 DE | 91.98.99.101-1"
     type: "vless"
     server: "www.pexqelo.ir"
     port: 443
@@ -1529,6 +1587,20 @@ proxies:
       path: "/"
       headers:
         Host: "pan1.global.ssl.fastly.net"
+  - name: "🇫🇷 FR | 161.97.160.224"
+    type: "vless"
+    server: "161.97.160.224"
+    port: 443
+    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
+      short-id: "e6"
   - name: "🇮🇷 IR | 81.12.35.199"
     type: "vless"
     server: "fi-3-n.meepo1.com"
@@ -1563,32 +1635,14 @@ proxies:
       path: "/"
       headers:
         Host: "vixon.portab.org"
-  - name: "🏴☠️ UN | 104.164.82.74"
+  - name: "🇸🇪 SE | 62.182.195.45"
     type: "vless"
-    server: "104.164.82.74"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    server: "62.182.195.45"
+    port: 8378
+    uuid: "bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2"
     udp: true
-    tls: true
-    network: "tcp"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-  - name: "🇫🇷 FR | 163.245.42.56"
-    type: "vless"
-    server: "163.245.42.56"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+    tls: false
+    network: "xhttp"
   - name: "🇺🇸 US | 104.19.141.3"
     type: "vless"
     server: "104.19.141.3"
@@ -1644,35 +1698,27 @@ proxies:
       path: "/"
       headers:
         Host: "api.trustpacket.ir"
-  - name: "🏴☠️ UN | net-v.bitfabric.cam"
+  - name: "🇺🇸 US | 172.65.125.223"
     type: "vless"
-    server: "net-v.bitfabric.cam"
-    port: 443
-    uuid: "cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2"
+    server: "dev.rivenbrook.com"
+    port: 22
+    uuid: "c7196da3-6ee1-0001-a7c9-36a56674a997"
     udp: true
-    tls: true
-    network: "ws"
-    servername: "net-v.bitfabric.cam"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/c97ad0fae176"
-      headers:
-        Host: "net-v.bitfabric.cam"
-  - name: "🇫🇷 FR | 179.255.176.26"
+    tls: false
+    network: "tcp"
+  - name: "🇳🇪 NE | 196.196.148.85"
     type: "vless"
-    server: "179.255.176.26"
-    port: 20113
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    server: "196.196.148.85"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     udp: true
     tls: true
     network: "tcp"
-    servername: "betmenvpn.store"
-    flow: "xtls-rprx-vision"
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY"
-      short-id: "fcfff30694e4a94b"
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
   - name: "🇺🇸 US | 172.66.156.81-1"
     type: "vless"
     server: "172.66.156.81"
@@ -1712,6 +1758,20 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "SB1uC0OEveYjSiS_Nuw9Ld-uVVXWqi794OGnldthY3I"
+  - name: "🇮🇷 IR | 95.38.198.111"
+    type: "vless"
+    server: "irus.mobileemdad.top"
+    port: 443
+    uuid: "d4620566-8c68-477c-a97a-887fdf2502e1"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "play.google.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY"
+      short-id: "e64e9f5eefbffc15"
   - name: "🇮🇹 IT | 57.131.38.163"
     type: "vless"
     server: "57.131.38.163"
@@ -1725,6 +1785,19 @@ proxies:
     reality-opts:
       public-key: "Ej2H5ucT7qKegYcT8wODdlxa-cLHr7F4hDVUHzAhcnc"
       short-id: "5b8a942318178e7b"
+  - name: "🇳🇱 NL | 177.1.189.70"
+    type: "vless"
+    server: "177.1.189.70"
+    port: 2083
+    uuid: "d5b9b669-40f8-4cbb-9920-073e63301391"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ams.shelter-vpn.site"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg"
+      short-id: "19e7c4a5b3d2f841"
   - name: "🇹🇷 TR | 82.22.134.13"
     type: "vless"
     server: "82.22.134.13"
@@ -1738,21 +1811,36 @@ proxies:
     reality-opts:
       public-key: "OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY"
       short-id: "8fdcde3347a98cd6"
-  - name: "🇺🇸 US | 169.40.42.35"
+  - name: "🇺🇸 US | 169.40.42.89"
     type: "vless"
-    server: "169.40.42.35"
+    server: "169.40.42.89"
     port: 443
     uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
     udp: true
     tls: true
     network: "tcp"
     servername: "yahoo.com"
-    client-fingerprint: "ios"
+    alpn:
+      - "v2raynplus--v2raynplus--v2raynplus--v2raynplus--v2raynplus--v2raynplus--v2raynplus--v2raynplus"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg"
       short-id: "c39cc7310a"
-  - name: "🇺🇸 US | 2606:4700:20::6818:c414"
+  - name: "🇪🇪 EE | 77.239.126.156"
+    type: "vless"
+    server: "77.239.126.156"
+    port: 443
+    uuid: "dab82fd3-2ca5-4379-bf52-28aff793c106"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ee2-balancer.gmsc.store"
+    client-fingerprint: "qq"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "kEa6jlXPBrk-7NQGGR-mN6An1eXHEwSd2DMMNhtLQEU"
+      short-id: "0922ca730299d13f"
+  - name: "🇺🇸 US | 2606:4700:20::6818:c514"
     type: "vless"
     server: "cdnjs.com"
     port: 8880
@@ -1764,7 +1852,7 @@ proxies:
       path: "/"
       headers:
         Host: "up.sourceforge.sbs"
-  - name: "🇺🇸 US | 104.21.43.168"
+  - name: "🏴☠️ UN | 104.21.43.168"
     type: "vless"
     server: "104.21.43.168"
     port: 443
@@ -1782,20 +1870,68 @@ proxies:
       path: "/bDUGlAj9BFG7zebG?ed=2560"
       headers:
         Host: "2.lINK-KoN.IR"
-  - name: "🇩🇪 DE | 103.244.145.138"
+  - name: "🇳🇱 NL | 45.86.61.133"
     type: "vless"
-    server: "103.244.145.138"
+    server: "45.86.61.133"
     port: 443
-    uuid: "e75ad2eb-6c1f-45ce-8023-f5f10875df66"
+    uuid: "e2f3ddd0-10f1-421f-b684-4c943986da65"
     udp: true
     tls: true
     network: "tcp"
-    servername: "zsde.eu-cdn294.com"
-    client-fingerprint: "chrome"
+    servername: "deepl.com"
+    client-fingerprint: "qq"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "f4EJP55daJRlJkcZbbGsY-gFGGFGiXPPdfVxtNWQPCE"
-      short-id: "c8621ebb1e56abb3"
+      public-key: "GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs"
+      short-id: "15affa0af66dfc79"
+  - name: "🏴☠️ UN | 13.38.240.194"
+    type: "vless"
+    server: "13.38.240.194"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 FR | 13.38.240.194"
+    type: "vless"
+    server: "13.38.240.194"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 FR | 13.38.240.194-1"
+    type: "vless"
+    server: "13.38.240.194"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇬🇧 GB | 51.200.67.55"
+    type: "vless"
+    server: "51.200.67.55"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇬🇧 GB | 51.200.67.55-1"
+    type: "vless"
+    server: "51.200.67.55"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇬🇧 GB | 51.200.67.55-2"
+    type: "vless"
+    server: "51.200.67.55"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
   - name: "🇺🇸 US | 147.182.183.207"
     type: "vless"
     server: "147.182.183.207"
@@ -1809,20 +1945,7 @@ proxies:
     reality-opts:
       public-key: "z--KbBlQtkBgTcrtdBJeGeCymIrLdaUDwkb44pAp6nY"
       short-id: "4c"
-  - name: "🇺🇸 US | 64.49.12.160"
-    type: "vless"
-    server: "hello-up.myservicehptt11.ir"
-    port: 63969
-    uuid: "e82fb509-5254-438d-a724-cbc2c8e79adc"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "www.icloud.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ"
-      short-id: "b49d36bc2b688e9a"
-  - name: "🇨🇦 CA | 185.206.170.42"
+  - name: "🏴☠️ UN | kana-up.mycarservhpdd10.ir"
     type: "vless"
     server: "kana-up.mycarservhpdd10.ir"
     port: 30248
@@ -1847,7 +1970,7 @@ proxies:
       path: "/Etb1L6YUdZFZuTOr?ed=2560"
       headers:
         Host: "VngSuPpLY.IP-DdnS.com"
-  - name: "🇬🇧 GB | 2a06:98c1:3121::"
+  - name: "🇺🇸 US | 2606:4700:3036::6815:443e"
     type: "vless"
     server: "data.plumstatic.com"
     port: 443
@@ -1856,18 +1979,6 @@ proxies:
     tls: true
     network: "ws"
     servername: "data.plumstatic.com"
-    ws-opts:
-      path: "/ws"
-  - name: "🇨🇦 CA | 188.114.96.0"
-    type: "vless"
-    server: "dl.plumstatic.com"
-    port: 443
-    uuid: "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "dl.plumstatic.com"
-    client-fingerprint: "chrome"
     ws-opts:
       path: "/ws"
   - name: "🇺🇸 US | 199.232.237.79"
@@ -1904,7 +2015,7 @@ proxies:
       path: "/bPJ4mgkJbA7CnY7q?ed=2560"
       headers:
         Host: "nOCTYq.pAGES.DEV"
-  - name: "🇨🇦 CA | 2606:4700::6810:9320"
+  - name: "🇺🇸 US | 104.16.163.32"
     type: "vless"
     server: "codepen.io"
     port: 443
@@ -1921,6 +2032,15 @@ proxies:
       path: "/ld?ed=2048"
       headers:
         Host: "ad1.xiqpanelz.com"
+  - name: "🇺🇸 US | 104.16.6.70"
+    type: "vless"
+    server: "104.16.6.70"
+    port: 2095
+    uuid: "ed809ef1-338d-4355-b9e8-2de0e522202f"
+    udp: true
+    tls: false
+    network: "httpupgrade"
+    servername: "render.com"
   - name: "🇺🇸 US | 104.21.227.134"
     type: "vless"
     server: "104.21.227.134"
@@ -1934,20 +2054,20 @@ proxies:
       path: "/"
       headers:
         Host: "t1s1.rittbo.kdns.fr"
-  - name: "🇪🇪 EE | 178.130.46.232"
+  - name: "🇫🇷 FR | 194.122.84.166"
     type: "vless"
-    server: "178.130.46.232"
-    port: 443
-    uuid: "f7b5d933-d966-46f2-bf16-7824eeb41dfc"
+    server: "194.122.84.166"
+    port: 2087
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "nl01.oasisv.su"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs"
-      short-id: "e632bdae512b4ccc"
+    network: "ws"
+    servername: "frnode82137.pirs.dev"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/alfa-ws"
   - name: "🇺🇸 US | 8.47.69.4"
     type: "vless"
     server: "8.47.69.4"
@@ -1972,7 +2092,7 @@ proxies:
       path: "/TelegramU0001F1E8U0001F1F3"
       headers:
         Host: "hk.laoyoutiao.link"
-  - name: "🇷🇺 RU | 196.240.125.28"
+  - name: "🇷🇺 RU | 196.240.125.235"
     type: "vless"
     server: "nl.alpheratzz.org"
     port: 8443
@@ -1985,7 +2105,7 @@ proxies:
     alpn:
       - "h2"
     flow: "xtls-rprx-vision"
-  - name: "🇺🇸 US | 104.17.147.22-2"
+  - name: "🇺🇸 US | 104.17.148.22-4"
     type: "vless"
     server: "www.speedtest.net"
     port: 443
@@ -2021,121 +2141,133 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇷🇺 RU | 136.148.83.71"
+      - "🇨🇦 CA | 188.114.97.6"
+      - "🇳🇱 NL | 147.45.61.144"
       - "🇺🇸 US | 172.66.213.209"
       - "🇩🇪 DE | 31.56.18.99"
       - "🇺🇸 US | 172.64.155.209"
       - "🇺🇸 US | 172.64.155.209-1"
-      - "🇺🇸 US | 104.17.147.22"
-      - "🇵🇱 PL | 212.2.34.164"
-      - "🇳🇱 NL | 2.27.12.161"
       - "🇺🇸 US | 104.17.148.22"
+      - "🇳🇱 NL | 2.27.12.161"
+      - "🇩🇪 DE | 91.98.99.101"
+      - "🇩🇪 DE | 177.3.216.57"
+      - "🇺🇸 US | 104.17.148.22-1"
       - "🇫🇮 FI | 77.83.247.149"
+      - "🇩🇪 DE | 153.56.228.241"
       - "🇳🇪 NE | 196.196.148.227"
-      - "🇺🇸 US | 104.18.12.178"
+      - "🇺🇸 US | 84.75.64.239"
+      - "🇺🇸 US | 84.75.64.239-1"
+      - "🇳🇱 NL | 72.57.78.170"
       - "🇫🇮 FI | 13.140.92.21"
-      - "🇺🇸 US | 104.17.147.22-1"
-      - "🇺🇸 US | 104.26.13.31"
+      - "🇺🇸 US | 104.17.148.22-2"
+      - "🇬🇧 GB | 2a06:98c1:3120::"
+      - "🇮🇷 IR | 212.80.9.143"
+      - "🇱🇻 LV | 91.108.189.10"
+      - "🇨🇦 CA | 188.114.97.6-1"
       - "🇬🇧 GB | 132.243.163.125"
       - "🇷🇺 RU | 168.113.253.201"
       - "🇺🇸 US | 8.6.112.0"
       - "🇳🇱 NL | 51.158.206.12"
       - "🇳🇱 NL | 51.158.206.26"
-      - "🇳🇱 NL | 51.158.206.34"
+      - "🏴☠️ UN | 51.158.206.34"
       - "🇳🇱 NL | 51.158.206.80"
       - "🇳🇱 NL | 51.158.206.98"
-      - "🇫🇷 FR | 62.210.91.10"
+      - "🏴☠️ UN | 62.210.91.10"
       - "🇫🇷 FR | 62.210.91.2"
       - "🇫🇷 FR | 62.210.91.2-1"
-      - "🇷🇺 RU | 196.240.4.22"
       - "🇪🇸 ES | 185.18.250.67"
-      - "🇺🇸 US | 172.66.47.175"
-      - "🇵🇱 PL | 144.31.4.91"
+      - "🏴☠️ UN | 172.66.47.175"
       - "🇮🇷 IR | 109.122.248.85"
       - "🇺🇸 US | 192.200.160.14"
-      - "🇨🇦 CA | 188.114.97.6"
+      - "🇨🇦 CA | 188.114.97.6-2"
       - "🇨🇦 CA | 188.114.98.0"
-      - "🇺🇸 US | 172.67.156.116"
       - "🇺🇸 US | 172.66.156.81"
       - "🇸🇪 SE | 51.21.127.61"
+      - "🇮🇷 IR | 5.202.5.146"
       - "🇺🇸 US | 104.20.0.89"
       - "🇨🇦 CA | 188.114.98.0-1"
-      - "🇨🇦 CA | 188.114.98.0-2"
-      - "🇮🇷 IR | 185.143.234.122"
-      - "🇺🇸 US | 149.40.57.135"
-      - "🇨🇭 CH | 186.190.215.47"
+      - "🇷🇺 RU | 5.23.53.44"
+      - "🇷🇺 RU | 5.23.53.44-1"
+      - "🏴☠️ UN | snapp.ir"
       - "🇺🇸 US | 104.17.89.154"
-      - "🇨🇦 CA | 188.114.97.0"
+      - "🏴☠️ UN | 188.114.97.0"
       - "🇮🇪 IE | 212.80.221.206"
       - "🇮🇪 IE | 212.80.221.206-1"
       - "🇺🇸 US | 104.19.214.98"
       - "🇳🇱 NL | 64.188.97.173"
       - "🇺🇸 US | 104.17.72.206"
       - "🇺🇸 US | 172.64.149.54"
-      - "🇷🇺 RU | 196.240.4.26"
       - "🇷🇺 RU | 196.240.5.28"
+      - "🇷🇺 RU | 196.240.4.28"
       - "🇷🇺 RU | 136.148.83.69"
+      - "🇧🇬 BG | 131.123.37.152"
       - "🇷🇺 RU | 45.67.32.147"
-      - "🇳🇱 NL | 185.114.157.11"
       - "🇳🇱 NL | 151.101.204.190"
       - "🇺🇸 US | 104.17.163.123"
       - "🇳🇱 NL | 89.34.230.234"
-      - "🇩🇪 DE | 159.195.207.238"
-      - "🇳🇱 NL | 152.70.58.201"
+      - "🇩🇪 DE | 167.233.170.35"
       - "🇺🇸 US | 199.232.78.160"
+      - "🇷🇺 RU | 147.45.157.234"
       - "🇺🇸 US | 146.75.59.186"
       - "🇩🇪 DE | 146.103.42.165"
-      - "🇮🇷 IR | 5.202.8.2"
-      - "🇩🇪 DE | 91.98.102.65"
       - "🇺🇸 US | 8.6.112.0-1"
       - "🇪🇪 EE | 77.83.198.104"
-      - "🇨🇦 CA | 188.114.97.6-1"
-      - "🇺🇸 US | 104.17.148.22-1"
-      - "🇺🇸 US | 104.17.148.22-2"
-      - "🇺🇸 US | 172.67.160.192"
+      - "🇨🇦 CA | 188.114.97.6-3"
+      - "🇺🇸 US | 104.17.148.22-3"
+      - "🇺🇸 US | 104.17.147.22"
+      - "🏴☠️ UN | 172.67.160.192"
       - "🇺🇸 US | 104.20.6.134"
-      - "🇰🇿 KZ | 196.198.111.197"
+      - "🇰🇿 KZ | 196.198.111.244"
       - "🇩🇰 DK | 87.58.159.20"
-      - "🇨🇦 CA | 188.114.97.6-2"
+      - "🇨🇦 CA | 188.114.97.6-4"
       - "🇷🇸 RS | 45.130.125.76"
+      - "🇺🇸 US | 104.21.7.147"
       - "🇫🇷 FR | 149.202.58.99"
-      - "🇩🇪 DE | 91.98.99.101"
+      - "🇩🇪 DE | 91.98.99.101-1"
       - "🇺🇸 US | 199.232.78.159"
+      - "🇫🇷 FR | 161.97.160.224"
       - "🇮🇷 IR | 81.12.35.199"
       - "🇮🇷 IR | 85.133.230.19"
       - "🇮🇷 IR | 185.143.234.235"
-      - "🏴☠️ UN | 104.164.82.74"
-      - "🇫🇷 FR | 163.245.42.56"
+      - "🇸🇪 SE | 62.182.195.45"
       - "🇺🇸 US | 104.19.141.3"
       - "🇺🇸 US | 199.232.78.160-1"
       - "🇨🇦 CA | 108.162.193.162"
       - "🇨🇦 CA | 162.159.193.4"
-      - "🏴☠️ UN | net-v.bitfabric.cam"
-      - "🇫🇷 FR | 179.255.176.26"
+      - "🇺🇸 US | 172.65.125.223"
+      - "🇳🇪 NE | 196.196.148.85"
       - "🇺🇸 US | 172.66.156.81-1"
       - "🇨🇦 CA | 188.114.97.4"
       - "🇩🇪 DE | 31.76.249.174"
+      - "🇮🇷 IR | 95.38.198.111"
       - "🇮🇹 IT | 57.131.38.163"
+      - "🇳🇱 NL | 177.1.189.70"
       - "🇹🇷 TR | 82.22.134.13"
-      - "🇺🇸 US | 169.40.42.35"
-      - "🇺🇸 US | 2606:4700:20::6818:c414"
-      - "🇺🇸 US | 104.21.43.168"
-      - "🇩🇪 DE | 103.244.145.138"
+      - "🇺🇸 US | 169.40.42.89"
+      - "🇪🇪 EE | 77.239.126.156"
+      - "🇺🇸 US | 2606:4700:20::6818:c514"
+      - "🏴☠️ UN | 104.21.43.168"
+      - "🇳🇱 NL | 45.86.61.133"
+      - "🏴☠️ UN | 13.38.240.194"
+      - "🇫🇷 FR | 13.38.240.194"
+      - "🇫🇷 FR | 13.38.240.194-1"
+      - "🇬🇧 GB | 51.200.67.55"
+      - "🇬🇧 GB | 51.200.67.55-1"
+      - "🇬🇧 GB | 51.200.67.55-2"
       - "🇺🇸 US | 147.182.183.207"
-      - "🇺🇸 US | 64.49.12.160"
-      - "🇨🇦 CA | 185.206.170.42"
+      - "🏴☠️ UN | kana-up.mycarservhpdd10.ir"
       - "🇺🇸 US | 172.67.65.158"
-      - "🇬🇧 GB | 2a06:98c1:3121::"
-      - "🇨🇦 CA | 188.114.96.0"
+      - "🇺🇸 US | 2606:4700:3036::6815:443e"
       - "🇺🇸 US | 199.232.237.79"
       - "🇨🇦 CA | 188.114.97.183"
-      - "🇨🇦 CA | 2606:4700::6810:9320"
+      - "🇺🇸 US | 104.16.163.32"
+      - "🇺🇸 US | 104.16.6.70"
       - "🇺🇸 US | 104.21.227.134"
-      - "🇪🇪 EE | 178.130.46.232"
+      - "🇫🇷 FR | 194.122.84.166"
       - "🇺🇸 US | 8.47.69.4"
       - "🇬🇧 GB | 102.177.189.29"
-      - "🇷🇺 RU | 196.240.125.28"
-      - "🇺🇸 US | 104.17.147.22-2"
+      - "🇷🇺 RU | 196.240.125.235"
+      - "🇺🇸 US | 104.17.148.22-4"
       - "🇨🇦 CA | 151.101.3.8"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
@@ -2145,121 +2277,133 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇷🇺 RU | 136.148.83.71"
+      - "🇨🇦 CA | 188.114.97.6"
+      - "🇳🇱 NL | 147.45.61.144"
       - "🇺🇸 US | 172.66.213.209"
       - "🇩🇪 DE | 31.56.18.99"
       - "🇺🇸 US | 172.64.155.209"
       - "🇺🇸 US | 172.64.155.209-1"
-      - "🇺🇸 US | 104.17.147.22"
-      - "🇵🇱 PL | 212.2.34.164"
-      - "🇳🇱 NL | 2.27.12.161"
       - "🇺🇸 US | 104.17.148.22"
+      - "🇳🇱 NL | 2.27.12.161"
+      - "🇩🇪 DE | 91.98.99.101"
+      - "🇩🇪 DE | 177.3.216.57"
+      - "🇺🇸 US | 104.17.148.22-1"
       - "🇫🇮 FI | 77.83.247.149"
+      - "🇩🇪 DE | 153.56.228.241"
       - "🇳🇪 NE | 196.196.148.227"
-      - "🇺🇸 US | 104.18.12.178"
+      - "🇺🇸 US | 84.75.64.239"
+      - "🇺🇸 US | 84.75.64.239-1"
+      - "🇳🇱 NL | 72.57.78.170"
       - "🇫🇮 FI | 13.140.92.21"
-      - "🇺🇸 US | 104.17.147.22-1"
-      - "🇺🇸 US | 104.26.13.31"
+      - "🇺🇸 US | 104.17.148.22-2"
+      - "🇬🇧 GB | 2a06:98c1:3120::"
+      - "🇮🇷 IR | 212.80.9.143"
+      - "🇱🇻 LV | 91.108.189.10"
+      - "🇨🇦 CA | 188.114.97.6-1"
       - "🇬🇧 GB | 132.243.163.125"
       - "🇷🇺 RU | 168.113.253.201"
       - "🇺🇸 US | 8.6.112.0"
       - "🇳🇱 NL | 51.158.206.12"
       - "🇳🇱 NL | 51.158.206.26"
-      - "🇳🇱 NL | 51.158.206.34"
+      - "🏴☠️ UN | 51.158.206.34"
       - "🇳🇱 NL | 51.158.206.80"
       - "🇳🇱 NL | 51.158.206.98"
-      - "🇫🇷 FR | 62.210.91.10"
+      - "🏴☠️ UN | 62.210.91.10"
       - "🇫🇷 FR | 62.210.91.2"
       - "🇫🇷 FR | 62.210.91.2-1"
-      - "🇷🇺 RU | 196.240.4.22"
       - "🇪🇸 ES | 185.18.250.67"
-      - "🇺🇸 US | 172.66.47.175"
-      - "🇵🇱 PL | 144.31.4.91"
+      - "🏴☠️ UN | 172.66.47.175"
       - "🇮🇷 IR | 109.122.248.85"
       - "🇺🇸 US | 192.200.160.14"
-      - "🇨🇦 CA | 188.114.97.6"
+      - "🇨🇦 CA | 188.114.97.6-2"
       - "🇨🇦 CA | 188.114.98.0"
-      - "🇺🇸 US | 172.67.156.116"
       - "🇺🇸 US | 172.66.156.81"
       - "🇸🇪 SE | 51.21.127.61"
+      - "🇮🇷 IR | 5.202.5.146"
       - "🇺🇸 US | 104.20.0.89"
       - "🇨🇦 CA | 188.114.98.0-1"
-      - "🇨🇦 CA | 188.114.98.0-2"
-      - "🇮🇷 IR | 185.143.234.122"
-      - "🇺🇸 US | 149.40.57.135"
-      - "🇨🇭 CH | 186.190.215.47"
+      - "🇷🇺 RU | 5.23.53.44"
+      - "🇷🇺 RU | 5.23.53.44-1"
+      - "🏴☠️ UN | snapp.ir"
       - "🇺🇸 US | 104.17.89.154"
-      - "🇨🇦 CA | 188.114.97.0"
+      - "🏴☠️ UN | 188.114.97.0"
       - "🇮🇪 IE | 212.80.221.206"
       - "🇮🇪 IE | 212.80.221.206-1"
       - "🇺🇸 US | 104.19.214.98"
       - "🇳🇱 NL | 64.188.97.173"
       - "🇺🇸 US | 104.17.72.206"
       - "🇺🇸 US | 172.64.149.54"
-      - "🇷🇺 RU | 196.240.4.26"
       - "🇷🇺 RU | 196.240.5.28"
+      - "🇷🇺 RU | 196.240.4.28"
       - "🇷🇺 RU | 136.148.83.69"
+      - "🇧🇬 BG | 131.123.37.152"
       - "🇷🇺 RU | 45.67.32.147"
-      - "🇳🇱 NL | 185.114.157.11"
       - "🇳🇱 NL | 151.101.204.190"
       - "🇺🇸 US | 104.17.163.123"
       - "🇳🇱 NL | 89.34.230.234"
-      - "🇩🇪 DE | 159.195.207.238"
-      - "🇳🇱 NL | 152.70.58.201"
+      - "🇩🇪 DE | 167.233.170.35"
       - "🇺🇸 US | 199.232.78.160"
+      - "🇷🇺 RU | 147.45.157.234"
       - "🇺🇸 US | 146.75.59.186"
       - "🇩🇪 DE | 146.103.42.165"
-      - "🇮🇷 IR | 5.202.8.2"
-      - "🇩🇪 DE | 91.98.102.65"
       - "🇺🇸 US | 8.6.112.0-1"
       - "🇪🇪 EE | 77.83.198.104"
-      - "🇨🇦 CA | 188.114.97.6-1"
-      - "🇺🇸 US | 104.17.148.22-1"
-      - "🇺🇸 US | 104.17.148.22-2"
-      - "🇺🇸 US | 172.67.160.192"
+      - "🇨🇦 CA | 188.114.97.6-3"
+      - "🇺🇸 US | 104.17.148.22-3"
+      - "🇺🇸 US | 104.17.147.22"
+      - "🏴☠️ UN | 172.67.160.192"
       - "🇺🇸 US | 104.20.6.134"
-      - "🇰🇿 KZ | 196.198.111.197"
+      - "🇰🇿 KZ | 196.198.111.244"
       - "🇩🇰 DK | 87.58.159.20"
-      - "🇨🇦 CA | 188.114.97.6-2"
+      - "🇨🇦 CA | 188.114.97.6-4"
       - "🇷🇸 RS | 45.130.125.76"
+      - "🇺🇸 US | 104.21.7.147"
       - "🇫🇷 FR | 149.202.58.99"
-      - "🇩🇪 DE | 91.98.99.101"
+      - "🇩🇪 DE | 91.98.99.101-1"
       - "🇺🇸 US | 199.232.78.159"
+      - "🇫🇷 FR | 161.97.160.224"
       - "🇮🇷 IR | 81.12.35.199"
       - "🇮🇷 IR | 85.133.230.19"
       - "🇮🇷 IR | 185.143.234.235"
-      - "🏴☠️ UN | 104.164.82.74"
-      - "🇫🇷 FR | 163.245.42.56"
+      - "🇸🇪 SE | 62.182.195.45"
       - "🇺🇸 US | 104.19.141.3"
       - "🇺🇸 US | 199.232.78.160-1"
       - "🇨🇦 CA | 108.162.193.162"
       - "🇨🇦 CA | 162.159.193.4"
-      - "🏴☠️ UN | net-v.bitfabric.cam"
-      - "🇫🇷 FR | 179.255.176.26"
+      - "🇺🇸 US | 172.65.125.223"
+      - "🇳🇪 NE | 196.196.148.85"
       - "🇺🇸 US | 172.66.156.81-1"
       - "🇨🇦 CA | 188.114.97.4"
       - "🇩🇪 DE | 31.76.249.174"
+      - "🇮🇷 IR | 95.38.198.111"
       - "🇮🇹 IT | 57.131.38.163"
+      - "🇳🇱 NL | 177.1.189.70"
       - "🇹🇷 TR | 82.22.134.13"
-      - "🇺🇸 US | 169.40.42.35"
-      - "🇺🇸 US | 2606:4700:20::6818:c414"
-      - "🇺🇸 US | 104.21.43.168"
-      - "🇩🇪 DE | 103.244.145.138"
+      - "🇺🇸 US | 169.40.42.89"
+      - "🇪🇪 EE | 77.239.126.156"
+      - "🇺🇸 US | 2606:4700:20::6818:c514"
+      - "🏴☠️ UN | 104.21.43.168"
+      - "🇳🇱 NL | 45.86.61.133"
+      - "🏴☠️ UN | 13.38.240.194"
+      - "🇫🇷 FR | 13.38.240.194"
+      - "🇫🇷 FR | 13.38.240.194-1"
+      - "🇬🇧 GB | 51.200.67.55"
+      - "🇬🇧 GB | 51.200.67.55-1"
+      - "🇬🇧 GB | 51.200.67.55-2"
       - "🇺🇸 US | 147.182.183.207"
-      - "🇺🇸 US | 64.49.12.160"
-      - "🇨🇦 CA | 185.206.170.42"
+      - "🏴☠️ UN | kana-up.mycarservhpdd10.ir"
       - "🇺🇸 US | 172.67.65.158"
-      - "🇬🇧 GB | 2a06:98c1:3121::"
-      - "🇨🇦 CA | 188.114.96.0"
+      - "🇺🇸 US | 2606:4700:3036::6815:443e"
       - "🇺🇸 US | 199.232.237.79"
       - "🇨🇦 CA | 188.114.97.183"
-      - "🇨🇦 CA | 2606:4700::6810:9320"
+      - "🇺🇸 US | 104.16.163.32"
+      - "🇺🇸 US | 104.16.6.70"
       - "🇺🇸 US | 104.21.227.134"
-      - "🇪🇪 EE | 178.130.46.232"
+      - "🇫🇷 FR | 194.122.84.166"
       - "🇺🇸 US | 8.47.69.4"
       - "🇬🇧 GB | 102.177.189.29"
-      - "🇷🇺 RU | 196.240.125.28"
-      - "🇺🇸 US | 104.17.147.22-2"
+      - "🇷🇺 RU | 196.240.125.235"
+      - "🇺🇸 US | 104.17.148.22-4"
       - "🇨🇦 CA | 151.101.3.8"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
@@ -2270,121 +2414,133 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇷🇺 RU | 136.148.83.71"
+      - "🇨🇦 CA | 188.114.97.6"
+      - "🇳🇱 NL | 147.45.61.144"
       - "🇺🇸 US | 172.66.213.209"
       - "🇩🇪 DE | 31.56.18.99"
       - "🇺🇸 US | 172.64.155.209"
       - "🇺🇸 US | 172.64.155.209-1"
-      - "🇺🇸 US | 104.17.147.22"
-      - "🇵🇱 PL | 212.2.34.164"
-      - "🇳🇱 NL | 2.27.12.161"
       - "🇺🇸 US | 104.17.148.22"
+      - "🇳🇱 NL | 2.27.12.161"
+      - "🇩🇪 DE | 91.98.99.101"
+      - "🇩🇪 DE | 177.3.216.57"
+      - "🇺🇸 US | 104.17.148.22-1"
       - "🇫🇮 FI | 77.83.247.149"
+      - "🇩🇪 DE | 153.56.228.241"
       - "🇳🇪 NE | 196.196.148.227"
-      - "🇺🇸 US | 104.18.12.178"
+      - "🇺🇸 US | 84.75.64.239"
+      - "🇺🇸 US | 84.75.64.239-1"
+      - "🇳🇱 NL | 72.57.78.170"
       - "🇫🇮 FI | 13.140.92.21"
-      - "🇺🇸 US | 104.17.147.22-1"
-      - "🇺🇸 US | 104.26.13.31"
+      - "🇺🇸 US | 104.17.148.22-2"
+      - "🇬🇧 GB | 2a06:98c1:3120::"
+      - "🇮🇷 IR | 212.80.9.143"
+      - "🇱🇻 LV | 91.108.189.10"
+      - "🇨🇦 CA | 188.114.97.6-1"
       - "🇬🇧 GB | 132.243.163.125"
       - "🇷🇺 RU | 168.113.253.201"
       - "🇺🇸 US | 8.6.112.0"
       - "🇳🇱 NL | 51.158.206.12"
       - "🇳🇱 NL | 51.158.206.26"
-      - "🇳🇱 NL | 51.158.206.34"
+      - "🏴☠️ UN | 51.158.206.34"
       - "🇳🇱 NL | 51.158.206.80"
       - "🇳🇱 NL | 51.158.206.98"
-      - "🇫🇷 FR | 62.210.91.10"
+      - "🏴☠️ UN | 62.210.91.10"
       - "🇫🇷 FR | 62.210.91.2"
       - "🇫🇷 FR | 62.210.91.2-1"
-      - "🇷🇺 RU | 196.240.4.22"
       - "🇪🇸 ES | 185.18.250.67"
-      - "🇺🇸 US | 172.66.47.175"
-      - "🇵🇱 PL | 144.31.4.91"
+      - "🏴☠️ UN | 172.66.47.175"
       - "🇮🇷 IR | 109.122.248.85"
       - "🇺🇸 US | 192.200.160.14"
-      - "🇨🇦 CA | 188.114.97.6"
+      - "🇨🇦 CA | 188.114.97.6-2"
       - "🇨🇦 CA | 188.114.98.0"
-      - "🇺🇸 US | 172.67.156.116"
       - "🇺🇸 US | 172.66.156.81"
       - "🇸🇪 SE | 51.21.127.61"
+      - "🇮🇷 IR | 5.202.5.146"
       - "🇺🇸 US | 104.20.0.89"
       - "🇨🇦 CA | 188.114.98.0-1"
-      - "🇨🇦 CA | 188.114.98.0-2"
-      - "🇮🇷 IR | 185.143.234.122"
-      - "🇺🇸 US | 149.40.57.135"
-      - "🇨🇭 CH | 186.190.215.47"
+      - "🇷🇺 RU | 5.23.53.44"
+      - "🇷🇺 RU | 5.23.53.44-1"
+      - "🏴☠️ UN | snapp.ir"
       - "🇺🇸 US | 104.17.89.154"
-      - "🇨🇦 CA | 188.114.97.0"
+      - "🏴☠️ UN | 188.114.97.0"
       - "🇮🇪 IE | 212.80.221.206"
       - "🇮🇪 IE | 212.80.221.206-1"
       - "🇺🇸 US | 104.19.214.98"
       - "🇳🇱 NL | 64.188.97.173"
       - "🇺🇸 US | 104.17.72.206"
       - "🇺🇸 US | 172.64.149.54"
-      - "🇷🇺 RU | 196.240.4.26"
       - "🇷🇺 RU | 196.240.5.28"
+      - "🇷🇺 RU | 196.240.4.28"
       - "🇷🇺 RU | 136.148.83.69"
+      - "🇧🇬 BG | 131.123.37.152"
       - "🇷🇺 RU | 45.67.32.147"
-      - "🇳🇱 NL | 185.114.157.11"
       - "🇳🇱 NL | 151.101.204.190"
       - "🇺🇸 US | 104.17.163.123"
       - "🇳🇱 NL | 89.34.230.234"
-      - "🇩🇪 DE | 159.195.207.238"
-      - "🇳🇱 NL | 152.70.58.201"
+      - "🇩🇪 DE | 167.233.170.35"
       - "🇺🇸 US | 199.232.78.160"
+      - "🇷🇺 RU | 147.45.157.234"
       - "🇺🇸 US | 146.75.59.186"
       - "🇩🇪 DE | 146.103.42.165"
-      - "🇮🇷 IR | 5.202.8.2"
-      - "🇩🇪 DE | 91.98.102.65"
       - "🇺🇸 US | 8.6.112.0-1"
       - "🇪🇪 EE | 77.83.198.104"
-      - "🇨🇦 CA | 188.114.97.6-1"
-      - "🇺🇸 US | 104.17.148.22-1"
-      - "🇺🇸 US | 104.17.148.22-2"
-      - "🇺🇸 US | 172.67.160.192"
+      - "🇨🇦 CA | 188.114.97.6-3"
+      - "🇺🇸 US | 104.17.148.22-3"
+      - "🇺🇸 US | 104.17.147.22"
+      - "🏴☠️ UN | 172.67.160.192"
       - "🇺🇸 US | 104.20.6.134"
-      - "🇰🇿 KZ | 196.198.111.197"
+      - "🇰🇿 KZ | 196.198.111.244"
       - "🇩🇰 DK | 87.58.159.20"
-      - "🇨🇦 CA | 188.114.97.6-2"
+      - "🇨🇦 CA | 188.114.97.6-4"
       - "🇷🇸 RS | 45.130.125.76"
+      - "🇺🇸 US | 104.21.7.147"
       - "🇫🇷 FR | 149.202.58.99"
-      - "🇩🇪 DE | 91.98.99.101"
+      - "🇩🇪 DE | 91.98.99.101-1"
       - "🇺🇸 US | 199.232.78.159"
+      - "🇫🇷 FR | 161.97.160.224"
       - "🇮🇷 IR | 81.12.35.199"
       - "🇮🇷 IR | 85.133.230.19"
       - "🇮🇷 IR | 185.143.234.235"
-      - "🏴☠️ UN | 104.164.82.74"
-      - "🇫🇷 FR | 163.245.42.56"
+      - "🇸🇪 SE | 62.182.195.45"
       - "🇺🇸 US | 104.19.141.3"
       - "🇺🇸 US | 199.232.78.160-1"
       - "🇨🇦 CA | 108.162.193.162"
       - "🇨🇦 CA | 162.159.193.4"
-      - "🏴☠️ UN | net-v.bitfabric.cam"
-      - "🇫🇷 FR | 179.255.176.26"
+      - "🇺🇸 US | 172.65.125.223"
+      - "🇳🇪 NE | 196.196.148.85"
       - "🇺🇸 US | 172.66.156.81-1"
       - "🇨🇦 CA | 188.114.97.4"
       - "🇩🇪 DE | 31.76.249.174"
+      - "🇮🇷 IR | 95.38.198.111"
       - "🇮🇹 IT | 57.131.38.163"
+      - "🇳🇱 NL | 177.1.189.70"
       - "🇹🇷 TR | 82.22.134.13"
-      - "🇺🇸 US | 169.40.42.35"
-      - "🇺🇸 US | 2606:4700:20::6818:c414"
-      - "🇺🇸 US | 104.21.43.168"
-      - "🇩🇪 DE | 103.244.145.138"
+      - "🇺🇸 US | 169.40.42.89"
+      - "🇪🇪 EE | 77.239.126.156"
+      - "🇺🇸 US | 2606:4700:20::6818:c514"
+      - "🏴☠️ UN | 104.21.43.168"
+      - "🇳🇱 NL | 45.86.61.133"
+      - "🏴☠️ UN | 13.38.240.194"
+      - "🇫🇷 FR | 13.38.240.194"
+      - "🇫🇷 FR | 13.38.240.194-1"
+      - "🇬🇧 GB | 51.200.67.55"
+      - "🇬🇧 GB | 51.200.67.55-1"
+      - "🇬🇧 GB | 51.200.67.55-2"
       - "🇺🇸 US | 147.182.183.207"
-      - "🇺🇸 US | 64.49.12.160"
-      - "🇨🇦 CA | 185.206.170.42"
+      - "🏴☠️ UN | kana-up.mycarservhpdd10.ir"
       - "🇺🇸 US | 172.67.65.158"
-      - "🇬🇧 GB | 2a06:98c1:3121::"
-      - "🇨🇦 CA | 188.114.96.0"
+      - "🇺🇸 US | 2606:4700:3036::6815:443e"
       - "🇺🇸 US | 199.232.237.79"
       - "🇨🇦 CA | 188.114.97.183"
-      - "🇨🇦 CA | 2606:4700::6810:9320"
+      - "🇺🇸 US | 104.16.163.32"
+      - "🇺🇸 US | 104.16.6.70"
       - "🇺🇸 US | 104.21.227.134"
-      - "🇪🇪 EE | 178.130.46.232"
+      - "🇫🇷 FR | 194.122.84.166"
       - "🇺🇸 US | 8.47.69.4"
       - "🇬🇧 GB | 102.177.189.29"
-      - "🇷🇺 RU | 196.240.125.28"
-      - "🇺🇸 US | 104.17.147.22-2"
+      - "🇷🇺 RU | 196.240.125.235"
+      - "🇺🇸 US | 104.17.148.22-4"
       - "🇨🇦 CA | 151.101.3.8"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
