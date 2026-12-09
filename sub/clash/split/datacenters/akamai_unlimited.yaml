@@ -527,32 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2003 | 385.93ms"
-    type: "vless"
-    server: "gemini.pabloaimar.ir"
-    port: 2003
-    uuid: "f3c7c84d-64cc-40c6-abb2-adcb9633bc53"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "dynu.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "PMmXWFtqjwIJ6jHl72eJFacFYtrIeVKq9nJq8pa1HhY"
-      short-id: "3c4ce3490ad20173"
-  - name: "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2001 | 302.26ms"
-    type: "vless"
-    server: "gemini.pabloaimar.ir"
-    port: 2001
-    uuid: "f3c7c84d-64cc-40c6-abb2-adcb9633bc53"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "yahoo.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "PMmXWFtqjwIJ6jHl72eJFacFYtrIeVKq9nJq8pa1HhY"
-      short-id: "3c4ce3490ad20173"
   - name: "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.14:8080"
     type: "vless"
     server: "63.141.128.14"
@@ -593,6 +567,18 @@ proxies:
     ws-opts:
       headers:
         Host: "misty-tooth-78ca.fobogah414-e7b.workers.dev"
+  - name: "🇩🇪 DE🇩🇪 | 63.189.233.45-39011 | 164.75ms"
+    type: "vless"
+    server: "63.189.233.45"
+    port: 39011
+    uuid: "eb4732c1-b7c4-4dae-8d6d-ca0237fcc831"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "63.189.233.45"
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2001"
     type: "vless"
     server: "63.188.65.130"
@@ -671,7 +657,7 @@ proxies:
     reality-opts:
       public-key: "PMmXWFtqjwIJ6jHl72eJFacFYtrIeVKq9nJq8pa1HhY"
       short-id: "3c4ce3490ad20173"
-  - name: "🇮🇹 🇮🇹 | @WhiteDNS | IT43|9.1MB/s|DNSOK|GPT⁺-IT"
+  - name: "🇮🇹 🇮🇹 | @WhiteDNS | IT35|18.8MB/s|DNSOK|GPT⁺-IT"
     type: "vless"
     server: "104.105.78.166"
     port: 63409
@@ -685,19 +671,19 @@ proxies:
     reality-opts:
       public-key: "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU"
       short-id: "1f2519bb96e5589c"
-  - name: "🇺🇸 >>@oneclickvpnkeys::US"
+  - name: "🇩🇪 🇩🇪 | @WhiteDNS | DE321|2.6MB/s|DNSOK|GPT⁺-DE"
     type: "vless"
-    server: "63.141.128.22"
-    port: 443
-    uuid: "b8b01773-36b1-4b49-9bd0-6249f52345b4"
+    server: "63.189.233.45"
+    port: 39011
+    uuid: "eb4732c1-b7c4-4dae-8d6d-ca0237fcc831"
     udp: true
     tls: true
-    network: "ws"
-    servername: "MiSty-tooth-78cA.FoboGAH414-e7B.WoRKERs.DEv"
-    ws-opts:
-      path: "/eyJqdW5rIjoiTkNUaFg0ZnJNUjhhcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0="
-      headers:
-        Host: "MiSty-tooth-78cA.FoboGAH414-e7B.WoRKERs.DEv"
+    network: "tcp"
+    servername: "63.189.233.45"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -712,19 +698,18 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2003 | 385.93ms"
-      - "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2001 | 302.26ms"
       - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.14:8080"
       - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.30:8880"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-63.141.128.22:443"
+      - "🇩🇪 DE🇩🇪 | 63.189.233.45-39011 | 164.75ms"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.187.144.46:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2003"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.187.144.46:2003"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.184.169.57:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.184.169.57:2003"
-      - "🇮🇹 🇮🇹 | @WhiteDNS | IT43|9.1MB/s|DNSOK|GPT⁺-IT"
-      - "🇺🇸 >>@oneclickvpnkeys::US"
+      - "🇮🇹 🇮🇹 | @WhiteDNS | IT35|18.8MB/s|DNSOK|GPT⁺-IT"
+      - "🇩🇪 🇩🇪 | @WhiteDNS | DE321|2.6MB/s|DNSOK|GPT⁺-DE"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -733,19 +718,18 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2003 | 385.93ms"
-      - "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2001 | 302.26ms"
       - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.14:8080"
       - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.30:8880"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-63.141.128.22:443"
+      - "🇩🇪 DE🇩🇪 | 63.189.233.45-39011 | 164.75ms"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.187.144.46:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2003"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.187.144.46:2003"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.184.169.57:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.184.169.57:2003"
-      - "🇮🇹 🇮🇹 | @WhiteDNS | IT43|9.1MB/s|DNSOK|GPT⁺-IT"
-      - "🇺🇸 >>@oneclickvpnkeys::US"
+      - "🇮🇹 🇮🇹 | @WhiteDNS | IT35|18.8MB/s|DNSOK|GPT⁺-IT"
+      - "🇩🇪 🇩🇪 | @WhiteDNS | DE321|2.6MB/s|DNSOK|GPT⁺-DE"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -755,19 +739,18 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2003 | 385.93ms"
-      - "🇩🇪 REALITY|DE🇩🇪 | gemini.pabloaimar.ir-2001 | 302.26ms"
       - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.14:8080"
       - "🇺🇸 🔒 VL-WS-NA 🇺🇸 US-63.141.128.30:8880"
       - "🇺🇸 🔒 VL-WS-TLS 🇺🇸 US-63.141.128.22:443"
+      - "🇩🇪 DE🇩🇪 | 63.189.233.45-39011 | 164.75ms"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.187.144.46:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.188.65.130:2003"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.187.144.46:2003"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.184.169.57:2001"
       - "🇩🇪 🔒 VL-TCP-RLT 🇩🇪 DE-63.184.169.57:2003"
-      - "🇮🇹 🇮🇹 | @WhiteDNS | IT43|9.1MB/s|DNSOK|GPT⁺-IT"
-      - "🇺🇸 >>@oneclickvpnkeys::US"
+      - "🇮🇹 🇮🇹 | @WhiteDNS | IT35|18.8MB/s|DNSOK|GPT⁺-IT"
+      - "🇩🇪 🇩🇪 | @WhiteDNS | DE321|2.6MB/s|DNSOK|GPT⁺-DE"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
