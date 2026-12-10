@@ -539,6 +539,17 @@ proxies:
     ws-opts:
       headers:
         Host: "vms.lifetime23.workers.dev"
+  - name: "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
+    type: "vless"
+    server: "50.7.184.28"
+    port: 443
+    uuid: "a7810e85-0ce5-41b8-9868-c9435618b85e"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "hb.sdvgamma.top"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
   - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
     type: "vless"
     server: "193.219.97.198"
@@ -552,21 +563,7 @@ proxies:
       path: "/"
       headers:
         Host: "fs.qicai99.com"
-  - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
-    type: "vless"
-    server: "185.175.58.196"
-    port: 443
-    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "v5-4b5.pages.dev"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "v5-4b5.pages.dev"
-  - name: "🇦🇹 Austria 🇦🇹"
+  - name: "🇦🇹 @v2FreeHub | Austria 🇦🇹"
     type: "ss"
     server: "152.53.1.57"
     port: 8388
@@ -608,19 +605,19 @@ proxies:
     reality-opts:
       public-key: "Zvq-k6PMXjmd6YlWcu3T1J63m0IxZcOaedRwSG9O0lI"
       short-id: "92558baf673ab721"
-  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
-    type: "ss"
-    server: "37.235.56.69"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
-    udp: true
   - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
     type: "ss"
     server: "146.70.146.222"
     port: 1080
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
+    type: "ss"
+    server: "37.235.56.69"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
     udp: true
   - name: "🇦🇹 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 106ms"
     type: "vmess"
@@ -630,6 +627,20 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-87.251.69.44:8443"
+    type: "vless"
+    server: "87.251.69.44"
+    port: 8443
+    uuid: "697becba-665a-4d3b-9bc3-984599dd2d5c"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "chatgpt.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ySrNl_d3ejC-PIZ8abMHjoCOKnIYDcDW0zrHSnSijlc"
+    grpc-opts:
+      grpc-service-name: "api"
   - name: "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     type: "vless"
     server: "212.183.88.29"
@@ -659,15 +670,16 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+      - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
-      - "🇦🇹 Austria 🇦🇹"
+      - "🇦🇹 @v2FreeHub | Austria 🇦🇹"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
       - "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 142.49ms"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 138.96ms"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 106ms"
+      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-87.251.69.44:8443"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
@@ -678,15 +690,16 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+      - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
-      - "🇦🇹 Austria 🇦🇹"
+      - "🇦🇹 @v2FreeHub | Austria 🇦🇹"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
       - "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 142.49ms"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 138.96ms"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 106ms"
+      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-87.251.69.44:8443"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
@@ -698,15 +711,16 @@ proxy-groups:
     timeout: 1500
     proxies:
       - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+      - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
-      - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-185.175.58.196:443"
-      - "🇦🇹 Austria 🇦🇹"
+      - "🇦🇹 @v2FreeHub | Austria 🇦🇹"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
       - "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 142.49ms"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 138.96ms"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 106ms"
+      - "🇦🇹 🔒 VL-GRPC-RLT 🇦🇹 AT-87.251.69.44:8443"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"

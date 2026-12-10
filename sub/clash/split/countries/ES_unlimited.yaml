@@ -527,6 +527,17 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇪🇸 🔒 VL-GRPC-TLS 🇪🇸 ES-46.28.71.135:443"
+    type: "vless"
+    server: "46.28.71.135"
+    port: 443
+    uuid: "7f6adf9d-42f1-4fec-ab22-fb7f66bf3adc"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "l97bke0sf1.hat.onl"
+    grpc-opts:
+      grpc-service-name: "v1.segment.UWfv4bkH4bz1Hs3u.ts"
   - name: "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-152.114.195.163:8443"
     type: "vless"
     server: "152.114.195.163"
@@ -551,34 +562,28 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "vless"
-  - name: "🇪🇸 Spain 🇪🇸"
+  - name: "🇪🇸 @v2FreeHub | Spain 🇪🇸"
     type: "ss"
     server: "108.181.121.178"
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "WSyL4XTwNsdv"
     udp: true
-  - name: "🇪🇸 Spain 🇪🇸-1"
+  - name: "🇪🇸 @v2FreeHub | Spain 🇪🇸-1"
     type: "ss"
     server: "108.181.121.170"
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "qItG8SueYQcP"
     udp: true
-  - name: "🇪🇸 Spain 🇪🇸-2"
-    type: "vless"
-    server: "212.227.235.66"
-    port: 2053
-    uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
+  - name: "🇪🇸 @v2FreeHub | Spain 🇪🇸-2"
+    type: "ss"
+    server: "leviko-es6634.shopingggg.ir"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
     udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU"
-      short-id: "385366c80310403d"
-  - name: "🇪🇸 Spain 🇪🇸-3"
+  - name: "🇪🇸 @v2FreeHub | Spain 🇪🇸-3"
     type: "vless"
     server: "46.28.71.247"
     port: 443
@@ -592,6 +597,19 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
+  - name: "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
+    type: "trojan"
+    server: "109.234.211.66"
+    port: 8443
+    password: "trojan"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "store.timimi.dpdns.org"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "store.timimi.dpdns.org"
   - name: "🇪🇸 🔒 TR-TCP-TLS 🇪🇸 ES-66.163.118.203:443"
     type: "trojan"
     server: "66.163.118.203"
@@ -613,19 +631,6 @@ proxies:
     ws-opts:
       headers:
         Host: "joss.gpj.web.id"
-  - name: "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
-    type: "trojan"
-    server: "109.234.211.66"
-    port: 8443
-    password: "trojan"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "store.timimi.dpdns.org"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "store.timimi.dpdns.org"
   - name: "🇪🇸 REALITY|ES🇪🇸 | esq.sublinkplas.ir-12190 | 357.57ms"
     type: "vless"
     server: "esq.sublinkplas.ir"
@@ -678,17 +683,6 @@ proxies:
     reality-opts:
       public-key: "Qxpi1A9yJXwgZ1ycBrasKBCrX3qkRJ646U28a-99WBE"
       short-id: "85750bd7"
-  - name: "🇪🇸 ES🇪🇸 | l97bke0sf1.hat.onl-443 | 353.45ms"
-    type: "vless"
-    server: "46.28.71.135"
-    port: 443
-    uuid: "7f6adf9d-42f1-4fec-ab22-fb7f66bf3adc"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "l97bke0sf1.hat.onl"
-    grpc-opts:
-      grpc-service-name: "v1.segment.UWfv4bkH4bz1Hs3u.ts"
   - name: "🇪🇸 REALITY|ES🇪🇸 | 2.27.27.33-443 | 147.03ms"
     type: "vless"
     server: "2.27.27.33"
@@ -708,6 +702,20 @@ proxies:
     cipher: "aes-256-cfb"
     password: "UkXRsXvR6buDMG2Y"
     udp: true
+  - name: "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-83.147.18.3:443"
+    type: "vless"
+    server: "83.147.18.3"
+    port: 443
+    uuid: "9f61cdf4-810d-4052-bbc7-2da0c8e20104"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA"
+      short-id: "fd8cf7e1173f0edb"
   - name: "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-46.28.71.247:443"
     type: "vless"
     server: "46.28.71.247"
@@ -722,13 +730,6 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
-  - name: "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
-    type: "ss"
-    server: "5.188.181.201"
-    port: 9014
-    cipher: "aes-256-cfb"
-    password: "KnJGad3FqTvjqbaX"
-    udp: true
   - name: "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-208.85.16.111:12190"
     type: "vless"
     server: "208.85.16.111"
@@ -742,6 +743,13 @@ proxies:
     reality-opts:
       public-key: "33hVTwP-1rQYG0F92oXJ-o1zPo4Cc8n2Uml_i9tv6XM"
       short-id: "8101b9ba16eb77c7"
+  - name: "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
+    type: "ss"
+    server: "5.188.181.201"
+    port: 9014
+    cipher: "aes-256-cfb"
+    password: "KnJGad3FqTvjqbaX"
+    udp: true
   - name: "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9054"
     type: "ss"
     server: "5.188.181.201"
@@ -760,32 +768,6 @@ proxies:
     servername: "www.calmlunch.com"
     ws-opts:
       path: "/assignment"
-  - name: "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
-    type: "vless"
-    server: "212.227.235.66"
-    port: 2053
-    uuid: "ead0dd61-d398-40ad-80d6-a0e1e516d7d3"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "7Y6Xb5Ql_03K25x8yKUSOKI2JTOMyv2nyCcFza90uxk"
-      short-id: "29e8dcd2b37aaa7f"
-  - name: "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-185.194.29.177:443"
-    type: "vless"
-    server: "185.194.29.177"
-    port: 443
-    uuid: "40af2e3c-2db0-45fe-9612-f05a76b1cafd"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "www.hornbach.de"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs"
-      short-id: "916f4eab"
   - name: "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-194.146.223.27:443"
     type: "vless"
     server: "194.146.223.27"
@@ -799,14 +781,20 @@ proxies:
     reality-opts:
       public-key: "fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs"
       short-id: "916f4eab"
-  - name: "🇪🇸 🇪🇸 Barcelona, CT, Spain"
-    type: "ss"
-    server: "leviko-es6634.shopingggg.ir"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "qItG8SueYQcP"
+  - name: "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
+    type: "vless"
+    server: "212.227.235.66"
+    port: 2053
+    uuid: "ead0dd61-d398-40ad-80d6-a0e1e516d7d3"
     udp: true
-  - name: "🇪🇸 245-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
+    tls: true
+    network: "raw"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "7Y6Xb5Ql_03K25x8yKUSOKI2JTOMyv2nyCcFza90uxk"
+      short-id: "29e8dcd2b37aaa7f"
+  - name: "🇪🇸 251-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "46.28.71.247"
     port: 443
@@ -820,7 +808,7 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
-  - name: "🇪🇸 246-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇪🇸 252-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "46.28.71.247"
     port: 443
@@ -834,46 +822,6 @@ proxies:
     reality-opts:
       public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
       short-id: "0dfc23fe80778c00"
-  - name: "🇪🇸 247-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "46.28.71.247"
-    port: 443
-    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE"
-      short-id: "0dfc23fe80778c00"
-  - name: "🇪🇸 253-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "83.147.18.3"
-    port: 443
-    uuid: "9f61cdf4-810d-4052-bbc7-2da0c8e20104"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA"
-      short-id: "fd8cf7e1173f0edb"
-  - name: "🇪🇸 254-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "83.147.18.3"
-    port: 443
-    uuid: "9f61cdf4-810d-4052-bbc7-2da0c8e20104"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA"
-      short-id: "fd8cf7e1173f0edb"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -888,36 +836,32 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇪🇸 🔒 VL-GRPC-TLS 🇪🇸 ES-46.28.71.135:443"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-152.114.195.163:8443"
       - "🇪🇸 🔒 VL-GRPC-NA 🇪🇸 ES-213.182.201.52:3090"
-      - "🇪🇸 Spain 🇪🇸"
-      - "🇪🇸 Spain 🇪🇸-1"
-      - "🇪🇸 Spain 🇪🇸-2"
-      - "🇪🇸 Spain 🇪🇸-3"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-1"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-2"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-3"
+      - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
       - "🇪🇸 🔒 TR-TCP-TLS 🇪🇸 ES-66.163.118.203:443"
       - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-185.114.72.31:2053"
-      - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
       - "🇪🇸 REALITY|ES🇪🇸 | esq.sublinkplas.ir-12190 | 357.57ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 194.87.45.118-443 | 127.12ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 194.87.45.118-443 | 127.05ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 185.176.9.26-443 | 141.82ms"
-      - "🇪🇸 ES🇪🇸 | l97bke0sf1.hat.onl-443 | 353.45ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 2.27.27.33-443 | 147.03ms"
       - "🇪🇸 ES🇪🇸+|+5.188.181.201-9001+|+123.59ms"
+      - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-83.147.18.3:443"
       - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-46.28.71.247:443"
-      - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
       - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-208.85.16.111:12190"
+      - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
       - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9054"
       - "🇪🇸 🔒 TR-WS-NA 🇪🇸 ES-212.227.144.37:8443"
-      - "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
-      - "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-185.194.29.177:443"
       - "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-194.146.223.27:443"
-      - "🇪🇸 🇪🇸 Barcelona, CT, Spain"
-      - "🇪🇸 245-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 246-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 247-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 253-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 254-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
+      - "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
+      - "🇪🇸 251-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
+      - "🇪🇸 252-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -926,36 +870,32 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇪🇸 🔒 VL-GRPC-TLS 🇪🇸 ES-46.28.71.135:443"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-152.114.195.163:8443"
       - "🇪🇸 🔒 VL-GRPC-NA 🇪🇸 ES-213.182.201.52:3090"
-      - "🇪🇸 Spain 🇪🇸"
-      - "🇪🇸 Spain 🇪🇸-1"
-      - "🇪🇸 Spain 🇪🇸-2"
-      - "🇪🇸 Spain 🇪🇸-3"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-1"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-2"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-3"
+      - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
       - "🇪🇸 🔒 TR-TCP-TLS 🇪🇸 ES-66.163.118.203:443"
       - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-185.114.72.31:2053"
-      - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
       - "🇪🇸 REALITY|ES🇪🇸 | esq.sublinkplas.ir-12190 | 357.57ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 194.87.45.118-443 | 127.12ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 194.87.45.118-443 | 127.05ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 185.176.9.26-443 | 141.82ms"
-      - "🇪🇸 ES🇪🇸 | l97bke0sf1.hat.onl-443 | 353.45ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 2.27.27.33-443 | 147.03ms"
       - "🇪🇸 ES🇪🇸+|+5.188.181.201-9001+|+123.59ms"
+      - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-83.147.18.3:443"
       - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-46.28.71.247:443"
-      - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
       - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-208.85.16.111:12190"
+      - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
       - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9054"
       - "🇪🇸 🔒 TR-WS-NA 🇪🇸 ES-212.227.144.37:8443"
-      - "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
-      - "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-185.194.29.177:443"
       - "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-194.146.223.27:443"
-      - "🇪🇸 🇪🇸 Barcelona, CT, Spain"
-      - "🇪🇸 245-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 246-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 247-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 253-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 254-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
+      - "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
+      - "🇪🇸 251-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
+      - "🇪🇸 252-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -965,36 +905,32 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇪🇸 🔒 VL-GRPC-TLS 🇪🇸 ES-46.28.71.135:443"
       - "🇪🇸 🔒 VL-WS-TLS 🇪🇸 ES-152.114.195.163:8443"
       - "🇪🇸 🔒 VL-GRPC-NA 🇪🇸 ES-213.182.201.52:3090"
-      - "🇪🇸 Spain 🇪🇸"
-      - "🇪🇸 Spain 🇪🇸-1"
-      - "🇪🇸 Spain 🇪🇸-2"
-      - "🇪🇸 Spain 🇪🇸-3"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-1"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-2"
+      - "🇪🇸 @v2FreeHub | Spain 🇪🇸-3"
+      - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
       - "🇪🇸 🔒 TR-TCP-TLS 🇪🇸 ES-66.163.118.203:443"
       - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-185.114.72.31:2053"
-      - "🇪🇸 🔒 TR-WS-TLS 🇪🇸 ES-109.234.211.66:8443"
       - "🇪🇸 REALITY|ES🇪🇸 | esq.sublinkplas.ir-12190 | 357.57ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 194.87.45.118-443 | 127.12ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 194.87.45.118-443 | 127.05ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 185.176.9.26-443 | 141.82ms"
-      - "🇪🇸 ES🇪🇸 | l97bke0sf1.hat.onl-443 | 353.45ms"
       - "🇪🇸 REALITY|ES🇪🇸 | 2.27.27.33-443 | 147.03ms"
       - "🇪🇸 ES🇪🇸+|+5.188.181.201-9001+|+123.59ms"
+      - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-83.147.18.3:443"
       - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-46.28.71.247:443"
-      - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
       - "🇪🇸 🔒 VL-TCP-RLT 🇪🇸 ES-208.85.16.111:12190"
+      - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9014"
       - "🇪🇸 🔒 SS-TCP-NA 🇪🇸 ES-5.188.181.201:9054"
       - "🇪🇸 🔒 TR-WS-NA 🇪🇸 ES-212.227.144.37:8443"
-      - "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
-      - "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-185.194.29.177:443"
       - "🇪🇸 🔒 VL-XHTTP-RLT 🇪🇸 ES-194.146.223.27:443"
-      - "🇪🇸 🇪🇸 Barcelona, CT, Spain"
-      - "🇪🇸 245-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 246-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 247-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 253-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
-      - "🇪🇸 254-🇬🇧 GB tcp-reality ✂️@GheychiAmoozesh"
+      - "🇪🇸 🔒 VL-RAW-RLT 🇪🇸 ES-212.227.235.66:2053"
+      - "🇪🇸 251-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
+      - "🇪🇸 252-🇪🇸 ES tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

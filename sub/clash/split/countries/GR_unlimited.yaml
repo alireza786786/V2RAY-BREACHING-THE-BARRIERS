@@ -527,6 +527,19 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
+    type: "vless"
+    server: "94.241.172.107"
+    port: 443
+    uuid: "4777d90d-265b-4927-a0d1-63f36ed1421c"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "94.241.172.107"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
     type: "vless"
     server: "38.54.29.210"
@@ -541,20 +554,7 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-    type: "vless"
-    server: "94.241.172.107"
-    port: 443
-    uuid: "4777d90d-265b-4927-a0d1-63f36ed1421c"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "94.241.172.107"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  - name: "🇬🇷 Greece 🇬🇷"
+  - name: "🇬🇷 REALITY|GR🇬🇷 | 85.90.197.220-443 | 162.4ms"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -582,7 +582,7 @@ proxies:
     reality-opts:
       public-key: "oOp4xgD1R9MGm17qYp4XIHiq1dAfTaknr39UvhOv8Gc"
       short-id: "ab55ed2e71e8f58e"
-  - name: "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇬🇷 262-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -596,7 +596,7 @@ proxies:
     reality-opts:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
-  - name: "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇬🇷 263-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -624,12 +624,12 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
       - "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-      - "🇬🇷 Greece 🇬🇷"
+      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
+      - "🇬🇷 REALITY|GR🇬🇷 | 85.90.197.220-443 | 162.4ms"
       - "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
-      - "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 262-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 263-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -638,12 +638,12 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
       - "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-      - "🇬🇷 Greece 🇬🇷"
+      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
+      - "🇬🇷 REALITY|GR🇬🇷 | 85.90.197.220-443 | 162.4ms"
       - "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
-      - "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 262-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 263-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -653,12 +653,12 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
       - "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-      - "🇬🇷 Greece 🇬🇷"
+      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-38.54.29.210:2053"
+      - "🇬🇷 REALITY|GR🇬🇷 | 85.90.197.220-443 | 162.4ms"
       - "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
-      - "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 262-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 263-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

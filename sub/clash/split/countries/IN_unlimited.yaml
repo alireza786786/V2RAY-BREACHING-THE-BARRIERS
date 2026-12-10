@@ -527,6 +527,18 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
+    type: "vless"
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "13.140.56.100"
   - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-40.80.94.58:443"
     type: "vless"
     server: "40.80.94.58"
@@ -555,14 +567,7 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇮🇳 India 🇮🇳"
-    type: "ss"
-    server: "172.105.39.124"
-    port: 7002
-    cipher: "aes-256-gcm"
-    password: "RexnBgU7EV5ADxG"
-    udp: true
-  - name: "🇮🇳 France 🇫🇷"
+  - name: "🇮🇳 @v2FreeHub | France 🇫🇷"
     type: "vless"
     server: "178.212.35.198"
     port: 443
@@ -575,20 +580,7 @@ proxies:
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
-  - name: "🇮🇳 France 🇫🇷-1"
-    type: "vless"
-    server: "178.212.35.198"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇮🇳 France 🇫🇷-2"
+  - name: "🇮🇳 @v2FreeHub | France 🇫🇷-1"
     type: "vless"
     server: "in.smrtai.top"
     port: 443
@@ -597,7 +589,7 @@ proxies:
     tls: true
     network: "tcp"
     servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
     reality-opts:
       public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
       short-id: "6bdc8320"
@@ -609,19 +601,13 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
-    type: "vless"
-    server: "178.212.35.198"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+  - name: "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+356.07ms"
+    type: "ss"
+    server: "172.105.39.124"
+    port: 7002
+    cipher: "aes-256-gcm"
+    password: "RexnBgU7EV5ADxG"
     udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
   - name: "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
     type: "ss"
     server: "134.209.147.198"
@@ -642,17 +628,7 @@ proxies:
     reality-opts:
       public-key: "PuAGLfJy6cu1TNoHuKIKSxPetCbZI41fc8hQDjWPIAU"
       short-id: "9980e0609b0d3891"
-  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN68|3.1MB/s|DNSOK|GPT⁺-IN"
-    type: "vless"
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN69|1.3MB/s|DNSOK|GPT⁺-IN"
+  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN22|2.1MB/s|DNSOK|GPT⁺-IN"
     type: "vless"
     server: "13.140.56.100"
     port: 14430
@@ -665,6 +641,16 @@ proxies:
       path: "/vless"
       headers:
         Host: "13.140.56.100"
+  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN23|808KB/s|DNSOK|GPT⁺-IN"
+    type: "vless"
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -679,18 +665,17 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-40.80.94.58:443"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-      - "🇮🇳 India 🇮🇳"
-      - "🇮🇳 France 🇫🇷"
-      - "🇮🇳 France 🇫🇷-1"
-      - "🇮🇳 France 🇫🇷-2"
+      - "🇮🇳 @v2FreeHub | France 🇫🇷"
+      - "🇮🇳 @v2FreeHub | France 🇫🇷-1"
       - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 254.15ms"
-      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+      - "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+356.07ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN68|3.1MB/s|DNSOK|GPT⁺-IN"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN69|1.3MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN22|2.1MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN23|808KB/s|DNSOK|GPT⁺-IN"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -699,18 +684,17 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-40.80.94.58:443"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-      - "🇮🇳 India 🇮🇳"
-      - "🇮🇳 France 🇫🇷"
-      - "🇮🇳 France 🇫🇷-1"
-      - "🇮🇳 France 🇫🇷-2"
+      - "🇮🇳 @v2FreeHub | France 🇫🇷"
+      - "🇮🇳 @v2FreeHub | France 🇫🇷-1"
       - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 254.15ms"
-      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+      - "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+356.07ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN68|3.1MB/s|DNSOK|GPT⁺-IN"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN69|1.3MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN22|2.1MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN23|808KB/s|DNSOK|GPT⁺-IN"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -720,18 +704,17 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-40.80.94.58:443"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-      - "🇮🇳 India 🇮🇳"
-      - "🇮🇳 France 🇫🇷"
-      - "🇮🇳 France 🇫🇷-1"
-      - "🇮🇳 France 🇫🇷-2"
+      - "🇮🇳 @v2FreeHub | France 🇫🇷"
+      - "🇮🇳 @v2FreeHub | France 🇫🇷-1"
       - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 254.15ms"
-      - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-178.212.35.198:443"
+      - "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+356.07ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN68|3.1MB/s|DNSOK|GPT⁺-IN"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN69|1.3MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN22|2.1MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN23|808KB/s|DNSOK|GPT⁺-IN"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
