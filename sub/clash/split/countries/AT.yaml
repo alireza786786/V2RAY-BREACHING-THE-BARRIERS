@@ -527,18 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
-    type: "vless"
-    server: "212.183.88.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    servername: "212.183.88.30"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime23.workers.dev"
   - name: "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
     type: "vless"
     server: "193.219.97.198"
@@ -563,20 +551,24 @@ proxies:
     servername: "hb.sdvgamma.top"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
+    type: "vless"
+    server: "212.183.88.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    servername: "212.183.88.30"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime23.workers.dev"
   - name: "🇦🇹 @v2FreeHub | Austria 🇦🇹"
     type: "ss"
     server: "152.53.1.57"
     port: 8388
     cipher: "chacha20-ietf-poly1305"
     password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    udp: true
-  - name: "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
-    type: "vmess"
-    server: "154.47.19.225"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
     udp: true
   - name: "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
     type: "trojan"
@@ -587,6 +579,14 @@ proxies:
     tls: true
     network: "tcp"
     servername: "gr.freeguard.org"
+  - name: "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
+    type: "vmess"
+    server: "154.47.19.225"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 95ms"
     type: "vless"
     server: "77.221.150.181"
@@ -613,19 +613,19 @@ proxies:
     reality-opts:
       public-key: "Zvq-k6PMXjmd6YlWcu3T1J63m0IxZcOaedRwSG9O0lI"
       short-id: "92558baf673ab721"
-  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
-    type: "ss"
-    server: "37.235.56.69"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
-    udp: true
   - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
     type: "ss"
     server: "146.70.146.222"
     port: 1080
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
+    type: "ss"
+    server: "37.235.56.69"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
     udp: true
   - name: "🇦🇹 🇦🇲 Armenia"
     type: "ss"
@@ -662,16 +662,16 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
       - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 @v2FreeHub | Austria 🇦🇹"
-      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
       - "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 95ms"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 101.9ms"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🇦🇲 Armenia"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
@@ -682,16 +682,16 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
       - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 @v2FreeHub | Austria 🇦🇹"
-      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
       - "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 95ms"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 101.9ms"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🇦🇲 Armenia"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
@@ -703,16 +703,16 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 🔒 VL-WS-TLS 🇦🇹 AT-193.219.97.198:443"
       - "🇦🇹 🔒 VL-TCP-TLS 🇦🇹 AT-50.7.184.28:443"
+      - "🇦🇹 🔒 VL-WS-NONE 🇦🇹 AT-212.183.88.30:8880"
       - "🇦🇹 @v2FreeHub | Austria 🇦🇹"
-      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
       - "🇦🇹 🔒 TR-TCP-TLS 🇦🇹 AT-86.106.119.23:443"
+      - "🇦🇹 🔒 VM-TCP-TLS 🇦🇹 AT-154.47.19.225:1270"
       - "🇦🇹 REALITY|AT🇦🇹 | 77.221.150.181-2066 | 95ms"
       - "🇦🇹 REALITY|AT🇦🇹 | 152.53.64.139-8443 | 101.9ms"
-      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-146.70.146.222:1080"
+      - "🇦🇹 🔒 SS-TCP-NA 🇦🇹 AT-37.235.56.69:990"
       - "🇦🇹 🇦🇲 Armenia"
       - "🇦🇹 196-ws-tls ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"

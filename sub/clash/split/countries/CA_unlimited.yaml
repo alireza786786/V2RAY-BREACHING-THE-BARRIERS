@@ -527,18 +527,19 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+  - name: "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
     type: "vless"
-    server: "23.227.60.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    server: "138.113.91.95"
+    port: 443
+    uuid: "d6628047-b429-6961-b684-dc22275e6abd"
     udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime18.workers.dev"
+    tls: true
+    network: "xhttp"
+    servername: "mahdi.vlue-health.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
     type: "vless"
     server: "23.227.39.30"
@@ -551,6 +552,18 @@ proxies:
       path: "/"
       headers:
         Host: "vms.lifetime17.workers.dev"
+  - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+    type: "vless"
+    server: "23.227.60.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime18.workers.dev"
   - name: "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
     type: "vless"
     server: "51.222.158.206"
@@ -563,31 +576,6 @@ proxies:
       path: "/vless/"
       headers:
         Host: "---@ShadowProxy66---@ShadowProxy66---"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-    type: "vless"
-    server: "155.138.156.13"
-    port: 8443
-    uuid: "34f62515-e6bf-458a-a823-09332361cc5d"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "lfk45ky1.zibayeman.com"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
-      headers:
-        Host: "lfk45ky1.zibayeman.com"
-  - name: "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
-    type: "vless"
-    server: "148.113.196.75"
-    port: 8443
-    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "ov-canada1.09vpn.com"
-    ws-opts:
-      path: "/vless/"
   - name: "🇨🇦 @v2FreeHub | Canada 🇨🇦"
     type: "ss"
     server: "51.222.136.236"
@@ -741,12 +729,26 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "9dtksxhydjbjkg0w"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
     type: "ss"
-    server: "138.199.48.82"
-    port: 9443
-    cipher: "aes-256-gcm"
-    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
+    server: "45.154.204.7"
+    port: 990
+    cipher: "chacha20-ietf-poly1305"
+    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+    type: "ss"
+    server: "72.10.173.91"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "XF0klw7870vXn3uQIxe19Q"
+    udp: true
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+    type: "ss"
+    server: "138.197.141.58"
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
     udp: true
   - name: "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
     type: "vless"
@@ -761,13 +763,6 @@ proxies:
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "DsGYbhtdeWbxzUKsy_Zx0uWSFK2wj7J0I_D64UISYkw"
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-    type: "ss"
-    server: "72.10.173.91"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
     type: "ss"
     server: "51.79.64.198"
@@ -775,9 +770,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "cdBIDV42DCwnfIN"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
     type: "ss"
-    server: "138.197.141.58"
+    server: "137.184.174.93"
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
@@ -789,26 +784,12 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "uXWdkakdyPLzhuCqQtMYFtcHag8Kf61k"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-    type: "ss"
-    server: "137.184.174.93"
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
     type: "ss"
     server: "38.113.188.118"
     port: 1080
     cipher: "chacha20-ietf-poly1305"
     password: "XF0klw7870vXn3uQIxe19Q"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-    type: "ss"
-    server: "185.156.47.97"
-    port: 9443
-    cipher: "aes-256-gcm"
-    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
     udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
     type: "ss"
@@ -817,19 +798,12 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "mrs2e9a"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.49.116:8882"
+  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
     type: "ss"
-    server: "51.79.49.116"
-    port: 8882
+    server: "185.156.47.97"
+    port: 9443
     cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
-    type: "ss"
-    server: "45.154.204.7"
-    port: 990
-    cipher: "chacha20-ietf-poly1305"
-    password: "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+    password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
     udp: true
   - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
     type: "vless"
@@ -859,7 +833,14 @@ proxies:
     reality-opts:
       public-key: "wo417FrFdjy7ZhccQ-VWGZEKcoCHSEfyWcJT1pIVc1Y"
       short-id: "3d3c1e645f763ee3"
-  - name: "🇨🇦 233-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 🇨🇦 Canada"
+    type: "ss"
+    server: "51.79.49.116"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -873,7 +854,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 234-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -886,7 +867,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -900,7 +881,7 @@ proxies:
     reality-opts:
       public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
       short-id: "f98843107912e782"
-  - name: "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
     port: 443
@@ -928,11 +909,10 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
@@ -952,24 +932,23 @@ proxy-groups:
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+15.46ms"
       - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
       - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+15.01ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.49.116:8882"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 233-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 234-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 🇨🇦 Canada"
       - "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -978,11 +957,10 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
@@ -1002,24 +980,23 @@ proxy-groups:
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+15.46ms"
       - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
       - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+15.01ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.49.116:8882"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 233-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 234-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 🇨🇦 Canada"
       - "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1029,11 +1006,10 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
+      - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-155.138.156.13:8443"
-      - "🇨🇦 🔒 VL-WS-TLS 🇨🇦 CA-148.113.196.75:8443"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-1"
       - "🇨🇦 @v2FreeHub | Canada 🇨🇦-2"
@@ -1053,24 +1029,23 @@ proxy-groups:
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+15.46ms"
       - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+59.89ms"
       - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+15.01ms"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.199.48.82:9443"
-      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.49.116:8882"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
+      - "🇨🇦 🔒 VL-TCP-RLT 🇨🇦 CA-51.222.15.234:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.79.64.198:8119"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-137.184.174.93:8080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.15.234:1234"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
+      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 233-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 234-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
-      - "🇨🇦 235-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 🇨🇦 Canada"
       - "🇨🇦 236-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 237-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
+      - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
