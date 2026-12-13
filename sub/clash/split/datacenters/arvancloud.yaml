@@ -527,6 +527,18 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇮🇷 IR🇮🇷 | s1.yakhbandan3.ir-2086 | 470.24ms"
+    type: "vless"
+    server: "snapp.ir"
+    port: 2086
+    uuid: "d4e7aaa7-8bbf-47b3-a921-b43f66db87bc"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "s1.yakhbandan3.ir"
   - name: "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.132:80"
     type: "vless"
     server: "185.143.234.132"
@@ -661,17 +673,9 @@ proxies:
       path: "/"
       headers:
         Host: "ar.liarashop.ir"
-  - name: "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN&security=tls&encryption=none&host=lucasjow.us.ci&type=ws&sni=lucasjow.us.ci#RELAY🚩 | lucasjow.us.ci-443 | 171.36ms"
+  - name: "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.235.245:443"
     type: "vless"
-    server: "b2n.ir"
-    port: 443
-    uuid: "e6df2095-a73c-4043-8693-8d5a03686870"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇮🇷 REALITY|IR🇮🇷 | vip.sinavm.ir-443 | 436.06ms"
-    type: "vless"
-    server: "vip.sinavm.ir"
+    server: "185.143.235.245"
     port: 443
     uuid: "07730597-ba4f-4ca8-abe5-a53b28ad318c"
     udp: true
@@ -695,31 +699,6 @@ proxies:
     reality-opts:
       public-key: "7JDEwF5DtVN9ym8x_tHcdA5-L5hH_JlYNf-ZXUYqu18"
       short-id: "3f958af268"
-  - name: "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.235.245:443"
-    type: "vless"
-    server: "185.143.235.245"
-    port: 443
-    uuid: "07730597-ba4f-4ca8-abe5-a53b28ad318c"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "android.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "7JDEwF5DtVN9ym8x_tHcdA5-L5hH_JlYNf-ZXUYqu18"
-      short-id: "3f958af268"
-  - name: "🇮🇷 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 387ms"
-    type: "vless"
-    server: "snapp.ir"
-    port: 2086
-    uuid: "d4e7aaa7-8bbf-47b3-a921-b43f66db87bc"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "s1.yakhbandan3.ir"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -734,6 +713,7 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇮🇷 IR🇮🇷 | s1.yakhbandan3.ir-2086 | 470.24ms"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.132:80"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.132:80"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.122:80"
@@ -745,11 +725,8 @@ proxy-groups:
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.238:2086"
       - "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN#🔒 VL-WS-TLS 🇮🇷 IR-185.143.233.132:443"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.122:80"
-      - "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN&security=tls&encryption=none&host=lucasjow.us.ci&type=ws&sni=lucasjow.us.ci#RELAY🚩 | lucasjow.us.ci-443 | 171.36ms"
-      - "🇮🇷 REALITY|IR🇮🇷 | vip.sinavm.ir-443 | 436.06ms"
-      - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.232.245:443"
       - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.235.245:443"
-      - "🇮🇷 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 387ms"
+      - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.232.245:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -758,6 +735,7 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇮🇷 IR🇮🇷 | s1.yakhbandan3.ir-2086 | 470.24ms"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.132:80"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.132:80"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.122:80"
@@ -769,11 +747,8 @@ proxy-groups:
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.238:2086"
       - "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN#🔒 VL-WS-TLS 🇮🇷 IR-185.143.233.132:443"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.122:80"
-      - "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN&security=tls&encryption=none&host=lucasjow.us.ci&type=ws&sni=lucasjow.us.ci#RELAY🚩 | lucasjow.us.ci-443 | 171.36ms"
-      - "🇮🇷 REALITY|IR🇮🇷 | vip.sinavm.ir-443 | 436.06ms"
-      - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.232.245:443"
       - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.235.245:443"
-      - "🇮🇷 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 387ms"
+      - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.232.245:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -783,6 +758,7 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇮🇷 IR🇮🇷 | s1.yakhbandan3.ir-2086 | 470.24ms"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.132:80"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.132:80"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.122:80"
@@ -794,11 +770,8 @@ proxy-groups:
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.233.238:2086"
       - "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN#🔒 VL-WS-TLS 🇮🇷 IR-185.143.233.132:443"
       - "🇮🇷 🔒 VL-WS-NONE 🇮🇷 IR-185.143.234.122:80"
-      - "🇮🇷 TELEGRAM---@MTMVPN---@MTMVPN---@MTMVPN---@MTMVPN&security=tls&encryption=none&host=lucasjow.us.ci&type=ws&sni=lucasjow.us.ci#RELAY🚩 | lucasjow.us.ci-443 | 171.36ms"
-      - "🇮🇷 REALITY|IR🇮🇷 | vip.sinavm.ir-443 | 436.06ms"
-      - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.232.245:443"
       - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.235.245:443"
-      - "🇮🇷 🆔ar14n24b 🔓 VL-WS-N/A ❔ XX 387ms"
+      - "🇮🇷 🔒 VL-TCP-RLT 🇮🇷 IR-185.143.232.245:443"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
