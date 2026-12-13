@@ -527,6 +527,79 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+    type: "vless"
+    server: "45.80.110.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime51.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+    type: "vless"
+    server: "185.159.247.30"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "vms.lifetime59.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+    type: "vless"
+    server: "45.80.110.50"
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      headers:
+        Host: "vms.lifetime51.workers.dev"
+  - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+    type: "vless"
+    server: "109.206.241.16"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
+  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+    type: "vless"
+    server: "107.150.93.52"
+    port: 443
+    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "30b206c7.ferrin.uk"
+    client-fingerprint: "firefox"
+  - name: "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
+    type: "vless"
+    server: "212.2.36.103"
+    port: 443
+    uuid: "ba93203b-4f07-4bd1-a170-6f19d93665bf"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "aa4de5t.se-p1.hopnode.icu"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU"
+      short-id: "227f99523234d6c5"
   - name: "🇪🇪 REALITY|EE🇪🇪 | es.vilarisvpn.com-443 | 406.06ms"
     type: "vless"
     server: "es.vilarisvpn.com"
@@ -652,78 +725,6 @@ proxies:
     reality-opts:
       public-key: "Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg"
       short-id: "1ef6fb49"
-  - name: "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
-    type: "vless"
-    server: "79.182.72.1"
-    port: 443
-    uuid: "63752397-93b6-4508-960e-d02af372e220"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "4d4f0et.ee5.safetunn.shop"
-    reality-opts:
-      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
-      short-id: "e8295d03424ff37a"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-    type: "vless"
-    server: "45.80.110.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime51.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-    type: "vless"
-    server: "185.159.247.30"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "vms.lifetime59.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-    type: "vless"
-    server: "45.80.110.50"
-    port: 8880
-    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      headers:
-        Host: "vms.lifetime51.workers.dev"
-  - name: "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
-    type: "vless"
-    server: "109.206.241.16"
-    port: 443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
-    type: "trojan"
-    server: "185.36.141.81"
-    port: 443
-    password: "humanity"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.calmlunch.com"
-    ws-opts:
-      path: "/assignment"
   - name: "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
     type: "vless"
     server: "185.215.184.55"
@@ -902,16 +903,29 @@ proxies:
     reality-opts:
       public-key: "PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU"
       short-id: "e28362d4f89cc20d"
-  - name: "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
-    type: "vless"
-    server: "107.150.93.52"
+  - name: "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+    type: "trojan"
+    server: "185.36.141.81"
     port: 443
-    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
+    password: "humanity"
     udp: true
     tls: true
-    network: "xhttp"
-    servername: "30b206c7.ferrin.uk"
-    client-fingerprint: "firefox"
+    network: "ws"
+    servername: "www.calmlunch.com"
+    ws-opts:
+      path: "/assignment"
+  - name: "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
+    type: "vless"
+    server: "79.182.72.1"
+    port: 443
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "4d4f0et.ee5.safetunn.shop"
+    reality-opts:
+      public-key: "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI"
+      short-id: "e8295d03424ff37a"
   - name: "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-79.182.72.197:443"
     type: "vless"
     server: "79.182.72.197"
@@ -955,20 +969,6 @@ proxies:
     reality-opts:
       public-key: "mSMl4gpNj1MZMAzdNr3z-wJUjIYF3hiKrZL4eQLElFw"
       short-id: "46d8514b6abdfa69"
-  - name: "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
-    type: "vless"
-    server: "212.2.36.103"
-    port: 443
-    uuid: "ba93203b-4f07-4bd1-a170-6f19d93665bf"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "aa4de5t.se-p1.hopnode.icu"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU"
-      short-id: "227f99523234d6c5"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -983,6 +983,12 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+      - "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
       - "🇪🇪 REALITY|EE🇪🇪 | es.vilarisvpn.com-443 | 406.06ms"
       - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 339.46ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 13.143.239.224-443 | 164.76ms"
@@ -992,12 +998,6 @@ proxy-groups:
       - "🇪🇪 REALITY|EE🇪🇪 | storage-finland.peregrine-sub.net-25353 | 343.49ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 71b840t.de7.h1clayd.click-443 | 761.58ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 188.255.236.75-443 | 118.2ms"
-      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
-      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-31.59.218.19:2053"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.239:25353"
@@ -1011,11 +1011,11 @@ proxy-groups:
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-5.181.201.36:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.87:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.104:443"
-      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
       - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-79.182.72.197:443"
       - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-188.214.32.139:443"
       - "🇪🇪 🔒 VL-XHTTP-RLT 🇪🇪 EE-191.217.238.19:8443"
-      - "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1024,6 +1024,12 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+      - "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
       - "🇪🇪 REALITY|EE🇪🇪 | es.vilarisvpn.com-443 | 406.06ms"
       - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 339.46ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 13.143.239.224-443 | 164.76ms"
@@ -1033,12 +1039,6 @@ proxy-groups:
       - "🇪🇪 REALITY|EE🇪🇪 | storage-finland.peregrine-sub.net-25353 | 343.49ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 71b840t.de7.h1clayd.click-443 | 761.58ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 188.255.236.75-443 | 118.2ms"
-      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
-      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-31.59.218.19:2053"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.239:25353"
@@ -1052,11 +1052,11 @@ proxy-groups:
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-5.181.201.36:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.87:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.104:443"
-      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
       - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-79.182.72.197:443"
       - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-188.214.32.139:443"
       - "🇪🇪 🔒 VL-XHTTP-RLT 🇪🇪 EE-191.217.238.19:8443"
-      - "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1066,6 +1066,12 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
+      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
+      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
+      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+      - "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
       - "🇪🇪 REALITY|EE🇪🇪 | es.vilarisvpn.com-443 | 406.06ms"
       - "🇪🇪 REALITY|EE🇪🇪 | ee.subv.ru-443 | 339.46ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 13.143.239.224-443 | 164.76ms"
@@ -1075,12 +1081,6 @@ proxy-groups:
       - "🇪🇪 REALITY|EE🇪🇪 | storage-finland.peregrine-sub.net-25353 | 343.49ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 71b840t.de7.h1clayd.click-443 | 761.58ms"
       - "🇪🇪 REALITY|EE🇪🇪 | 188.255.236.75-443 | 118.2ms"
-      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-185.159.247.30:8880"
-      - "🇪🇪 🔒 VL-WS-NONE 🇪🇪 EE-45.80.110.50:8880"
-      - "🇪🇪 🔒 VL-WS-TLS 🇪🇪 EE-109.206.241.16:443"
-      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.55:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-31.59.218.19:2053"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.239:25353"
@@ -1094,11 +1094,11 @@ proxy-groups:
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-5.181.201.36:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-185.215.184.87:443"
       - "🇪🇪 🔒 VL-TCP-RLT 🇪🇪 EE-79.182.72.104:443"
-      - "🇪🇪 🔒 VL-XHTTP-TLS 🇪🇪 EE-107.150.93.52:443"
+      - "🇪🇪 🔒 TR-WS-NA 🇪🇪 EE-185.36.141.81:443"
+      - "🇪🇪 🆔ar14n24b 🔒 VL-TCP- ❔ XX 118ms"
       - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-79.182.72.197:443"
       - "🇪🇪 🔒 VL-GRPC-RLT 🇪🇪 EE-188.214.32.139:443"
       - "🇪🇪 🔒 VL-XHTTP-RLT 🇪🇪 EE-191.217.238.19:8443"
-      - "🇪🇪 @v2FreeHub | Estonia 🇪🇪"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
