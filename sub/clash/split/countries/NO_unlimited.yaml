@@ -541,7 +541,7 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 114.39ms"
+  - name: "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 123.21ms"
     type: "vless"
     server: "91.217.206.61"
     port: 443
@@ -554,7 +554,7 @@ proxies:
     reality-opts:
       public-key: "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM"
       short-id: "e956f10dc81ca4e0"
-  - name: "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 130.65ms"
+  - name: "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 132.23ms"
     type: "vless"
     server: "185.181.61.35"
     port: 8443
@@ -568,7 +568,14 @@ proxies:
     reality-opts:
       public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
       short-id: "80658c8c412c90a1"
-  - name: "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 137.82ms"
+  - name: "🇳🇴 🔒 SS-TCP-NA 🇳🇴 NO-89.46.233.148:443"
+    type: "ss"
+    server: "89.46.233.148"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "XeGAcwaviWxXzg87AwvnE6gWbhHHGwwB"
+    udp: true
+  - name: "🇳🇴 🔒 VL-TCP-RLT 🇳🇴 NO-185.181.61.35:8443"
     type: "vless"
     server: "185.181.61.35"
     port: 8443
@@ -581,13 +588,6 @@ proxies:
     reality-opts:
       public-key: "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ"
       short-id: "80658c8c412c90a1"
-  - name: "🇳🇴 🔒 SS-TCP-NA 🇳🇴 NO-89.46.233.148:443"
-    type: "ss"
-    server: "89.46.233.148"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "XeGAcwaviWxXzg87AwvnE6gWbhHHGwwB"
-    udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -603,10 +603,10 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇳🇴 🔒 VL-WS-TLS 🇳🇴 NO-194.32.107.150:443"
-      - "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 114.39ms"
-      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 130.65ms"
-      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 137.82ms"
+      - "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 123.21ms"
+      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 132.23ms"
       - "🇳🇴 🔒 SS-TCP-NA 🇳🇴 NO-89.46.233.148:443"
+      - "🇳🇴 🔒 VL-TCP-RLT 🇳🇴 NO-185.181.61.35:8443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -616,10 +616,10 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇳🇴 🔒 VL-WS-TLS 🇳🇴 NO-194.32.107.150:443"
-      - "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 114.39ms"
-      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 130.65ms"
-      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 137.82ms"
+      - "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 123.21ms"
+      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 132.23ms"
       - "🇳🇴 🔒 SS-TCP-NA 🇳🇴 NO-89.46.233.148:443"
+      - "🇳🇴 🔒 VL-TCP-RLT 🇳🇴 NO-185.181.61.35:8443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -630,10 +630,10 @@ proxy-groups:
     timeout: 1500
     proxies:
       - "🇳🇴 🔒 VL-WS-TLS 🇳🇴 NO-194.32.107.150:443"
-      - "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 114.39ms"
-      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 130.65ms"
-      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 137.82ms"
+      - "🇳🇴 REALITY|NO🇳🇴 | 91.217.206.61-443 | 123.21ms"
+      - "🇳🇴 REALITY|NO🇳🇴 | 185.181.61.35-8443 | 132.23ms"
       - "🇳🇴 🔒 SS-TCP-NA 🇳🇴 NO-89.46.233.148:443"
+      - "🇳🇴 🔒 VL-TCP-RLT 🇳🇴 NO-185.181.61.35:8443"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
