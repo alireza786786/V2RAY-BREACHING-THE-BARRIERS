@@ -527,7 +527,7 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-85.90.197.158:443"
+  - name: "🇬🇷 RELAY🚩 | fs.qicai99.com-443 | 9.34ms"
     type: "vless"
     server: "85.90.197.158"
     port: 443
@@ -540,7 +540,7 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "fs.qicai99.com"
-  - name: "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
+  - name: "🇬🇷 GR🇬🇷 | 94.241.172.107-443 | 99.65ms"
     type: "vless"
     server: "94.241.172.107"
     port: 443
@@ -553,7 +553,7 @@ proxies:
     alpn:
       - "h2"
       - "http/1.1"
-  - name: "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
+  - name: "🇬🇷 🆔configfa 🔒 VL-TCP- 🇬🇷 GR down"
     type: "vless"
     server: "217.12.194.226"
     port: 443
@@ -567,7 +567,29 @@ proxies:
     reality-opts:
       public-key: "oOp4xgD1R9MGm17qYp4XIHiq1dAfTaknr39UvhOv8Gc"
       short-id: "ab55ed2e71e8f58e"
-  - name: "🇬🇷 259-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇬🇷 🇬🇷 | @WhiteDNS | GR4|5.7MB/s|DNSOK|GPT⁺-GR"
+    type: "vmess"
+    server: "82.47.179.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇬🇷 🇬🇷 | @WhiteDNS | GR5|4.2MB/s|DNSOK|GPT⁺-GR"
+    type: "vless"
+    server: "82.47.179.25"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -581,7 +603,7 @@ proxies:
     reality-opts:
       public-key: "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4"
       short-id: "94acb54627612d43"
-  - name: "🇬🇷 260-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+  - name: "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "85.90.197.220"
     port: 443
@@ -609,11 +631,13 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-85.90.197.158:443"
-      - "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-      - "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
-      - "🇬🇷 259-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇬🇷 260-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 RELAY🚩 | fs.qicai99.com-443 | 9.34ms"
+      - "🇬🇷 GR🇬🇷 | 94.241.172.107-443 | 99.65ms"
+      - "🇬🇷 🆔configfa 🔒 VL-TCP- 🇬🇷 GR down"
+      - "🇬🇷 🇬🇷 | @WhiteDNS | GR4|5.7MB/s|DNSOK|GPT⁺-GR"
+      - "🇬🇷 🇬🇷 | @WhiteDNS | GR5|4.2MB/s|DNSOK|GPT⁺-GR"
+      - "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -622,11 +646,13 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-85.90.197.158:443"
-      - "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-      - "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
-      - "🇬🇷 259-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇬🇷 260-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 RELAY🚩 | fs.qicai99.com-443 | 9.34ms"
+      - "🇬🇷 GR🇬🇷 | 94.241.172.107-443 | 99.65ms"
+      - "🇬🇷 🆔configfa 🔒 VL-TCP- 🇬🇷 GR down"
+      - "🇬🇷 🇬🇷 | @WhiteDNS | GR4|5.7MB/s|DNSOK|GPT⁺-GR"
+      - "🇬🇷 🇬🇷 | @WhiteDNS | GR5|4.2MB/s|DNSOK|GPT⁺-GR"
+      - "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -636,11 +662,13 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇬🇷 🔒 VL-WS-TLS 🇬🇷 GR-85.90.197.158:443"
-      - "🇬🇷 🔒 VL-XHTTP-TLS 🇬🇷 GR-94.241.172.107:443"
-      - "🇬🇷 🆔configfa 🔒 VL-TCP- ❔ XX down"
-      - "🇬🇷 259-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇬🇷 260-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 RELAY🚩 | fs.qicai99.com-443 | 9.34ms"
+      - "🇬🇷 GR🇬🇷 | 94.241.172.107-443 | 99.65ms"
+      - "🇬🇷 🆔configfa 🔒 VL-TCP- 🇬🇷 GR down"
+      - "🇬🇷 🇬🇷 | @WhiteDNS | GR4|5.7MB/s|DNSOK|GPT⁺-GR"
+      - "🇬🇷 🇬🇷 | @WhiteDNS | GR5|4.2MB/s|DNSOK|GPT⁺-GR"
+      - "🇬🇷 255-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇬🇷 256-🇬🇷 GR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

@@ -527,7 +527,7 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇰🇷 🔒 VL-WS-NA 🇰🇷 KR-152.69.226.63:25555"
+  - name: "🇰🇷 KR🇰🇷 | 152.69.226.63-25555 | 196.58ms"
     type: "vless"
     server: "152.69.226.63"
     port: 25555
@@ -537,6 +537,59 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
+  - name: "🇰🇷 vmess-217.142.138.61:80"
+    type: "vmess"
+    server: "217.142.138.61"
+    port: 80
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 vmess-146.56.112.110:8888"
+    type: "vmess"
+    server: "146.56.112.110"
+    port: 8888
+    uuid: "e7c302f3-90d6-42dd-9d7d-94a3683a3707"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
+    type: "vmess"
+    server: "20.214.210.74"
+    port: 36803
+    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
+    type: "vmess"
+    server: "20.200.252.66"
+    port: 36802
+    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
+    type: "vmess"
+    server: "20.200.204.91"
+    port: 36822
+    uuid: "4f198ea9-311e-3dcf-910c-896de6cb160b"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
+    type: "trojan"
+    server: "118.218.10.159"
+    port: 443
+    password: "521314"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "hhtj.hhllfly.kdns.fr"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "hhtj.hhllfly.kdns.fr"
   - name: "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-47.80.57.116:443"
     type: "vless"
     server: "47.80.57.116"
@@ -565,77 +618,23 @@ proxies:
       path: "/"
       headers:
         Host: "shuma.ccwu.cc"
-  - name: "🇰🇷 South Korea 🇰🇷"
-    type: "ss"
-    server: "203.236.144.48"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "NekoClaudeKorean2026!"
+  - name: "🇰🇷 KR🇰🇷 | 132.145.80.230-80 | 172.74ms"
+    type: "vmess"
+    server: "132.145.80.230"
+    port: 80
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇰🇷 South Korea 🇰🇷-1"
-    type: "vless"
-    server: "43.155.208.90"
-    port: 443
-    uuid: "21096a6d-88df-49c7-8882-d09e73b4da95"
+  - name: "🇰🇷 KR🇰🇷 | 129.154.61.196-800 | 193.68ms"
+    type: "vmess"
+    server: "129.154.61.196"
+    port: 800
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: 0
+    cipher: "auto"
     udp: true
-    tls: true
-    network: "tcp"
-    servername: "w.fugui.us"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4"
-      short-id: "9cab9354c40d5f68"
-  - name: "🇰🇷 South Korea 🇰🇷-2"
-    type: "hysteria2"
-    server: "152.70.237.123"
-    port: 2053
-    password: "maintell"
-    sni: "off"
-    skip-cert-verify: true
-  - name: "🇰🇷 South Korea 🇰🇷-3"
-    type: "hysteria2"
-    server: "152.70.237.123"
-    port: 2053
-    password: "maintell"
-    sni: "152.70.237.123"
-    skip-cert-verify: true
-  - name: "🇰🇷 South Korea 🇰🇷-4"
-    type: "hysteria2"
-    server: "152.70.237.123"
-    port: 2053
-    password: "maintell"
-    skip-cert-verify: true
-  - name: "🇰🇷 South Korea 🇰🇷-5"
-    type: "hysteria2"
-    server: "152.67.200.82"
-    port: 50160
-    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
-    sni: "google.com"
-    skip-cert-verify: true
-  - name: "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
-    type: "trojan"
-    server: "118.218.10.159"
-    port: 443
-    password: "521314"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "hhtj.hhllfly.kdns.fr"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "hhtj.hhllfly.kdns.fr"
-  - name: "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.253.243:443"
-    type: "trojan"
-    server: "158.247.253.243"
-    port: 443
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "connectgraduateswithjobopeningsandgrowprofessionally.com"
-  - name: "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.222.240:443"
+  - name: "🇰🇷 KR🇰🇷 | kr.freeguard.org-443 | 243.4ms"
     type: "trojan"
     server: "158.247.222.240"
     port: 443
@@ -644,14 +643,15 @@ proxies:
     tls: true
     network: "tcp"
     servername: "kr.freeguard.org"
-  - name: "🇰🇷 KR🇰🇷 | 217.142.138.61-80 | 170.82ms"
-    type: "vmess"
-    server: "217.142.138.61"
-    port: 80
-    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇰🇷 KR🇰🇷 | connectgraduateswithjobopeningsandgrowprofessionally.com-443 | 195.17ms"
+    type: "trojan"
+    server: "158.247.253.243"
+    port: 443
+    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
     udp: true
+    tls: true
+    network: "tcp"
+    servername: "connectgraduateswithjobopeningsandgrowprofessionally.com"
   - name: "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-151.245.106.49:2053"
     type: "vless"
     server: "151.245.106.49"
@@ -730,60 +730,46 @@ proxies:
     reality-opts:
       public-key: "gPyIp-r6S-7gjKWgkiHXcuuFSEiay7nOO7uhypRKx0c"
       short-id: "bcfae496accf"
-  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR44|2.0MB/s|DNSOK|GPT⁺-KR"
-    type: "vmess"
-    server: "132.145.80.230"
-    port: 80
-    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
-    alterId: 0
-    cipher: "auto"
+  - name: "🇰🇷 141.164.34.105"
+    type: "ss"
+    server: "141.164.34.105"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR45|1.6MB/s|DNSOK|GPT⁺-KR"
-    type: "vmess"
-    server: "129.154.61.196"
-    port: 800
-    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
-    type: "vmess"
-    server: "20.214.210.74"
-    port: 36803
-    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
-    type: "vmess"
-    server: "20.200.204.91"
-    port: 36822
-    uuid: "4f198ea9-311e-3dcf-910c-896de6cb160b"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
-    type: "vmess"
-    server: "20.200.252.66"
-    port: 36802
-    uuid: "a6ab6513-6ec3-327f-a068-b89fe72954b8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇰🇷 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.8MB/s|DNSOK|GPT⁺-KR"
     type: "vless"
-    server: "13.125.73.110"
-    port: 2087
-    uuid: "bf5129f1-31f5-4edf-a07a-27ec31b26c1d"
+    server: "141.164.34.105"
+    port: 8443
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     network: "tcp"
-    servername: "ttimes.co.kr"
-    client-fingerprint: "chrome"
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "random"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "AAYhSMyOgyytc9fhznqZtWFV-XZJ9t1vwV6vzGaWUi0"
-      short-id: "3208691e9b9f3369"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.8MB/s|DNSOK|GPT⁺-KR"
+    type: "vmess"
+    server: "141.164.34.105"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇰🇷 🇰🇷 | @WhiteDNS | KR64|1.3MB/s|DNSOK|GPT⁺-KR"
+    type: "vless"
+    server: "152.69.226.63"
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    udp: true
+    tls: false
+    network: "ws"
+    servername: "152.69.226.63"
+    ws-opts:
+      path: "/"
   - name: "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
     type: "vless"
     server: "3.39.4.109"
@@ -798,6 +784,54 @@ proxies:
     reality-opts:
       public-key: "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0"
       short-id: "48050fab"
+  - name: "🇰🇷 South Korea 🇰🇷"
+    type: "ss"
+    server: "203.236.144.48"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "NekoClaudeKorean2026!"
+    udp: true
+  - name: "🇰🇷 South Korea 🇰🇷-1"
+    type: "vless"
+    server: "43.155.208.90"
+    port: 443
+    uuid: "21096a6d-88df-49c7-8882-d09e73b4da95"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "w.fugui.us"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4"
+      short-id: "9cab9354c40d5f68"
+  - name: "🇰🇷 South Korea 🇰🇷-2"
+    type: "hysteria2"
+    server: "152.70.237.123"
+    port: 2053
+    password: "maintell"
+    sni: "off"
+    skip-cert-verify: true
+  - name: "🇰🇷 South Korea 🇰🇷-3"
+    type: "hysteria2"
+    server: "152.70.237.123"
+    port: 2053
+    password: "maintell"
+    sni: "152.70.237.123"
+    skip-cert-verify: true
+  - name: "🇰🇷 South Korea 🇰🇷-4"
+    type: "hysteria2"
+    server: "152.70.237.123"
+    port: 2053
+    password: "maintell"
+    skip-cert-verify: true
+  - name: "🇰🇷 South Korea 🇰🇷-5"
+    type: "hysteria2"
+    server: "152.67.200.82"
+    port: 50160
+    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
+    sni: "google.com"
+    skip-cert-verify: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -812,32 +846,36 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇰🇷 🔒 VL-WS-NA 🇰🇷 KR-152.69.226.63:25555"
+      - "🇰🇷 KR🇰🇷 | 152.69.226.63-25555 | 196.58ms"
+      - "🇰🇷 vmess-217.142.138.61:80"
+      - "🇰🇷 vmess-146.56.112.110:8888"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
+      - "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
       - "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-47.80.57.116:443"
       - "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-123.111.169.70:2083"
-      - "🇰🇷 South Korea 🇰🇷"
-      - "🇰🇷 South Korea 🇰🇷-1"
-      - "🇰🇷 South Korea 🇰🇷-2"
-      - "🇰🇷 South Korea 🇰🇷-3"
-      - "🇰🇷 South Korea 🇰🇷-4"
-      - "🇰🇷 South Korea 🇰🇷-5"
-      - "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
-      - "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.253.243:443"
-      - "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.222.240:443"
-      - "🇰🇷 KR🇰🇷 | 217.142.138.61-80 | 170.82ms"
+      - "🇰🇷 KR🇰🇷 | 132.145.80.230-80 | 172.74ms"
+      - "🇰🇷 KR🇰🇷 | 129.154.61.196-800 | 193.68ms"
+      - "🇰🇷 KR🇰🇷 | kr.freeguard.org-443 | 243.4ms"
+      - "🇰🇷 KR🇰🇷 | connectgraduateswithjobopeningsandgrowprofessionally.com-443 | 195.17ms"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-151.245.106.49:2053"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-3.39.4.109:18967"
       - "🇰🇷 🔒 TR-TCP-NA 🇰🇷 KR-154.90.62.70:56127"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-13.125.21.230:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-118.218.10.159:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-54.180.235.1:443"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR44|2.0MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR45|1.6MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
-      - "🇰🇷 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+      - "🇰🇷 141.164.34.105"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.8MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.8MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR64|1.3MB/s|DNSOK|GPT⁺-KR"
       - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+      - "🇰🇷 South Korea 🇰🇷"
+      - "🇰🇷 South Korea 🇰🇷-1"
+      - "🇰🇷 South Korea 🇰🇷-2"
+      - "🇰🇷 South Korea 🇰🇷-3"
+      - "🇰🇷 South Korea 🇰🇷-4"
+      - "🇰🇷 South Korea 🇰🇷-5"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -846,32 +884,36 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇰🇷 🔒 VL-WS-NA 🇰🇷 KR-152.69.226.63:25555"
+      - "🇰🇷 KR🇰🇷 | 152.69.226.63-25555 | 196.58ms"
+      - "🇰🇷 vmess-217.142.138.61:80"
+      - "🇰🇷 vmess-146.56.112.110:8888"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
+      - "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
       - "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-47.80.57.116:443"
       - "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-123.111.169.70:2083"
-      - "🇰🇷 South Korea 🇰🇷"
-      - "🇰🇷 South Korea 🇰🇷-1"
-      - "🇰🇷 South Korea 🇰🇷-2"
-      - "🇰🇷 South Korea 🇰🇷-3"
-      - "🇰🇷 South Korea 🇰🇷-4"
-      - "🇰🇷 South Korea 🇰🇷-5"
-      - "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
-      - "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.253.243:443"
-      - "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.222.240:443"
-      - "🇰🇷 KR🇰🇷 | 217.142.138.61-80 | 170.82ms"
+      - "🇰🇷 KR🇰🇷 | 132.145.80.230-80 | 172.74ms"
+      - "🇰🇷 KR🇰🇷 | 129.154.61.196-800 | 193.68ms"
+      - "🇰🇷 KR🇰🇷 | kr.freeguard.org-443 | 243.4ms"
+      - "🇰🇷 KR🇰🇷 | connectgraduateswithjobopeningsandgrowprofessionally.com-443 | 195.17ms"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-151.245.106.49:2053"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-3.39.4.109:18967"
       - "🇰🇷 🔒 TR-TCP-NA 🇰🇷 KR-154.90.62.70:56127"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-13.125.21.230:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-118.218.10.159:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-54.180.235.1:443"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR44|2.0MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR45|1.6MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
-      - "🇰🇷 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+      - "🇰🇷 141.164.34.105"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.8MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.8MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR64|1.3MB/s|DNSOK|GPT⁺-KR"
       - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+      - "🇰🇷 South Korea 🇰🇷"
+      - "🇰🇷 South Korea 🇰🇷-1"
+      - "🇰🇷 South Korea 🇰🇷-2"
+      - "🇰🇷 South Korea 🇰🇷-3"
+      - "🇰🇷 South Korea 🇰🇷-4"
+      - "🇰🇷 South Korea 🇰🇷-5"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -881,32 +923,36 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇰🇷 🔒 VL-WS-NA 🇰🇷 KR-152.69.226.63:25555"
+      - "🇰🇷 KR🇰🇷 | 152.69.226.63-25555 | 196.58ms"
+      - "🇰🇷 vmess-217.142.138.61:80"
+      - "🇰🇷 vmess-146.56.112.110:8888"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
+      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
+      - "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
       - "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-47.80.57.116:443"
       - "🇰🇷 🔒 VL-WS-TLS 🇰🇷 KR-123.111.169.70:2083"
-      - "🇰🇷 South Korea 🇰🇷"
-      - "🇰🇷 South Korea 🇰🇷-1"
-      - "🇰🇷 South Korea 🇰🇷-2"
-      - "🇰🇷 South Korea 🇰🇷-3"
-      - "🇰🇷 South Korea 🇰🇷-4"
-      - "🇰🇷 South Korea 🇰🇷-5"
-      - "🇰🇷 🔒 TR-WS-TLS 🇰🇷 KR-118.218.10.159:443"
-      - "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.253.243:443"
-      - "🇰🇷 🔒 TR-TCP-TLS 🇰🇷 KR-158.247.222.240:443"
-      - "🇰🇷 KR🇰🇷 | 217.142.138.61-80 | 170.82ms"
+      - "🇰🇷 KR🇰🇷 | 132.145.80.230-80 | 172.74ms"
+      - "🇰🇷 KR🇰🇷 | 129.154.61.196-800 | 193.68ms"
+      - "🇰🇷 KR🇰🇷 | kr.freeguard.org-443 | 243.4ms"
+      - "🇰🇷 KR🇰🇷 | connectgraduateswithjobopeningsandgrowprofessionally.com-443 | 195.17ms"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-151.245.106.49:2053"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-3.39.4.109:18967"
       - "🇰🇷 🔒 TR-TCP-NA 🇰🇷 KR-154.90.62.70:56127"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-13.125.21.230:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-118.218.10.159:443"
       - "🇰🇷 🔒 VL-TCP-RLT 🇰🇷 KR-54.180.235.1:443"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR44|2.0MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🇰🇷 | @WhiteDNS | KR45|1.6MB/s|DNSOK|GPT⁺-KR"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.214.210.74:36803"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.204.91:36822"
-      - "🇰🇷 🔒 VM-WS-NA 🇰🇷 KR-20.200.252.66:36802"
-      - "🇰🇷 🆔ar14n24b 🔒 VL-TCP- ❔ XX down"
+      - "🇰🇷 141.164.34.105"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR61|1.8MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR62|1.8MB/s|DNSOK|GPT⁺-KR"
+      - "🇰🇷 🇰🇷 | @WhiteDNS | KR64|1.3MB/s|DNSOK|GPT⁺-KR"
       - "🇰🇷 🔒 VL-RAW-RLT 🇰🇷 KR-3.39.4.109:13672"
+      - "🇰🇷 South Korea 🇰🇷"
+      - "🇰🇷 South Korea 🇰🇷-1"
+      - "🇰🇷 South Korea 🇰🇷-2"
+      - "🇰🇷 South Korea 🇰🇷-3"
+      - "🇰🇷 South Korea 🇰🇷-4"
+      - "🇰🇷 South Korea 🇰🇷-5"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

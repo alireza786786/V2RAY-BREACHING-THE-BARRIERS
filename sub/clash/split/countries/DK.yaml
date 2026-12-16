@@ -527,6 +527,20 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇩🇰 REALITY|DK🇩🇰 | 135.136.33.134-8443 | 114.71ms"
+    type: "vless"
+    server: "135.136.33.134"
+    port: 8443
+    uuid: "9a597d68-6688-4046-bf24-a5a541e115e0"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU"
+      short-id: "f8d0271b4b5f9efc"
   - name: "🇩🇰 🔒 VL-TCP-NONE 🇩🇰 DK-87.58.159.20:443"
     type: "vless"
     server: "87.58.159.20"
@@ -556,6 +570,7 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇩🇰 REALITY|DK🇩🇰 | 135.136.33.134-8443 | 114.71ms"
       - "🇩🇰 🔒 VL-TCP-NONE 🇩🇰 DK-87.58.159.20:443"
       - "🇩🇰 🔒 SS-TCP-NA 🇩🇰 DK-37.120.131.62:1080"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
@@ -566,6 +581,7 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇩🇰 REALITY|DK🇩🇰 | 135.136.33.134-8443 | 114.71ms"
       - "🇩🇰 🔒 VL-TCP-NONE 🇩🇰 DK-87.58.159.20:443"
       - "🇩🇰 🔒 SS-TCP-NA 🇩🇰 DK-37.120.131.62:1080"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
@@ -577,6 +593,7 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇩🇰 REALITY|DK🇩🇰 | 135.136.33.134-8443 | 114.71ms"
       - "🇩🇰 🔒 VL-TCP-NONE 🇩🇰 DK-87.58.159.20:443"
       - "🇩🇰 🔒 SS-TCP-NA 🇩🇰 DK-37.120.131.62:1080"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
