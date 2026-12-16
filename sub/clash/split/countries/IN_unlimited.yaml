@@ -527,6 +527,112 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
+  - name: "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
+    type: "vless"
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "13.140.56.100"
+  - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
+    type: "vless"
+    server: "139.84.135.130"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
+  - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
+    type: "vless"
+    server: "13.140.74.242"
+    port: 443
+    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/c54a815e676d9acc"
+  - name: "🇮🇳 India 🇮🇳"
+    type: "ss"
+    server: "172.105.39.124"
+    port: 7002
+    cipher: "aes-256-gcm"
+    password: "RexnBgU7EV5ADxG"
+    udp: true
+  - name: "🇮🇳 France 🇫🇷"
+    type: "vless"
+    server: "in.smrtai.top"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇮🇳 France 🇫🇷-1"
+    type: "vless"
+    server: "178.212.35.198"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇮🇳 France 🇫🇷-2"
+    type: "vless"
+    server: "in.smrtai.top"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+    type: "vless"
+    server: "13.140.74.242"
+    port: 443
+    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/c54a815e676d9acc"
+      headers:
+        Host: "xray-ikmqcro3-rapid-river-6.cloady.io"
+  - name: "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
+    type: "vmess"
+    server: "152.67.8.205"
+    port: 80
+    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇮🇳 REALITY|IN🇮🇳 | 65.20.69.97-443 | 193.1ms"
     type: "vless"
     server: "65.20.69.97"
@@ -571,73 +677,6 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/vless"
-  - name: "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 226.68ms"
-    type: "vless"
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-      headers:
-        Host: "13.140.56.100"
-  - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-    type: "vless"
-    server: "139.84.135.130"
-    port: 443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
-  - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
-    type: "vless"
-    server: "13.140.74.242"
-    port: 443
-    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/c54a815e676d9acc"
-      headers:
-        Host: "xray-ikmqcro3-rapid-river-6.cloady.io"
-  - name: "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
-    type: "vless"
-    server: "13.140.74.242"
-    port: 443
-    uuid: "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "xray-ikmqcro3-rapid-river-6.cloady.io"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/c54a815e676d9acc"
-  - name: "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
-    type: "vmess"
-    server: "152.67.8.205"
-    port: 80
-    uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+215.14ms"
-    type: "ss"
-    server: "172.105.39.124"
-    port: 7002
-    cipher: "aes-256-gcm"
-    password: "RexnBgU7EV5ADxG"
-    udp: true
   - name: "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
     type: "ss"
     server: "134.209.147.198"
@@ -672,45 +711,6 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇳 France 🇫🇷"
-    type: "vless"
-    server: "in.smrtai.top"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇮🇳 France 🇫🇷-1"
-    type: "vless"
-    server: "178.212.35.198"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
-  - name: "🇮🇳 France 🇫🇷-2"
-    type: "vless"
-    server: "in.smrtai.top"
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
-      short-id: "6bdc8320"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -725,22 +725,22 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
+      - "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
+      - "🇮🇳 India 🇮🇳"
+      - "🇮🇳 France 🇫🇷"
+      - "🇮🇳 France 🇫🇷-1"
+      - "🇮🇳 France 🇫🇷-2"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
       - "🇮🇳 REALITY|IN🇮🇳 | 65.20.69.97-443 | 193.1ms"
       - "🇮🇳 US🇺🇸 | play.google.com-443 | 6.58ms"
       - "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 226.61ms"
       - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 227.27ms"
-      - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 226.68ms"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
-      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
-      - "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+215.14ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
       - "🇮🇳 🇮🇳 | @WhiteDNS | IN40|2.7MB/s|DNSOK|GPT⁺-SG"
-      - "🇮🇳 France 🇫🇷"
-      - "🇮🇳 France 🇫🇷-1"
-      - "🇮🇳 France 🇫🇷-2"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -749,22 +749,22 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
+      - "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
+      - "🇮🇳 India 🇮🇳"
+      - "🇮🇳 France 🇫🇷"
+      - "🇮🇳 France 🇫🇷-1"
+      - "🇮🇳 France 🇫🇷-2"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
       - "🇮🇳 REALITY|IN🇮🇳 | 65.20.69.97-443 | 193.1ms"
       - "🇮🇳 US🇺🇸 | play.google.com-443 | 6.58ms"
       - "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 226.61ms"
       - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 227.27ms"
-      - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 226.68ms"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
-      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
-      - "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+215.14ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
       - "🇮🇳 🇮🇳 | @WhiteDNS | IN40|2.7MB/s|DNSOK|GPT⁺-SG"
-      - "🇮🇳 France 🇫🇷"
-      - "🇮🇳 France 🇫🇷-1"
-      - "🇮🇳 France 🇫🇷-2"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -774,22 +774,22 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
+      - "🇮🇳 🔒 VL-WS-NA 🇮🇳 IN-13.140.56.100:14430"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
+      - "🇮🇳 India 🇮🇳"
+      - "🇮🇳 France 🇫🇷"
+      - "🇮🇳 France 🇫🇷-1"
+      - "🇮🇳 France 🇫🇷-2"
+      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
       - "🇮🇳 REALITY|IN🇮🇳 | 65.20.69.97-443 | 193.1ms"
       - "🇮🇳 US🇺🇸 | play.google.com-443 | 6.58ms"
       - "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 226.61ms"
       - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 227.27ms"
-      - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 226.68ms"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-139.84.135.130:443"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443"
-      - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
-      - "🇮🇳 IN🇮🇳 | 152.67.8.205-80 | 245.77ms"
-      - "🇮🇳 IN🇮🇳+|+172.105.39.124-7002+|+215.14ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
       - "🇮🇳 🇮🇳 | @WhiteDNS | IN40|2.7MB/s|DNSOK|GPT⁺-SG"
-      - "🇮🇳 France 🇫🇷"
-      - "🇮🇳 France 🇫🇷-1"
-      - "🇮🇳 France 🇫🇷-2"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

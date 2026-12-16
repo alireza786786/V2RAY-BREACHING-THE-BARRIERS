@@ -527,60 +527,19 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇨🇦 REALITY|CA🇨🇦 | 66.70.179.198-2053 | 23.02ms"
+  - name: "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
     type: "vless"
-    server: "66.70.179.198"
-    port: 2053
-    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
+    server: "138.113.91.95"
+    port: 443
+    uuid: "d6628047-b429-6961-b684-dc22275e6abd"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "www.google.com"
+    network: "xhttp"
+    servername: "mahdi.vlue-health.ir"
     client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
-      short-id: "d9706edfd06bbdd1"
-  - name: "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
-    type: "vless"
-    server: "ov-canada1.09vpn.com"
-    port: 8443
-    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
-    udp: true
-    tls: true
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-  - name: "🇨🇦 🆔surfboardv2ray 🔓 VM-TCP-N/A ❔ XX 33ms"
-    type: "vmess"
-    server: "134.195.196.211"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
-    type: "vmess"
-    server: "178.93.212.170"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇨🇦 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 33ms"
-    type: "ss"
-    server: "198.100.154.175"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "9dtksxhydjbjkg0w"
-    udp: true
-  - name: "🇨🇦 vmess-23.162.200.198:18000"
-    type: "vmess"
-    server: "23.162.200.198"
-    port: 18000
-    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    alterId: 0
-    cipher: "auto"
-    udp: true
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
     type: "vless"
     server: "23.227.39.30"
@@ -617,6 +576,90 @@ proxies:
       path: "/vless/"
       headers:
         Host: "---@ShadowProxy66---@ShadowProxy66---"
+  - name: "🇨🇦 Canada 🇨🇦"
+    type: "ss"
+    server: "192.99.151.230"
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-1"
+    type: "ss"
+    server: "51.222.141.125"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-2"
+    type: "ss"
+    server: "51.222.136.236"
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-3"
+    type: "ss"
+    server: "51.79.85.185"
+    port: 8118
+    cipher: "aes-256-gcm"
+    password: "cdBIDV42DCwnfIN"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-4"
+    type: "ss"
+    server: "134.195.198.163"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "PmCqK98WqhSC"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-5"
+    type: "ss"
+    server: "51.222.12.127"
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-6"
+    type: "ss"
+    server: "51.222.155.113"
+    port: 5601
+    cipher: "aes-256-gcm"
+    password: "Y6R9pAtvxxzmGC"
+    udp: true
+  - name: "🇨🇦 Canada 🇨🇦-7"
+    type: "vless"
+    server: "66.70.179.198"
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.google.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
+      short-id: "d9706edfd06bbdd1"
+  - name: "🇨🇦 Canada 🇨🇦-8"
+    type: "vless"
+    server: "209.200.246.148"
+    port: 443
+    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
+      short-id: "f98843107912e782"
+  - name: "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 13.5ms"
+    type: "vmess"
+    server: "23.162.200.198"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇨🇦 US🇺🇸 | avgobeat.org-443 | 134.27ms"
     type: "vmess"
     server: "158.51.123.34"
@@ -633,47 +676,30 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇨🇦 CA🇨🇦+|+51.222.141.125-445+|+24.78ms"
-    type: "ss"
-    server: "51.222.141.125"
-    port: 445
-    cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
+  - name: "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 16.17ms"
+    type: "vmess"
+    server: "134.195.196.211"
+    port: 18000
+    uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇨🇦 CA🇨🇦+|+51.222.12.127-445+|+22.92ms"
-    type: "ss"
-    server: "51.222.12.127"
-    port: 445
-    cipher: "aes-256-gcm"
-    password: "zDNVedRFPQexG9v"
+  - name: "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
+    type: "vless"
+    server: "ov-canada1.09vpn.com"
+    port: 8443
+    uuid: "08f96221-9b7b-4e6f-8ffe-aee8b9c9b504"
     udp: true
-  - name: "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+25.34ms"
-    type: "ss"
-    server: "192.99.151.230"
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+51.222.136.236-8882+|+29.03ms"
-    type: "ss"
-    server: "51.222.136.236"
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: true
+    tls: true
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
   - name: "🇨🇦 CA🇨🇦+|+51.222.155.32-5003+|+22.96ms"
     type: "ss"
     server: "51.222.155.32"
     port: 5003
     cipher: "aes-256-gcm"
     password: "g5MeD6Ft3CWlJId"
-    udp: true
-  - name: "🇨🇦 CA🇨🇦+|+51.79.85.185-8118+|+25.06ms"
-    type: "ss"
-    server: "51.79.85.185"
-    port: 8118
-    cipher: "aes-256-gcm"
-    password: "cdBIDV42DCwnfIN"
     udp: true
   - name: "🇨🇦 CA🇨🇦+|+51.222.200.165-5000+|+23.27ms"
     type: "ss"
@@ -696,19 +722,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "gpw3chbi1bquce0s"
     udp: true
-  - name: "🇨🇦 CA🇨🇦+|+134.195.198.163-443+|+20.95ms"
-    type: "ss"
-    server: "134.195.198.163"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "PmCqK98WqhSC"
-    udp: true
   - name: "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+68.03ms"
     type: "ss"
     server: "canada.vpnserverhub.com"
     port: 1234
     cipher: "chacha20-ietf-poly1305"
     password: "uXWdkakdyPLzhuCqQtMYFtcHag8Kf61k"
+    udp: true
+  - name: "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+25.25ms"
+    type: "ss"
+    server: "198.100.154.175"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "9dtksxhydjbjkg0w"
     udp: true
   - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
     type: "ss"
@@ -803,26 +829,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "eveaaTOb8ji8yntw2Z9yWUG0d6Ir8Ld8m3ymH8THdC5egiTH1mXCiBc0Skr7FibH"
     udp: true
-  - name: "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.155.113:5601"
-    type: "ss"
-    server: "51.222.155.113"
-    port: 5601
-    cipher: "aes-256-gcm"
-    password: "Y6R9pAtvxxzmGC"
-    udp: true
-  - name: "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
-    type: "vless"
-    server: "138.113.91.95"
-    port: 443
-    uuid: "d6628047-b429-6961-b684-dc22275e6abd"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "mahdi.vlue-health.ir"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
   - name: "🇨🇦 🇨🇦 | @WhiteDNS | CA98|3.2MB/s|DNSOK|GPT⁺-CA"
     type: "vmess"
     server: "178.93.212.132"
@@ -868,6 +874,14 @@ proxies:
     reality-opts:
       public-key: "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU"
       short-id: "d9706edfd06bbdd1"
+  - name: "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
+    type: "vmess"
+    server: "178.93.212.170"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
     type: "vless"
     server: "66.70.179.124"
@@ -896,20 +910,6 @@ proxies:
     reality-opts:
       public-key: "wo417FrFdjy7ZhccQ-VWGZEKcoCHSEfyWcJT1pIVc1Y"
       short-id: "3d3c1e645f763ee3"
-  - name: "🇨🇦 Canada 🇨🇦"
-    type: "vless"
-    server: "209.200.246.148"
-    port: 443
-    uuid: "ca52e2b6-fb9f-4dac-b6dc-49da9923f251"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk"
-      short-id: "f98843107912e782"
   - name: "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
     type: "vless"
     server: "209.200.246.148"
@@ -979,28 +979,30 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇨🇦 REALITY|CA🇨🇦 | 66.70.179.198-2053 | 23.02ms"
-      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
-      - "🇨🇦 🆔surfboardv2ray 🔓 VM-TCP-N/A ❔ XX 33ms"
-      - "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
-      - "🇨🇦 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 33ms"
-      - "🇨🇦 vmess-23.162.200.198:18000"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 Canada 🇨🇦"
+      - "🇨🇦 Canada 🇨🇦-1"
+      - "🇨🇦 Canada 🇨🇦-2"
+      - "🇨🇦 Canada 🇨🇦-3"
+      - "🇨🇦 Canada 🇨🇦-4"
+      - "🇨🇦 Canada 🇨🇦-5"
+      - "🇨🇦 Canada 🇨🇦-6"
+      - "🇨🇦 Canada 🇨🇦-7"
+      - "🇨🇦 Canada 🇨🇦-8"
+      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 13.5ms"
       - "🇨🇦 US🇺🇸 | avgobeat.org-443 | 134.27ms"
       - "🇨🇦 US🇺🇸 | google.com-80 | 5.06ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.141.125-445+|+24.78ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.12.127-445+|+22.92ms"
-      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+25.34ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.136.236-8882+|+29.03ms"
+      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 16.17ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
       - "🇨🇦 CA🇨🇦+|+51.222.155.32-5003+|+22.96ms"
-      - "🇨🇦 CA🇨🇦+|+51.79.85.185-8118+|+25.06ms"
       - "🇨🇦 CA🇨🇦+|+51.222.200.165-5000+|+23.27ms"
       - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+27.81ms"
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+28.76ms"
-      - "🇨🇦 CA🇨🇦+|+134.195.198.163-443+|+20.95ms"
       - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+68.03ms"
+      - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+25.25ms"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
@@ -1012,16 +1014,14 @@ proxy-groups:
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.155.113:5601"
-      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA98|3.2MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA100|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA101|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA103|2.7MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 Canada [TG]"
+      - "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 Canada 🇨🇦"
       - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
@@ -1034,28 +1034,30 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇨🇦 REALITY|CA🇨🇦 | 66.70.179.198-2053 | 23.02ms"
-      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
-      - "🇨🇦 🆔surfboardv2ray 🔓 VM-TCP-N/A ❔ XX 33ms"
-      - "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
-      - "🇨🇦 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 33ms"
-      - "🇨🇦 vmess-23.162.200.198:18000"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 Canada 🇨🇦"
+      - "🇨🇦 Canada 🇨🇦-1"
+      - "🇨🇦 Canada 🇨🇦-2"
+      - "🇨🇦 Canada 🇨🇦-3"
+      - "🇨🇦 Canada 🇨🇦-4"
+      - "🇨🇦 Canada 🇨🇦-5"
+      - "🇨🇦 Canada 🇨🇦-6"
+      - "🇨🇦 Canada 🇨🇦-7"
+      - "🇨🇦 Canada 🇨🇦-8"
+      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 13.5ms"
       - "🇨🇦 US🇺🇸 | avgobeat.org-443 | 134.27ms"
       - "🇨🇦 US🇺🇸 | google.com-80 | 5.06ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.141.125-445+|+24.78ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.12.127-445+|+22.92ms"
-      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+25.34ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.136.236-8882+|+29.03ms"
+      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 16.17ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
       - "🇨🇦 CA🇨🇦+|+51.222.155.32-5003+|+22.96ms"
-      - "🇨🇦 CA🇨🇦+|+51.79.85.185-8118+|+25.06ms"
       - "🇨🇦 CA🇨🇦+|+51.222.200.165-5000+|+23.27ms"
       - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+27.81ms"
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+28.76ms"
-      - "🇨🇦 CA🇨🇦+|+134.195.198.163-443+|+20.95ms"
       - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+68.03ms"
+      - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+25.25ms"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
@@ -1067,16 +1069,14 @@ proxy-groups:
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.155.113:5601"
-      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA98|3.2MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA100|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA101|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA103|2.7MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 Canada [TG]"
+      - "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 Canada 🇨🇦"
       - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
@@ -1090,28 +1090,30 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇨🇦 REALITY|CA🇨🇦 | 66.70.179.198-2053 | 23.02ms"
-      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
-      - "🇨🇦 🆔surfboardv2ray 🔓 VM-TCP-N/A ❔ XX 33ms"
-      - "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
-      - "🇨🇦 🆔v2ray1_ng 🔒 SS-TCP-TLS ❔ XX 33ms"
-      - "🇨🇦 vmess-23.162.200.198:18000"
+      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🔒 VL-WS-NA 🇨🇦 CA-23.227.39.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-23.227.60.30:8880"
       - "🇨🇦 🔒 VL-WS-NONE 🇨🇦 CA-51.222.158.206:80"
+      - "🇨🇦 Canada 🇨🇦"
+      - "🇨🇦 Canada 🇨🇦-1"
+      - "🇨🇦 Canada 🇨🇦-2"
+      - "🇨🇦 Canada 🇨🇦-3"
+      - "🇨🇦 Canada 🇨🇦-4"
+      - "🇨🇦 Canada 🇨🇦-5"
+      - "🇨🇦 Canada 🇨🇦-6"
+      - "🇨🇦 Canada 🇨🇦-7"
+      - "🇨🇦 Canada 🇨🇦-8"
+      - "🇨🇦 CA🇨🇦 | 23.162.200.198-18000 | 13.5ms"
       - "🇨🇦 US🇺🇸 | avgobeat.org-443 | 134.27ms"
       - "🇨🇦 US🇺🇸 | google.com-80 | 5.06ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.141.125-445+|+24.78ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.12.127-445+|+22.92ms"
-      - "🇨🇦 CA🇨🇦+|+192.99.151.230-8388+|+25.34ms"
-      - "🇨🇦 CA🇨🇦+|+51.222.136.236-8882+|+29.03ms"
+      - "🇨🇦 CA🇨🇦 | 134.195.196.211-18000 | 16.17ms"
+      - "🇨🇦 CA🇨🇦 | ov-canada1.09vpn.com-8443 | 138.74ms"
       - "🇨🇦 CA🇨🇦+|+51.222.155.32-5003+|+22.96ms"
-      - "🇨🇦 CA🇨🇦+|+51.79.85.185-8118+|+25.06ms"
       - "🇨🇦 CA🇨🇦+|+51.222.200.165-5000+|+23.27ms"
       - "🇨🇦 CA🇨🇦+|+15.235.57.6-8080+|+27.81ms"
       - "🇨🇦 CA🇨🇦+|+54.39.96.233-8080+|+28.76ms"
-      - "🇨🇦 CA🇨🇦+|+134.195.198.163-443+|+20.95ms"
       - "🇨🇦 CA🇨🇦+|+canada.vpnserverhub.com-1234+|+68.03ms"
+      - "🇨🇦 CA🇨🇦+|+198.100.154.175-8080+|+25.25ms"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-45.154.204.7:990"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-72.10.173.91:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-138.197.141.58:8080"
@@ -1123,16 +1125,14 @@ proxy-groups:
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-38.113.188.118:1080"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-142.4.216.225:443"
       - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-185.156.47.97:9443"
-      - "🇨🇦 🔒 SS-TCP-NA 🇨🇦 CA-51.222.155.113:5601"
-      - "🇨🇦 🔒 VL-XHTTP-TLS 🇨🇦 CA-138.113.91.95:443"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA98|3.2MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA100|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA101|2.8MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 🇨🇦 | @WhiteDNS | CA103|2.7MB/s|DNSOK|GPT⁺-CA"
       - "🇨🇦 Canada [TG]"
+      - "🇨🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 34ms"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-66.70.179.124:443"
       - "🇨🇦 🔒 VL-RAW-RLT 🇨🇦 CA-158.69.112.254:443"
-      - "🇨🇦 Canada 🇨🇦"
       - "🇨🇦 238-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 239-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
       - "🇨🇦 240-🇨🇦 CA tcp-reality ✂️@GheychiAmoozesh"
