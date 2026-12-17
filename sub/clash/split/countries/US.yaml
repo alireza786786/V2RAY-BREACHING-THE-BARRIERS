@@ -5808,13 +5808,6 @@ proxies:
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "vpn-hk-004.fastervpn.world"
     skip-cert-verify: true
-  - name: "🇺🇸 Hong Kong 🇭🇰-1"
-    type: "hysteria2"
-    server: "vpn-hk-004.fastervpn.world"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "vpn-hk-004.fastervpn.world"
-    skip-cert-verify: true
   - name: "🇺🇸 United States 🇺🇸-105"
     type: "hysteria2"
     server: "47.89.232.46"
@@ -7336,6 +7329,17 @@ proxies:
     client-fingerprint: "safari"
     alpn:
       - "h3"
+      - "h2"
+  - name: "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 135.98ms"
+    type: "vless"
+    server: "url.valuenethealth.ir"
+    port: 443
+    uuid: "f794ac7e-c5c9-0603-cc3e-edc9879942da"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "sni.valuenethealth.ir"
+    alpn:
       - "h2"
   - name: "🇺🇸 US🇺🇸 | Zmaoz.Faculty.Ucdavis.Edu-443 | 20.78ms"
     type: "vless"
@@ -8970,6 +8974,17 @@ proxies:
     ws-opts:
       headers:
         Host: "copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net."
+  - name: "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 262.88ms"
+    type: "vless"
+    server: "url.valuenethealth.ir"
+    port: 443
+    uuid: "152ed3d9-5311-1a3f-6221-f7273a0d2ec6"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "sni.valuenethealth.ir"
+    alpn:
+      - "h2"
   - name: "🇺🇸 RELAY🚩 | jghj-4yv.pages.dev-2083 | 19.1ms"
     type: "vless"
     server: "162.159.158.225"
@@ -10065,19 +10080,6 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: true
-  - name: "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-176.126.122.121:443"
-    type: "vless"
-    server: "176.126.122.121"
-    port: 443
-    uuid: "1f07fc53-e01c-454d-8af5-df641bd36221"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cdn2.worldoftanks.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -10531,7 +10533,6 @@ proxy-groups:
       - "🇺🇸 Germany 🇩🇪"
       - "🇺🇸 United States 🇺🇸-104"
       - "🇺🇸 Hong Kong 🇭🇰"
-      - "🇺🇸 Hong Kong 🇭🇰-1"
       - "🇺🇸 United States 🇺🇸-105"
       - "🇺🇸 United States 🇺🇸-106"
       - "🇺🇸 United States 🇺🇸-107"
@@ -10666,6 +10667,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 25.87ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.46ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 5.53ms"
+      - "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 135.98ms"
       - "🇺🇸 US🇺🇸 | Zmaoz.Faculty.Ucdavis.Edu-443 | 20.78ms"
       - "🇺🇸 RELAY🚩 | pcloud.z-tas.com-2096 | 82.79ms"
       - "🇺🇸 US🇺🇸 | speedtest.net-443 | 5.79ms"
@@ -10792,6 +10794,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | 3h-unitedstates1.09vpn.com-80 | 86.47ms"
       - "🇺🇸 US🇺🇸 | uni04.up.railway.app-443 | 45.12ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 4.09ms"
+      - "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 262.88ms"
       - "🇺🇸 RELAY🚩 | jghj-4yv.pages.dev-2083 | 19.1ms"
       - "🇺🇸 RELAY🚩 | kakoolnews.hellowhatnow.workers.dev-443 | 38.75ms"
       - "🇺🇸 US🇺🇸 | live.skornorth.com-443 | 25.38ms"
@@ -10891,7 +10894,6 @@ proxy-groups:
       - "🇺🇸 🔒 SS-TCP-NA 🇺🇸 US-107.155.57.51:8080"
       - "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-148.135.208.211:24471"
       - "🇺🇸 🔒 SS-TCP-NA 🇺🇸 US-107.151.182.253:8080"
-      - "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-176.126.122.121:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -11339,7 +11341,6 @@ proxy-groups:
       - "🇺🇸 Germany 🇩🇪"
       - "🇺🇸 United States 🇺🇸-104"
       - "🇺🇸 Hong Kong 🇭🇰"
-      - "🇺🇸 Hong Kong 🇭🇰-1"
       - "🇺🇸 United States 🇺🇸-105"
       - "🇺🇸 United States 🇺🇸-106"
       - "🇺🇸 United States 🇺🇸-107"
@@ -11474,6 +11475,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 25.87ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.46ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 5.53ms"
+      - "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 135.98ms"
       - "🇺🇸 US🇺🇸 | Zmaoz.Faculty.Ucdavis.Edu-443 | 20.78ms"
       - "🇺🇸 RELAY🚩 | pcloud.z-tas.com-2096 | 82.79ms"
       - "🇺🇸 US🇺🇸 | speedtest.net-443 | 5.79ms"
@@ -11600,6 +11602,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | 3h-unitedstates1.09vpn.com-80 | 86.47ms"
       - "🇺🇸 US🇺🇸 | uni04.up.railway.app-443 | 45.12ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 4.09ms"
+      - "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 262.88ms"
       - "🇺🇸 RELAY🚩 | jghj-4yv.pages.dev-2083 | 19.1ms"
       - "🇺🇸 RELAY🚩 | kakoolnews.hellowhatnow.workers.dev-443 | 38.75ms"
       - "🇺🇸 US🇺🇸 | live.skornorth.com-443 | 25.38ms"
@@ -11699,7 +11702,6 @@ proxy-groups:
       - "🇺🇸 🔒 SS-TCP-NA 🇺🇸 US-107.155.57.51:8080"
       - "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-148.135.208.211:24471"
       - "🇺🇸 🔒 SS-TCP-NA 🇺🇸 US-107.151.182.253:8080"
-      - "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-176.126.122.121:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -12148,7 +12150,6 @@ proxy-groups:
       - "🇺🇸 Germany 🇩🇪"
       - "🇺🇸 United States 🇺🇸-104"
       - "🇺🇸 Hong Kong 🇭🇰"
-      - "🇺🇸 Hong Kong 🇭🇰-1"
       - "🇺🇸 United States 🇺🇸-105"
       - "🇺🇸 United States 🇺🇸-106"
       - "🇺🇸 United States 🇺🇸-107"
@@ -12283,6 +12284,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | cdn.akamai.steamstatic.com-443 | 25.87ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 9.46ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 5.53ms"
+      - "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 135.98ms"
       - "🇺🇸 US🇺🇸 | Zmaoz.Faculty.Ucdavis.Edu-443 | 20.78ms"
       - "🇺🇸 RELAY🚩 | pcloud.z-tas.com-2096 | 82.79ms"
       - "🇺🇸 US🇺🇸 | speedtest.net-443 | 5.79ms"
@@ -12409,6 +12411,7 @@ proxy-groups:
       - "🇺🇸 US🇺🇸 | 3h-unitedstates1.09vpn.com-80 | 86.47ms"
       - "🇺🇸 US🇺🇸 | uni04.up.railway.app-443 | 45.12ms"
       - "🇺🇸 US🇺🇸 | firefox.com-443 | 4.09ms"
+      - "🇺🇸 US🇺🇸 | sni.valuenethealth.ir-443 | 262.88ms"
       - "🇺🇸 RELAY🚩 | jghj-4yv.pages.dev-2083 | 19.1ms"
       - "🇺🇸 RELAY🚩 | kakoolnews.hellowhatnow.workers.dev-443 | 38.75ms"
       - "🇺🇸 US🇺🇸 | live.skornorth.com-443 | 25.38ms"
@@ -12508,7 +12511,6 @@ proxy-groups:
       - "🇺🇸 🔒 SS-TCP-NA 🇺🇸 US-107.155.57.51:8080"
       - "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-148.135.208.211:24471"
       - "🇺🇸 🔒 SS-TCP-NA 🇺🇸 US-107.151.182.253:8080"
-      - "🇺🇸 🔒 VL-TCP-RLT 🇺🇸 US-176.126.122.121:443"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
