@@ -527,14 +527,22 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇸🇪 🔒 VL-TCP-NONE 🇸🇪 SE-51.21.127.61:443"
-    type: "vless"
-    server: "51.21.127.61"
-    port: 443
-    uuid: "59dcf86b-3174-4ea4-83a3-307b618554d2"
+  - name: "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
+    type: "hysteria2"
+    server: "nl.angelinavpn.com"
+    port: 14443
+    password: "7ce0ea0c-34d8-4e4b-b4ed-cac22487e158"
+    sni: "top8hs.online"
+    skip-cert-verify: true
+  - name: "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
+    type: "trojan"
+    server: "45.15.140.107"
+    port: 19106
+    password: "tSk5LQoJr7F.WnRsUM4hT"
     udp: true
-    tls: false
+    tls: true
     network: "tcp"
+    servername: "binaryboots.algorithmblanket.click"
   - name: "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.20:443"
     type: "vless"
     server: "89.144.39.20"
@@ -549,14 +557,6 @@ proxies:
       - "h2"
       - "http/1.1"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
-    type: "vless"
-    server: "62.182.195.45"
-    port: 8378
-    uuid: "bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2"
-    udp: true
-    tls: false
-    network: "xhttp"
   - name: "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
     type: "vless"
     server: "79.127.249.221"
@@ -707,81 +707,6 @@ proxies:
       - "h2"
       - "http/1.1"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇪 Sweden 🇸🇪"
-    type: "ss"
-    server: "138.199.55.243"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇸🇪 United States 🇺🇸"
-    type: "vless"
-    server: "48.102.143.203"
-    port: 8443
-    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.oxaeprivett.online"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk"
-      short-id: "a1b2c3d4e5f601"
-  - name: "🇸🇪 Sweden 🇸🇪-1"
-    type: "vless"
-    server: "62.93.166.168"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇪 Sweden 🇸🇪-2"
-    type: "vless"
-    server: "136.148.214.36"
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
-      short-id: "5d790b096b251cd7"
-  - name: "🇸🇪 United States 🇺🇸-1"
-    type: "vless"
-    server: "48.102.143.203"
-    port: 2223
-    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "www.oxaeprivett.online"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "nHfdUamQNwmHejyJvMyQvvqI2sBfkX_g4YfJfIOxGCU"
-      short-id: "a1b2c3d4e5f603"
-  - name: "🇸🇪 Sweden 🇸🇪-3"
-    type: "hysteria2"
-    server: "50.7.38.243"
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    sni: "promo.betust.net"
-    skip-cert-verify: true
-  - name: "🇸🇪 Sweden 🇸🇪-4"
-    type: "hysteria2"
-    server: "promo.betust.net"
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    sni: "promo.betust.net"
-    skip-cert-verify: true
   - name: "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
     type: "trojan"
     server: "201.58.187.107"
@@ -793,143 +718,76 @@ proxies:
     servername: "sw100.marshonet.store"
     grpc-opts:
       grpc-service-name: "trgrpc"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
-    type: "vless"
-    server: "get.jarbook.net"
-    port: 443
-    uuid: "dd5bed0b-ee77-481b-9f2c-250a632ddd9f"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "get.jarbook.net"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "BIy6H-jndn24Ukyw83ML8LDB1HL8WLJmfCADEy8lzVs"
-      short-id: "c6f97313"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
-    type: "vless"
-    server: "get.jarbook.net"
-    port: 443
-    uuid: "dd5bed0b-ee77-481b-9f2c-250a632ddd9f"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "get.jarbook.net"
-    client-fingerprint: "ios"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "BIy6H-jndn24Ukyw83ML8LDB1HL8WLJmfCADEy8lzVs"
-      short-id: "c6f97313"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 94.185.83.38-443 | 141.43ms"
-    type: "vless"
-    server: "94.185.83.38"
-    port: 443
-    uuid: "c1e03378-a52a-0002-898a-1edd57c26ed5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "brointelengence.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
-      short-id: "1c3e8241a8743df9"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
-    type: "vless"
-    server: "48.102.143.105"
+  - name: "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+    type: "trojan"
+    server: "77.221.138.199"
     port: 8443
-    uuid: "bf4a73fb-a07f-4e76-9d60-254347aebea1"
+    password: "humanity"
     udp: true
     tls: true
-    network: "grpc"
-    servername: "chatgpt.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I"
-    grpc-opts:
-      grpc-service-name: "api"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
+    network: "ws"
+    servername: "www.calmlunch.com"
+    ws-opts:
+      path: "/assignment"
+  - name: "🇸🇪 🔒 VL-TCP-NA 🇸🇪 SE-51.21.127.61:443"
     type: "vless"
-    server: "fngpya-se.happy-cozy.com"
+    server: "51.21.127.61"
     port: 443
-    uuid: "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928"
+    uuid: "59dcf86b-3174-4ea4-83a3-307b618554d2"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-138.199.55.243:19999"
+    type: "ss"
+    server: "138.199.55.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-46.246.97.245:2340"
+    type: "ss"
+    server: "46.246.97.245"
+    port: 2340
+    cipher: "chacha20-ietf-poly1305"
+    password: "kBFk3Fpg6kxkjxi5RHSsRk"
+    udp: true
+  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
+    type: "vless"
+    server: "138.199.55.246"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     network: "tcp"
-    servername: "deepl.com"
-    client-fingerprint: "firefox"
+    servername: "cloudflare.com"
+    client-fingerprint: "edge"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "PDEDIOsSeIfbkcl_EE3wxkPIFWjMVZ3x3FZFNn7VKkU"
-      short-id: "f1953d9ab1b909"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 136.148.213.56-443 | 129.55ms"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
+    type: "vmess"
+    server: "62.93.166.184"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
     type: "vless"
-    server: "136.148.213.56"
-    port: 443
-    uuid: "aa6585db-b3fc-471b-9bff-3edbf7d24151"
+    server: "62.93.166.168"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     network: "tcp"
-    servername: "e9cc2et.se-p1.hopnode.icu"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8"
-      short-id: "a712c20c9ae9fc24"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
-    type: "vless"
-    server: "31.77.144.255"
-    port: 8444
-    uuid: "95580a09-cce7-4b62-af74-a514083ba9e4"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "www.amd.com"
-    client-fingerprint: "safari"
-    reality-opts:
-      public-key: "jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ"
-      short-id: "635a76c25a4b1820"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
-    type: "vless"
-    server: "88.216.130.35"
-    port: 443
-    uuid: "8b557c27-da14-4947-92d5-bbb75283c1b4"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "store.shiftsforge.com"
-    reality-opts:
-      public-key: "YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg"
-      short-id: "1ffa7edc68cbee82"
-    grpc-opts:
-      grpc-service-name: "sync.v1.RelayService"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
-    type: "vless"
-    server: "51.20.142.65"
-    port: 42761
-    uuid: "80568fe0-1f53-434d-a276-a8b7f5776a2d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "aws.amazon.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "xV_dmUCCEnnCj75ZXeHMjFR9qjcblRvFeXgxa55RbE4"
-      short-id: "18"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 179.253.154.154-443 | 138.97ms"
-    type: "vless"
-    server: "179.253.154.154"
-    port: 443
-    uuid: "75fd076a-5374-466d-a41e-2c24ca577351"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "reeltiles.com"
-    client-fingerprint: "qq"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo"
-      short-id: "041a595c72d82db0"
-  - name: "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
     type: "vless"
     server: "62.93.166.155"
     port: 52014
@@ -938,25 +796,48 @@ proxies:
     tls: true
     network: "tcp"
     servername: "cloudflare.com"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
-    type: "ss"
-    server: "45.159.13.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
+    type: "vless"
+    server: "31.77.144.255"
+    port: 8444
+    uuid: "95580a09-cce7-4b62-af74-a514083ba9e4"
     udp: true
-  - name: "🇸🇪 SE🇸🇪+|+46.246.97.245-2340+|+120.51ms"
-    type: "ss"
-    server: "46.246.97.245"
-    port: 2340
-    cipher: "chacha20-ietf-poly1305"
-    password: "kBFk3Fpg6kxkjxi5RHSsRk"
+    tls: true
+    network: "xhttp"
+    servername: "www.amd.com"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ"
+      short-id: "635a76c25a4b1820"
+  - name: "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
+    type: "vless"
+    server: "buds.samesung.tr"
+    port: 3081
+    uuid: "6e044ac9-c419-45e3-920b-7342c59684ed"
     udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+    type: "vless"
+    server: "buds.samesung.tr"
+    port: 16400
+    uuid: "6e044ac9-c419-45e3-920b-7342c59684ed"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
+    type: "vless"
+    server: "62.182.195.45"
+    port: 8378
+    uuid: "bb6ce925-d8ca-4e5b-b6cd-deee7d661fc2"
+    udp: true
+    tls: false
+    network: "xhttp"
   - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443"
     type: "vless"
     server: "84.32.154.73"
@@ -1055,6 +936,19 @@ proxies:
     reality-opts:
       public-key: "6eTNHX_npN0Aque_9DzrUuEAG9l3BPwYYWHCYj4v-2U"
       short-id: "fa25a553"
+  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-136.148.213.56:443"
+    type: "vless"
+    server: "136.148.213.56"
+    port: 443
+    uuid: "aa6585db-b3fc-471b-9bff-3edbf7d24151"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "e9cc2et.se-p1.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8"
+      short-id: "a712c20c9ae9fc24"
   - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.155:52014"
     type: "vless"
     server: "62.93.166.155"
@@ -1091,79 +985,101 @@ proxies:
     tls: true
     network: "tcp"
     servername: "reeltiles.com"
+    client-fingerprint: "qq"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo"
       short-id: "041a595c72d82db0"
-  - name: "🇸🇪 🇸🇪 | @WhiteDNS | SE32|5.8MB/s|DNSOK|GPT⁺-SE"
+  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443-1"
+    type: "vless"
+    server: "179.253.154.154"
+    port: 443
+    uuid: "75fd076a-5374-466d-a41e-2c24ca577351"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "reeltiles.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo"
+      short-id: "041a595c72d82db0"
+  - name: "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443-1"
+    type: "vless"
+    server: "94.185.83.38"
+    port: 443
+    uuid: "c1e03378-a52a-0002-898a-1edd57c26ed5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "brointelengence.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY"
+      short-id: "1c3e8241a8743df9"
+  - name: "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
     type: "ss"
-    server: "45.159.13.18"
+    server: "45.159.13.9"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-    type: "trojan"
-    server: "77.221.138.199"
-    port: 8443
-    password: "humanity"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "www.calmlunch.com"
-    ws-opts:
-      path: "/assignment"
-  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
     type: "vless"
-    server: "138.199.55.246"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "get.jarbook.net"
+    port: 443
+    uuid: "dd5bed0b-ee77-481b-9f2c-250a632ddd9f"
     udp: true
     tls: true
     network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "edge"
+    servername: "get.jarbook.net"
+    client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
-    type: "vmess"
-    server: "62.93.166.184"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
+      public-key: "BIy6H-jndn24Ukyw83ML8LDB1HL8WLJmfCADEy8lzVs"
+      short-id: "c6f97313"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
     type: "vless"
-    server: "62.93.166.168"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "get.jarbook.net"
+    port: 443
+    uuid: "dd5bed0b-ee77-481b-9f2c-250a632ddd9f"
     udp: true
     tls: true
     network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
-    type: "vless"
-    server: "62.93.166.155"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
+    servername: "get.jarbook.net"
     client-fingerprint: "ios"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
+      public-key: "BIy6H-jndn24Ukyw83ML8LDB1HL8WLJmfCADEy8lzVs"
+      short-id: "c6f97313"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
+    type: "vless"
+    server: "48.102.143.105"
+    port: 8443
+    uuid: "bf4a73fb-a07f-4e76-9d60-254347aebea1"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "chatgpt.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I"
+    grpc-opts:
+      grpc-service-name: "api"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
+    type: "vless"
+    server: "fngpya-se.happy-cozy.com"
+    port: 443
+    uuid: "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "deepl.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "PDEDIOsSeIfbkcl_EE3wxkPIFWjMVZ3x3FZFNn7VKkU"
+      short-id: "f1953d9ab1b909"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
     type: "vless"
     server: "31.77.144.255"
     port: 8444
@@ -1172,34 +1088,58 @@ proxies:
     tls: true
     network: "xhttp"
     servername: "www.amd.com"
-    client-fingerprint: "edge"
+    client-fingerprint: "safari"
     reality-opts:
       public-key: "jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ"
       short-id: "635a76c25a4b1820"
-  - name: "🇸🇪 vmess-138.199.55.230:1270"
-    type: "vmess"
-    server: "138.199.55.230"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
     type: "vless"
-    server: "buds.samesung.tr"
-    port: 3081
-    uuid: "6e044ac9-c419-45e3-920b-7342c59684ed"
+    server: "88.216.130.35"
+    port: 443
+    uuid: "8b557c27-da14-4947-92d5-bbb75283c1b4"
     udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+    tls: true
+    network: "grpc"
+    servername: "store.shiftsforge.com"
+    reality-opts:
+      public-key: "YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg"
+      short-id: "1ffa7edc68cbee82"
+    grpc-opts:
+      grpc-service-name: "sync.v1.RelayService"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
     type: "vless"
-    server: "buds.samesung.tr"
-    port: 16400
-    uuid: "6e044ac9-c419-45e3-920b-7342c59684ed"
+    server: "51.20.142.65"
+    port: 42761
+    uuid: "80568fe0-1f53-434d-a276-a8b7f5776a2d"
     udp: true
-    tls: false
+    tls: true
     network: "tcp"
+    servername: "aws.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "xV_dmUCCEnnCj75ZXeHMjFR9qjcblRvFeXgxa55RbE4"
+      short-id: "18"
+  - name: "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
+    type: "vless"
+    server: "62.93.166.155"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇸🇪 🇸🇪 | @WhiteDNS | SE24|18.2MB/s|DNSOK|GPT⁺-SE"
+    type: "ss"
+    server: "45.159.13.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-194.238.57.185:443"
     type: "vless"
     server: "194.238.57.185"
@@ -1254,6 +1194,38 @@ proxies:
       short-id: "6b8336509ed43442"
     grpc-opts:
       grpc-service-name: "s04dbffe7"
+  - name: "🇸🇪 vmess-138.199.55.230:1270"
+    type: "vmess"
+    server: "138.199.55.230"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇸🇪 vmess-45.159.13.8:1270"
+    type: "vmess"
+    server: "45.159.13.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇸🇪 vmess-62.93.166.184:1270"
+    type: "vmess"
+    server: "62.93.166.184"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "none"
+    udp: true
+  - name: "🇸🇪 vmess-62.93.166.180:11371"
+    type: "vmess"
+    server: "62.93.166.180"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-48.102.143.203:4443"
     type: "vless"
     server: "48.102.143.203"
@@ -1306,22 +1278,74 @@ proxies:
     reality-opts:
       public-key: "VnuAoDT_z-ZWi-hGp64BIcN5dvIkgMfU9eKxpXolzUc"
       short-id: "43e7"
-  - name: "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
-    type: "hysteria2"
-    server: "nl.angelinavpn.com"
-    port: 14443
-    password: "7ce0ea0c-34d8-4e4b-b4ed-cac22487e158"
-    sni: "top8hs.online"
-    skip-cert-verify: true
-  - name: "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
-    type: "trojan"
-    server: "45.15.140.107"
-    port: 19106
-    password: "tSk5LQoJr7F.WnRsUM4hT"
+  - name: "🇸🇪 United States 🇺🇸"
+    type: "vless"
+    server: "48.102.143.203"
+    port: 8443
+    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
     udp: true
     tls: true
     network: "tcp"
-    servername: "binaryboots.algorithmblanket.click"
+    servername: "www.oxaeprivett.online"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk"
+      short-id: "a1b2c3d4e5f601"
+  - name: "🇸🇪 Sweden 🇸🇪"
+    type: "vless"
+    server: "62.93.166.168"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇸🇪 Sweden 🇸🇪-1"
+    type: "vless"
+    server: "136.148.214.36"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k"
+      short-id: "5d790b096b251cd7"
+  - name: "🇸🇪 United States 🇺🇸-1"
+    type: "vless"
+    server: "48.102.143.203"
+    port: 2223
+    uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "www.oxaeprivett.online"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "nHfdUamQNwmHejyJvMyQvvqI2sBfkX_g4YfJfIOxGCU"
+      short-id: "a1b2c3d4e5f603"
+  - name: "🇸🇪 Sweden 🇸🇪-2"
+    type: "hysteria2"
+    server: "50.7.38.243"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+  - name: "🇸🇪 Sweden 🇸🇪-3"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -1336,9 +1360,9 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇸🇪 🔒 VL-TCP-NONE 🇸🇪 SE-51.21.127.61:443"
+      - "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
+      - "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
       - "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.20:443"
-      - "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
       - "🇸🇪 🔒 VL-XHTTP-TLS 🇸🇪 SE-138.113.181.177:443"
       - "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.22:443"
@@ -1350,27 +1374,19 @@ proxy-groups:
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-109.120.155.155:444"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-177.3.209.36:443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.35:443"
-      - "🇸🇪 Sweden 🇸🇪"
-      - "🇸🇪 United States 🇺🇸"
-      - "🇸🇪 Sweden 🇸🇪-1"
-      - "🇸🇪 Sweden 🇸🇪-2"
-      - "🇸🇪 United States 🇺🇸-1"
-      - "🇸🇪 Sweden 🇸🇪-3"
-      - "🇸🇪 Sweden 🇸🇪-4"
       - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 94.185.83.38-443 | 141.43ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 136.148.213.56-443 | 129.55ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 179.253.154.154-443 | 138.97ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
-      - "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
-      - "🇸🇪 SE🇸🇪+|+46.246.97.245-2340+|+120.51ms"
+      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+      - "🇸🇪 🔒 VL-TCP-NA 🇸🇪 SE-51.21.127.61:443"
+      - "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-138.199.55.243:19999"
+      - "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-46.246.97.245:2340"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
+      - "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
+      - "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+      - "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-185.189.45.159:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-48.102.143.203:8443"
@@ -1378,29 +1394,40 @@ proxy-groups:
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443-1"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-2.56.120.58:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-136.148.213.56:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.155:52014"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.168:52014"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443"
-      - "🇸🇪 🇸🇪 | @WhiteDNS | SE32|5.8MB/s|DNSOK|GPT⁺-SE"
-      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
-      - "🇸🇪 vmess-138.199.55.230:1270"
-      - "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
-      - "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443-1"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443-1"
+      - "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
+      - "🇸🇪 🇸🇪 | @WhiteDNS | SE24|18.2MB/s|DNSOK|GPT⁺-SE"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-194.238.57.185:443"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-70.34.221.109:443"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-48.102.143.203:2223"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-109.122.201.190:8449"
+      - "🇸🇪 vmess-138.199.55.230:1270"
+      - "🇸🇪 vmess-45.159.13.8:1270"
+      - "🇸🇪 vmess-62.93.166.184:1270"
+      - "🇸🇪 vmess-62.93.166.180:11371"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-48.102.143.203:4443"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-13.53.186.220:8080"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-109.122.201.190:8448"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-51.21.53.110:34827"
-      - "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
-      - "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
+      - "🇸🇪 United States 🇺🇸"
+      - "🇸🇪 Sweden 🇸🇪"
+      - "🇸🇪 Sweden 🇸🇪-1"
+      - "🇸🇪 United States 🇺🇸-1"
+      - "🇸🇪 Sweden 🇸🇪-2"
+      - "🇸🇪 Sweden 🇸🇪-3"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1409,9 +1436,9 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇸🇪 🔒 VL-TCP-NONE 🇸🇪 SE-51.21.127.61:443"
+      - "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
+      - "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
       - "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.20:443"
-      - "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
       - "🇸🇪 🔒 VL-XHTTP-TLS 🇸🇪 SE-138.113.181.177:443"
       - "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.22:443"
@@ -1423,27 +1450,19 @@ proxy-groups:
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-109.120.155.155:444"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-177.3.209.36:443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.35:443"
-      - "🇸🇪 Sweden 🇸🇪"
-      - "🇸🇪 United States 🇺🇸"
-      - "🇸🇪 Sweden 🇸🇪-1"
-      - "🇸🇪 Sweden 🇸🇪-2"
-      - "🇸🇪 United States 🇺🇸-1"
-      - "🇸🇪 Sweden 🇸🇪-3"
-      - "🇸🇪 Sweden 🇸🇪-4"
       - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 94.185.83.38-443 | 141.43ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 136.148.213.56-443 | 129.55ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 179.253.154.154-443 | 138.97ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
-      - "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
-      - "🇸🇪 SE🇸🇪+|+46.246.97.245-2340+|+120.51ms"
+      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+      - "🇸🇪 🔒 VL-TCP-NA 🇸🇪 SE-51.21.127.61:443"
+      - "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-138.199.55.243:19999"
+      - "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-46.246.97.245:2340"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
+      - "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
+      - "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+      - "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-185.189.45.159:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-48.102.143.203:8443"
@@ -1451,29 +1470,40 @@ proxy-groups:
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443-1"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-2.56.120.58:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-136.148.213.56:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.155:52014"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.168:52014"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443"
-      - "🇸🇪 🇸🇪 | @WhiteDNS | SE32|5.8MB/s|DNSOK|GPT⁺-SE"
-      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
-      - "🇸🇪 vmess-138.199.55.230:1270"
-      - "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
-      - "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443-1"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443-1"
+      - "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
+      - "🇸🇪 🇸🇪 | @WhiteDNS | SE24|18.2MB/s|DNSOK|GPT⁺-SE"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-194.238.57.185:443"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-70.34.221.109:443"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-48.102.143.203:2223"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-109.122.201.190:8449"
+      - "🇸🇪 vmess-138.199.55.230:1270"
+      - "🇸🇪 vmess-45.159.13.8:1270"
+      - "🇸🇪 vmess-62.93.166.184:1270"
+      - "🇸🇪 vmess-62.93.166.180:11371"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-48.102.143.203:4443"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-13.53.186.220:8080"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-109.122.201.190:8448"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-51.21.53.110:34827"
-      - "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
-      - "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
+      - "🇸🇪 United States 🇺🇸"
+      - "🇸🇪 Sweden 🇸🇪"
+      - "🇸🇪 Sweden 🇸🇪-1"
+      - "🇸🇪 United States 🇺🇸-1"
+      - "🇸🇪 Sweden 🇸🇪-2"
+      - "🇸🇪 Sweden 🇸🇪-3"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1483,9 +1513,9 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇸🇪 🔒 VL-TCP-NONE 🇸🇪 SE-51.21.127.61:443"
+      - "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
+      - "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
       - "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.20:443"
-      - "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-79.127.249.221:8443"
       - "🇸🇪 🔒 VL-XHTTP-TLS 🇸🇪 SE-138.113.181.177:443"
       - "🇸🇪 🔒 VL-RAW-TLS 🇸🇪 SE-89.144.39.22:443"
@@ -1497,27 +1527,19 @@ proxy-groups:
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-109.120.155.155:444"
       - "🇸🇪 🔒 VL-WS-TLS 🇸🇪 SE-177.3.209.36:443"
       - "🇸🇪 🔒 VL-TCP-TLS 🇸🇪 SE-143.246.199.35:443"
-      - "🇸🇪 Sweden 🇸🇪"
-      - "🇸🇪 United States 🇺🇸"
-      - "🇸🇪 Sweden 🇸🇪-1"
-      - "🇸🇪 Sweden 🇸🇪-2"
-      - "🇸🇪 United States 🇺🇸-1"
-      - "🇸🇪 Sweden 🇸🇪-3"
-      - "🇸🇪 Sweden 🇸🇪-4"
       - "🇸🇪 🔒 TR-GRPC-TLS 🇸🇪 SE-201.58.187.107:8228"
-      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 94.185.83.38-443 | 141.43ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 136.148.213.56-443 | 129.55ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 179.253.154.154-443 | 138.97ms"
-      - "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
-      - "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
-      - "🇸🇪 SE🇸🇪+|+46.246.97.245-2340+|+120.51ms"
+      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
+      - "🇸🇪 🔒 VL-TCP-NA 🇸🇪 SE-51.21.127.61:443"
+      - "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-138.199.55.243:19999"
+      - "🇸🇪 🔒 SS-TCP-NA 🇸🇪 SE-46.246.97.245:2340"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
+      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
+      - "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
+      - "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+      - "🇸🇪 🔒 VL-XHTTP-NONE 🇸🇪 SE-62.182.195.45:8378"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-185.189.45.159:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-48.102.143.203:8443"
@@ -1525,29 +1547,40 @@ proxy-groups:
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-84.32.154.73:443-1"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-2.56.120.58:443"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-136.148.213.56:443"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.155:52014"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-62.93.166.168:52014"
       - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443"
-      - "🇸🇪 🇸🇪 | @WhiteDNS | SE32|5.8MB/s|DNSOK|GPT⁺-SE"
-      - "🇸🇪 🔒 TR-WS-NA 🇸🇪 SE-77.221.138.199:8443"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇹🇷』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇪』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇬🇧』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇫🇮』"
-      - "🇸🇪 🆔️ | @Eag1e_YT『🇸🇰』"
-      - "🇸🇪 vmess-138.199.55.230:1270"
-      - "🇸🇪 🆔soskeynet 🔓 VL-TCP-N/A 🇸🇪 SE 145ms"
-      - "🇸🇪 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 223ms"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-179.253.154.154:443-1"
+      - "🇸🇪 🔒 VL-TCP-RLT 🇸🇪 SE-94.185.83.38:443-1"
+      - "🇸🇪 SE🇸🇪+|+45.159.13.9-19999+|+138.66ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 191.29ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | get.jarbook.net-443 | 169.17ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 48.102.143.105-8443 | 129.6ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | fngpya-se.happy-cozy.com-443 | 175.84ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 31.77.144.255-8444 | 139.75ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 88.216.130.35-443 | 138.51ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 51.20.142.65-42761 | 148.3ms"
+      - "🇸🇪 REALITY|SE🇸🇪 | 62.93.166.155-52014 | 138.5ms"
+      - "🇸🇪 🇸🇪 | @WhiteDNS | SE24|18.2MB/s|DNSOK|GPT⁺-SE"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-194.238.57.185:443"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-70.34.221.109:443"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-48.102.143.203:2223"
       - "🇸🇪 🔒 VL-GRPC-RLT 🇸🇪 SE-109.122.201.190:8449"
+      - "🇸🇪 vmess-138.199.55.230:1270"
+      - "🇸🇪 vmess-45.159.13.8:1270"
+      - "🇸🇪 vmess-62.93.166.184:1270"
+      - "🇸🇪 vmess-62.93.166.180:11371"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-48.102.143.203:4443"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-13.53.186.220:8080"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-109.122.201.190:8448"
       - "🇸🇪 🔒 VL-XHTTP-RLT 🇸🇪 SE-51.21.53.110:34827"
-      - "🇸🇪 092-🇳🇱 NL tls ✂️@GheychiAmoozesh"
-      - "🇸🇪 192-tcp-tls ✂️@GheychiAmoozesh"
+      - "🇸🇪 United States 🇺🇸"
+      - "🇸🇪 Sweden 🇸🇪"
+      - "🇸🇪 Sweden 🇸🇪-1"
+      - "🇸🇪 United States 🇺🇸-1"
+      - "🇸🇪 Sweden 🇸🇪-2"
+      - "🇸🇪 Sweden 🇸🇪-3"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

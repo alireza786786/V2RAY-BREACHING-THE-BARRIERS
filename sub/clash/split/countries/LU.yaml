@@ -527,20 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
-    type: "vless"
-    server: "107.189.2.206"
-    port: 8443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
   - name: "🇱🇺 🔒 TR-TCP-TLS 🇱🇺 LU-85.234.79.159:443"
     type: "trojan"
     server: "85.234.79.159"
@@ -563,19 +549,20 @@ proxies:
       path: "/assignment"
       headers:
         Host: "www.volumeroot.com"
-  - name: "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+  - name: "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
     type: "vless"
-    server: "158.173.198.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "107.189.2.206"
+    port: 8443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
   - name: "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms"
     type: "vless"
     server: "85.234.84.227"
@@ -603,6 +590,35 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+    type: "vless"
+    server: "158.173.198.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇱🇺 vmess-158.173.198.6:11371"
+    type: "vmess"
+    server: "158.173.198.6"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇱🇺 vmess-158.173.198.8:1270"
+    type: "vmess"
+    server: "158.173.198.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -617,12 +633,14 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
       - "🇱🇺 🔒 TR-TCP-TLS 🇱🇺 LU-85.234.79.159:443"
       - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
-      - "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 99ms"
+      - "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+      - "🇱🇺 vmess-158.173.198.6:11371"
+      - "🇱🇺 vmess-158.173.198.8:1270"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -631,12 +649,14 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
       - "🇱🇺 🔒 TR-TCP-TLS 🇱🇺 LU-85.234.79.159:443"
       - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
-      - "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 99ms"
+      - "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+      - "🇱🇺 vmess-158.173.198.6:11371"
+      - "🇱🇺 vmess-158.173.198.8:1270"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -646,12 +666,14 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
       - "🇱🇺 🔒 TR-TCP-TLS 🇱🇺 LU-85.234.79.159:443"
       - "🇱🇺 🔒 TR-WS-TLS 🇱🇺 LU-188.42.145.180:443"
-      - "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+      - "🇱🇺 🔒 VL-WS-TLS 🇱🇺 LU-107.189.2.206:8443"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 139ms"
       - "🇱🇺 🆔ar14n24b 🔒 VL-TCP- ❔ XX 99ms"
+      - "🇱🇺 REALITY|LU🇱🇺 | 158.173.198.7-52014 | 121.17ms"
+      - "🇱🇺 vmess-158.173.198.6:11371"
+      - "🇱🇺 vmess-158.173.198.8:1270"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

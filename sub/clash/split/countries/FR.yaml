@@ -527,16 +527,125 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+  - name: "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+    type: "hysteria"
+    server: "62.210.124.132"
+    port: 24667
+    protocol: "udp"
+    up: "50 Mbps"
+    down: "100 Mbps"
+    auth_str: "dongtaiwang.com"
+    sni: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+    type: "hysteria"
+    server: "62.210.70.191"
+    port: 24667
+    protocol: "udp"
+    up: "50 Mbps"
+    down: "100 Mbps"
+    auth_str: "dongtaiwang.com"
+    sni: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+    type: "hysteria"
+    server: "163.172.117.163"
+    port: 36699
+    protocol: "udp"
+    up: "50 Mbps"
+    down: "100 Mbps"
+    auth_str: "dongtaiwang.com"
+    sni: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+  - name: "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+    type: "anytls"
+    server: "ip5.934618.xyz"
+    port: 23550
+    password: "dongtaiwang.com"
+    servername: "ip5.934618.xyz"
+  - name: "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
     type: "vless"
-    server: "152.228.162.19"
-    port: 80
-    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    server: "78.17.208.185"
+    port: 8444
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
     udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
+    tls: true
+    network: "grpc"
+    servername: "78-17-208-185.sslip.io"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "ptE6ekYzSwe-1I300pZFUKuDyHHuoj6Cn6DgjnHSb0o"
+      short-id: "3db7a121449d89da"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "157.173.127.225"
+    port: 443
+    uuid: "11beaf11-726d-4c11-8ce9-27308c1c608c"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "analytics.google.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "v3EwzA9RIIh5Ndxm-gypRY6RCJhOpQ-2WO7KaH8nsC8"
+      short-id: "eab26c4a32"
+  - name: "🇫🇷 217-ws ✂️@GheychiAmoozesh"
+    type: "vmess"
+    server: "5.196.29.123"
+    port: 2082
+    uuid: "112ac36f-3f53-4e26-8371-d25c028e1b9a"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 245-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "145.223.68.58"
+    port: 443
+    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
+      short-id: "a44ff7d2e80213c2"
+  - name: "🇫🇷 246-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "145.223.68.58"
+    port: 443
+    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
+      short-id: "a44ff7d2e80213c2"
+  - name: "🇫🇷 247-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+    type: "vless"
+    server: "145.223.68.58"
+    port: 443
+    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
+      short-id: "a44ff7d2e80213c2"
   - name: "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053"
     type: "vless"
     server: "173.249.12.48"
@@ -546,37 +655,13 @@ proxies:
     tls: true
     network: "ws"
     servername: "d-de7.mixerobxod.site"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     alpn:
       - "http/1.1"
     ws-opts:
       path: "/e836aaccf195"
       headers:
         Host: "d-de7.mixerobxod.site"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
-    type: "vless"
-    server: "35.181.38.160"
-    port: 22224
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
-    type: "vless"
-    server: "35.181.116.4"
-    port: 22223
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
-    type: "vless"
-    server: "83.136.209.155"
-    port: 20302
-    uuid: "ae1c12b0-df98-5f76-9adc-bd3380a3dbbd"
-    udp: true
-    tls: false
-    network: "tcp"
   - name: "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-157.173.125.214:2087"
     type: "vless"
     server: "157.173.125.214"
@@ -666,22 +751,22 @@ proxies:
       path: "/usiHjIz"
       headers:
         Host: "shazam.wbciran.com"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
+  - name: "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
     type: "vless"
-    server: "195.216.168.74"
-    port: 8080
-    uuid: "49c8cbe7-52d0-4f82-b013-9fe5d0ffe504"
+    server: "173.249.12.48"
+    port: 2053
+    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
     udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
-    type: "vless"
-    server: "35.181.116.4"
-    port: 22222
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
+    tls: true
+    network: "ws"
+    servername: "d-de7.mixerobxod.site"
+    client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/e836aaccf195"
+      headers:
+        Host: "d-de7.mixerobxod.site"
   - name: "🇫🇷 🔒 VL-WS-TLS 🏴☠️ NA-172.64.144.20:443"
     type: "http"
     server: "37.187.124.25"
@@ -689,14 +774,6 @@ proxies:
     tls: false
     username: ""
     password: ""
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
-    type: "vless"
-    server: "35.181.38.160"
-    port: 22223
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
   - name: "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-194.122.84.6:443"
     type: "vless"
     server: "194.122.84.6"
@@ -720,6 +797,59 @@ proxies:
     ws-opts:
       headers:
         Host: "mf07wzul.zibayeman.com"
+  - name: "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
+    type: "trojan"
+    server: "136.176.67.176"
+    port: 8443
+    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fr.pipewer.com"
+  - name: "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
+    type: "vless"
+    server: "141.95.29.65"
+    port: 443
+    uuid: "781b51e8-b4bd-4ae1-9e2e-e18fa3c4a28d"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "hiweb.my.id"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+  - name: "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
+    type: "vless"
+    server: "13.140.208.59"
+    port: 443
+    uuid: "90fc1519-720d-6e2e-55aa-b7fbb669fc27"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "xray-c6rgsyss-silver-comet-7.cloady.io"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/1715be03c9b073d0"
+      headers:
+        Host: "xray-c6rgsyss-silver-comet-7.cloady.io"
+  - name: "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+    type: "vless"
+    server: "152.228.162.19"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
+  - name: "🇫🇷 🔒 VM-WS-NA 🇫🇷 FR-54.37.131.126:80"
+    type: "vmess"
+    server: "54.37.131.126"
+    port: 80
+    uuid: "1e55beca-3c69-4fa7-fb1f-15c1b767435f"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.68.189.39:80"
     type: "vless"
     server: "51.68.189.39"
@@ -744,56 +874,6 @@ proxies:
       path: "/vless/"
       headers:
         Host: "v_ngfree---v_ngfree---v_ngfree---v_ngfree---v_ngfree---v_ngfree---v_ngfree---v_ngfree---v_ngfree---v_ngfree"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-62.210.91.2:23576"
-    type: "vless"
-    server: "62.210.91.2"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22222"
-    type: "vless"
-    server: "35.181.38.160"
-    port: 22222
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
-    type: "vless"
-    server: "141.95.29.65"
-    port: 443
-    uuid: "781b51e8-b4bd-4ae1-9e2e-e18fa3c4a28d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "hiweb.my.id"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22224"
-    type: "vless"
-    server: "35.181.116.4"
-    port: 22224
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
-    type: "vless"
-    server: "13.140.208.59"
-    port: 443
-    uuid: "90fc1519-720d-6e2e-55aa-b7fbb669fc27"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "xray-c6rgsyss-silver-comet-7.cloady.io"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/1715be03c9b073d0"
-      headers:
-        Host: "xray-c6rgsyss-silver-comet-7.cloady.io"
   - name: "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
     type: "vless"
     server: "51.195.119.204"
@@ -806,629 +886,7 @@ proxies:
       path: "/vless/"
       headers:
         Host: "google.com"
-  - name: "🇫🇷 France 🇫🇷"
-    type: "ss"
-    server: "167.17.64.22"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-1"
-    type: "ss"
-    server: "23.162.152.245"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "ySGkGhr2sKHV"
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-2"
-    type: "ss"
-    server: "167.17.64.175"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-3"
-    type: "ss"
-    server: "172.99.189.142"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-4"
-    type: "ss"
-    server: "167.17.64.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-5"
-    type: "ss"
-    server: "38.109.228.110"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-6"
-    type: "ss"
-    server: "23.162.152.22"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-7"
-    type: "ss"
-    server: "79.137.99.183"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-8"
-    type: "ss"
-    server: "15.237.142.154"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-9"
-    type: "ss"
-    server: "13.39.242.163"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-10"
-    type: "ss"
-    server: "35.180.44.17"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 France 🇫🇷-11"
-    type: "vless"
-    server: "62.210.91.10"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇫🇷 France 🇫🇷-12"
-    type: "vless"
-    server: "62.210.91.2"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇫🇷 France 🇫🇷-13"
-    type: "vless"
-    server: "62.210.91.2"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-  - name: "🇫🇷 France 🇫🇷-14"
-    type: "vless"
-    server: "167.17.64.176"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇷 Poland 🇵🇱"
-    type: "vless"
-    server: "54.37.136.194"
-    port: 2053
-    uuid: "9958519e-fd0b-4e73-8169-68d807f35c69"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8"
-      short-id: "c11f8da39d01266b"
-  - name: "🇫🇷 France 🇫🇷-15"
-    type: "vless"
-    server: "62.210.91.2"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇫🇷 United Kingdom 🇬🇧"
-    type: "vless"
-    server: "161.97.160.224"
-    port: 443
-    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "passport.yandex.ru"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
-      short-id: "e6"
-  - name: "🇫🇷 France 🇫🇷-16"
-    type: "hysteria2"
-    server: "62.210.124.146"
-    port: 22000
-    password: "dongtaiwang.com"
-    sni: "www.microsoft.com"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-17"
-    type: "hysteria2"
-    server: "13.36.234.11"
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "13.36.234.11"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-18"
-    type: "hysteria2"
-    server: "62.210.147.2"
-    port: 43115
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "www.microsoft.com"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-19"
-    type: "hysteria2"
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-20"
-    type: "hysteria2"
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "google.com"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-21"
-    type: "hysteria2"
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "t.me"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-22"
-    type: "hysteria2"
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "css.rbxcdn.com"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-23"
-    type: "hysteria2"
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "www.bing.com"
-    skip-cert-verify: true
-  - name: "🇫🇷 France 🇫🇷-24"
-    type: "hysteria2"
-    server: "62.210.7.139"
-    port: 60111
-    password: "github.com/Alvin9999-newpac/fanqiang"
-    sni: "bing.com"
-    skip-cert-verify: true
-  - name: "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
-    type: "vless"
-    server: "173.249.12.48"
-    port: 2053
-    uuid: "b5bf9485-f066-448d-afb6-ad4a003573cd"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "d-de7.mixerobxod.site"
-    client-fingerprint: "chrome"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/e836aaccf195"
-      headers:
-        Host: "d-de7.mixerobxod.site"
-  - name: "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
-    type: "trojan"
-    server: "136.176.67.176"
-    port: 8443
-    password: "3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fr.pipewer.com"
-  - name: "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.fortresshost.ir.-80 | 403.56ms"
-    type: "vmess"
-    server: "145.239.55.210"
-    port: 80
-    uuid: "9315d5cd-56fd-40c9-83c8-d5a26aaded8f"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
-    type: "vmess"
-    server: "135.125.134.177"
-    port: 443
-    uuid: "d4734bd8-906b-4426-b9ff-9dbc388d56da"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 RELAY🚩 | https.http.www.net.com.ramseyv2.ir.-80 | 219.03ms"
-    type: "vmess"
-    server: "57.128.164.21"
-    port: 80
-    uuid: "d94c0c3e-94cc-4177-ae6d-9a2ead84cd97"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.hesanid8.ir.-80 | 342.13ms"
-    type: "vmess"
-    server: "54.37.131.126"
-    port: 80
-    uuid: "1e55beca-3c69-4fa7-fb1f-15c1b767435f"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
-    type: "vless"
-    server: "ov-france1.09vpn.com"
-    port: 80
-    uuid: "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-      headers:
-        Host: "ov-france1.09vpn.com"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
-    type: "vless"
-    server: "us1.transitbp2systems.com"
-    port: 443
-    uuid: "f1811eb4-f1c0-11f1-992d-bae97b3a6843"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "us1.transitbp2systems.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "2hpuvlX2_GG1vbkdyEfhebRe1iafuJxB9wengVIq3l4"
-      short-id: "236306e7c1f68927"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
-    type: "vless"
-    server: "54.37.136.194"
-    port: 2053
-    uuid: "e8a432c8-5d84-49a5-b822-67ed761a58f9"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "Vemd9Jjk5xKO8qSC3g8VVagwcb4J1BcTvp86CswQC0A"
-      short-id: "50ba05992b05c1c3"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
-    type: "vless"
-    server: "ipx5.reallyclody.ir"
-    port: 2026
-    uuid: "e2510a9d-4980-4fd8-aed5-0f4d55663317"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.icloud.com"
-    client-fingerprint: "qq"
-    reality-opts:
-      public-key: "Vx3rusy36I-sHQzZo45TztNmj4EoQCWGSmx5IWU6QU4"
-      short-id: "b7c285513e6ef482"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
-    type: "vless"
-    server: "edge.bookmai.com"
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 161.97.160.224-443 | 118.48ms"
-    type: "vless"
-    server: "161.97.160.224"
-    port: 443
-    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "passport.yandex.ru"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
-      short-id: "e6"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 151.80.147.30-443 | 111.38ms"
-    type: "vless"
-    server: "151.80.147.30"
-    port: 443
-    uuid: "a1750ade-801f-4e3e-a5d2-de825771205d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "speedtest.net"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "Ij3Iz1jqht6zLOy9uI0iusTy4n1oIr7gpgTwRTtA8kY"
-      short-id: "42b395462da31c0e"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
-    type: "vless"
-    server: "54.37.75.187"
-    port: 443
-    uuid: "a0b067ac-162d-4237-956d-10b8b471d3f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.speedtest.net"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "DHsthrDRMCGcOyJd4xTce_4CCSAJZGwxCdfNrkB_Pgs"
-      short-id: "479826bdfc3eb86e"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
-    type: "vless"
-    server: "54.37.75.187"
-    port: 443
-    uuid: "a0b067ac-162d-4237-956d-10b8b471d3f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.speedtest.net"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "DHsthrDRMCGcOyJd4xTce_4CCSAJZGwxCdfNrkB_Pgs"
-      short-id: "479826bdfc3eb86e"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
-    type: "vless"
-    server: "51.91.158.180"
-    port: 443
-    uuid: "7b4b7d4e-7a53-4c0c-bd8e-9f3b1b2c7f21"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.speedtest.net"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "wwH_L9FmhJ7AyOBKm9J8YGKdVo1G-QlDEuw5-s3eGEM"
-      short-id: "9a4c7d2f8e1b6a3c"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
-    type: "vless"
-    server: "panel.jeprost.ir"
-    port: 2083
-    uuid: "7311f13c-0dae-4aec-aba1-7680d6bf9332"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.samsung.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8"
-      short-id: "aa1d1ed72c"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
-    type: "vless"
-    server: "46.105.222.153"
-    port: 8443
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "adfstat.yandex.ru"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 83.141.91.114-443 | 128.47ms"
-    type: "vless"
-    server: "83.141.91.114"
-    port: 443
-    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "addons.mozilla.org"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o"
-      short-id: "1ef51449"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 124.4ms"
-    type: "vless"
-    server: "195.216.168.101"
-    port: 9543
-    uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "storage.yandexcloud.net"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
-      short-id: "123abcdf"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
-    type: "vless"
-    server: "195.216.168.101"
-    port: 9543
-    uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "storage.yandexcloud.net"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
-      short-id: "123abcdf"
-  - name: "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
-    type: "vless"
-    server: "45.140.167.94"
-    port: 443
-    uuid: "4a5a2645-4b3a-41fe-8ad2-51907824f62d"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "sourceforge.net"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-  - name: "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
-    type: "vless"
-    server: "45.140.167.94"
-    port: 443
-    uuid: "4a5a2645-4b3a-41fe-8ad2-51907824f62d"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "sourceforge.net"
-    client-fingerprint: "chrome"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.02ms"
-    type: "vless"
-    server: "62.210.91.2"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.01ms"
-    type: "vless"
-    server: "62.210.91.2"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.10-23576 | 111.3ms"
-    type: "vless"
-    server: "62.210.91.10"
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fuck.rkn"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
-      short-id: "01"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 195.216.169.182-9543 | 123.31ms"
-    type: "vless"
-    server: "195.216.169.182"
-    port: 9543
-    uuid: "3d8554fe-5048-49cb-851c-b5f7074dd83b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "storage.yandexcloud.net"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
-      short-id: "123abcdf"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
-    type: "vless"
-    server: "se.shahankhan.ir"
-    port: 443
-    uuid: "3a01987c-3c82-410f-aee8-73a839456dfe"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ"
-      short-id: "48f26c013f"
-  - name: "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
-    type: "vless"
-    server: "62.210.24.143"
-    port: 32202
-    uuid: "28148be2-61a7-4f36-8adb-030cc9f82bd0"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "www.amazon.com"
-    reality-opts:
-      public-key: "bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc"
-      short-id: "f57d8f26"
-  - name: "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 137.25ms"
-    type: "vless"
-    server: "ov-france1.09vpn.com"
-    port: 80
-    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-      headers:
-        Host: "ov-france1.09vpn.com"
-  - name: "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
-    type: "vless"
-    server: "ov-france1.09vpn.com"
-    port: 80
-    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless/"
-  - name: "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
-    type: "trojan"
-    server: "45.76.47.77"
-    port: 443
-    password: "wkmY1R4EcP"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "google.com"
-  - name: "🇫🇷 US🇺🇸 | s1-mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net-80 | 31.05ms"
+  - name: "🇫🇷 🔒 TR-WS-NONE 🇫🇷 FR-151.101.122.172:80"
     type: "trojan"
     server: "151.101.122.172"
     port: 80
@@ -1440,6 +898,15 @@ proxies:
       path: "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/fl---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN"
       headers:
         Host: "s1-mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net"
+  - name: "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
+    type: "trojan"
+    server: "45.76.47.77"
+    port: 443
+    password: "wkmY1R4EcP"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "google.com"
   - name: "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
     type: "trojan"
     server: "136.176.67.243"
@@ -1467,68 +934,40 @@ proxies:
     tls: true
     network: "tcp"
     servername: "fr.pipewer.com"
-  - name: "🇫🇷 FR🇫🇷+|+23.162.152.245-443+|+123.94ms"
+  - name: "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms"
     type: "ss"
-    server: "23.162.152.245"
+    server: "38.109.228.144"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms-1"
+    type: "ss"
+    server: "38.109.228.210"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
+    type: "ss"
+    server: "62.210.88.22"
     port: 443
     cipher: "chacha20-ietf-poly1305"
-    password: "ySGkGhr2sKHV7"
+    password: "cfLXPtED72P5XIgUKO4Pn8"
     udp: true
-  - name: "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
-    type: "ss"
-    server: "51.77.144.182"
-    port: 8080
-    cipher: "chacha20-ietf-poly1305"
-    password: "x19py0a8ipglqkbe"
-    udp: true
-  - name: "🇫🇷 FR🇫🇷+|+54.36.174.134-443+|+137.05ms"
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.134:443"
     type: "ss"
     server: "54.36.174.134"
     port: 443
     cipher: "chacha20-ietf-poly1305"
     password: "8zw5j9h"
     udp: true
-  - name: "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.27:19999"
     type: "ss"
-    server: "51.44.165.46"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
-    type: "ss"
-    server: "15.237.40.53"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
-    type: "ss"
-    server: "15.188.147.219"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
-    type: "ss"
-    server: "15.224.211.68"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
-    type: "ss"
-    server: "13.39.158.181"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
-    udp: true
-  - name: "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
-    type: "ss"
-    server: "15.224.211.68"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=7"
+    server: "167.17.64.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
     type: "ss"
@@ -1544,6 +983,395 @@ proxies:
     cipher: "2022-blake3-chacha20-poly1305"
     password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.22:19999"
+    type: "ss"
+    server: "167.17.64.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-79.137.99.183:19999"
+    type: "ss"
+    server: "79.137.99.183"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
+    type: "ss"
+    server: "91.239.208.204"
+    port: 17477
+    cipher: "chacha20-ietf-poly1305"
+    password: "hzxQofNAcTk2xo2drzxpIE"
+    udp: true
+  - name: "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
+    type: "trojan"
+    server: "77.216.138.73"
+    port: 2083
+    password: "7b3109586b86483e3cfbe7acf298df37"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "v.bitfabric.cam"
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-172.99.189.142:19999"
+    type: "ss"
+    server: "172.99.189.142"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
+    type: "ss"
+    server: "51.159.19.174"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
+    type: "ss"
+    server: "62.210.123.100"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.22:19999"
+    type: "ss"
+    server: "23.162.152.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-38.109.228.110:19999"
+    type: "ss"
+    server: "38.109.228.110"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
+    type: "ss"
+    server: "161.97.66.81"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "E4gyHkKwJGyG"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443"
+    type: "ss"
+    server: "23.162.152.245"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ySGkGhr2sKHV7"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443-1"
+    type: "ss"
+    server: "23.162.152.245"
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ySGkGhr2sKHV"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
+    type: "ss"
+    server: "195.154.29.29"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.175:19999"
+    type: "ss"
+    server: "167.17.64.175"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
+    type: "ss"
+    server: "45.154.96.18"
+    port: 1349
+    cipher: "chacha20-ietf-poly1305"
+    password: "pFlEjR_10osoxyR2CnNIhUMpAy4CzfXr"
+    udp: true
+  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
+    type: "ss"
+    server: "217.138.207.106"
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "Vr06rU_v1vFPYeXq9zbsAA"
+    udp: true
+  - name: "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
+    type: "vless"
+    server: "15.188.244.152"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
+    type: "vless"
+    server: "frq2.sublinkplas.ir"
+    port: 64361
+    uuid: "1ca0158d-4635-4c56-8b16-e1b0b9de8770"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "play.google.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM"
+      short-id: "3e5cba1bd6eb6221"
+  - name: "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX 91ms"
+    type: "vless"
+    server: "62.210.91.10"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 92ms"
+    type: "vless"
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
+    type: "vless"
+    server: "166.0.132.251"
+    port: 443
+    uuid: "04bceda2-98aa-4de4-bdf5-868773e552bb"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cdn.external.exit60.eclipsecore.is"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0"
+      short-id: "4d5f27a11c2c1247"
+  - name: "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
+    type: "vless"
+    server: "51.195.40.174"
+    port: 43958
+    uuid: "1b4341e1-2e73-4cc2-bf0d-02f15e96dc2c"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
+    type: "vless"
+    server: "13.37.177.182"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
+    type: "vless"
+    server: "13.37.177.182"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
+    type: "vless"
+    server: "13.37.177.182"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
+    type: "vless"
+    server: "15.188.244.152"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
+    type: "vless"
+    server: "15.188.244.152"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 94ms"
+    type: "vless"
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+  - name: "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms"
+    type: "vless"
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 121ms"
+    type: "vless"
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 97ms"
+    type: "vless"
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
+    type: "vless"
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "f5c47e9c-914a-4a91-a81e-a5a77bc10fc1"
+    udp: true
+    tls: false
+    network: "ws"
+    servername: "ov-france1.09vpn.com"
+    ws-opts:
+      path: "/vless/"
+      headers:
+        Host: "ov-france1.09vpn.com"
+  - name: "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms-1"
+    type: "vless"
+    server: "62.210.91.10"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+      short-id: "01"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
+    type: "vless"
+    server: "35.181.38.160"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
+    type: "vless"
+    server: "35.181.116.4"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
+    type: "vless"
+    server: "83.136.209.155"
+    port: 20302
+    uuid: "ae1c12b0-df98-5f76-9adc-bd3380a3dbbd"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
+    type: "vless"
+    server: "195.216.168.74"
+    port: 8080
+    uuid: "49c8cbe7-52d0-4f82-b013-9fe5d0ffe504"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+    type: "vless"
+    server: "35.181.116.4"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
+    type: "vless"
+    server: "35.181.38.160"
+    port: 22223
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-62.210.91.2:23576"
+    type: "vless"
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22222"
+    type: "vless"
+    server: "35.181.38.160"
+    port: 22222
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22224"
+    type: "vless"
+    server: "35.181.116.4"
+    port: 22224
+    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.168.101:9543"
+    type: "vless"
+    server: "195.216.168.101"
+    port: 9543
+    uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "storage.yandexcloud.net"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
+      short-id: "123abcdf"
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
     type: "vless"
     server: "54.37.136.194"
@@ -1609,13 +1437,6 @@ proxies:
     reality-opts:
       public-key: "8MkHK9vGRtOA97_ag2qUoru4ONKe3W6r7SR1UtIKiWU"
       short-id: "c1c6c4326b5b"
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
-    type: "ss"
-    server: "62.210.88.22"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "cfLXPtED72P5XIgUKO4Pn8"
-    udp: true
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
     type: "vless"
     server: "51.77.217.70"
@@ -1643,15 +1464,6 @@ proxies:
     reality-opts:
       public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
       short-id: "a44ff7d2e80213c2"
-  - name: "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
-    type: "trojan"
-    server: "77.216.138.73"
-    port: 2083
-    password: "7b3109586b86483e3cfbe7acf298df37"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "v.bitfabric.cam"
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
     type: "vless"
     server: "35.181.235.113"
@@ -1678,6 +1490,33 @@ proxies:
     reality-opts:
       public-key: "PMmXWFtqjwIJ6jHl72eJFacFYtrIeVKq9nJq8pa1HhY"
       short-id: "3c4ce3490ad20173"
+  - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.182:9543"
+    type: "vless"
+    server: "195.216.169.182"
+    port: 9543
+    uuid: "3d8554fe-5048-49cb-851c-b5f7074dd83b"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "storage.yandexcloud.net"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
+      short-id: "123abcdf"
+  - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-161.97.160.224:443"
+    type: "vless"
+    server: "161.97.160.224"
+    port: 443
+    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "passport.yandex.ru"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
+      short-id: "e6"
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
     type: "vless"
     server: "54.37.136.194"
@@ -1716,13 +1555,6 @@ proxies:
     reality-opts:
       public-key: "PMmXWFtqjwIJ6jHl72eJFacFYtrIeVKq9nJq8pa1HhY"
       short-id: "3c4ce3490ad20173"
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
-    type: "ss"
-    server: "217.138.207.106"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "Vr06rU_v1vFPYeXq9zbsAA"
-    udp: true
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
     type: "vless"
     server: "13.39.63.79"
@@ -1750,13 +1582,19 @@ proxies:
     reality-opts:
       public-key: "HRmmr0Ii4Tr9jPLwratvLhee3_VWFNK47T8AAo7kzww"
       short-id: "dcb858da"
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
-    type: "ss"
-    server: "91.239.208.204"
-    port: 17477
-    cipher: "chacha20-ietf-poly1305"
-    password: "hzxQofNAcTk2xo2drzxpIE"
+  - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-83.141.91.114:443"
+    type: "vless"
+    server: "83.141.91.114"
+    port: 443
+    uuid: "5c9c01b2-91dd-44d9-90de-318e9c94308d"
     udp: true
+    tls: true
+    network: "tcp"
+    servername: "addons.mozilla.org"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o"
+      short-id: "1ef51449"
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
     type: "vless"
     server: "15.188.19.136"
@@ -1784,20 +1622,6 @@ proxies:
     reality-opts:
       public-key: "k3h5nEAsMcyb9tVMeEepA4jd9JiPhcVCIVLPKWyao0E"
       short-id: "ed464ab7d7a8"
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
-    type: "ss"
-    server: "51.159.19.174"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "Vr06rU_v1vFPYeXq9zbsAA"
-    udp: true
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
-    type: "ss"
-    server: "62.210.123.100"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "Vr06rU_v1vFPYeXq9zbsAA"
-    udp: true
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
     type: "vless"
     server: "185.156.72.173"
@@ -1812,20 +1636,19 @@ proxies:
     reality-opts:
       public-key: "HqaQdD7buKSTfjnVRkurgqFEeP-C8q7HlXk5iMpanyY"
       short-id: "77da2204487a7e19"
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
-    type: "ss"
-    server: "195.154.29.29"
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "Vr06rU_v1vFPYeXq9zbsAA"
+  - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-151.80.147.30:443"
+    type: "vless"
+    server: "151.80.147.30"
+    port: 443
+    uuid: "a1750ade-801f-4e3e-a5d2-de825771205d"
     udp: true
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
-    type: "ss"
-    server: "45.154.96.18"
-    port: 1349
-    cipher: "chacha20-ietf-poly1305"
-    password: "pFlEjR_10osoxyR2CnNIhUMpAy4CzfXr"
-    udp: true
+    tls: true
+    network: "tcp"
+    servername: "speedtest.net"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "Ij3Iz1jqht6zLOy9uI0iusTy4n1oIr7gpgTwRTtA8kY"
+      short-id: "42b395462da31c0e"
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
     type: "vless"
     server: "51.255.37.164"
@@ -1906,13 +1729,6 @@ proxies:
     reality-opts:
       public-key: "PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ"
       short-id: "aefc7f3722"
-  - name: "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
-    type: "ss"
-    server: "161.97.66.81"
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "E4gyHkKwJGyG"
-    udp: true
   - name: "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
     type: "vless"
     server: "13.38.129.178"
@@ -1927,22 +1743,265 @@ proxies:
     reality-opts:
       public-key: "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM"
       short-id: "aa74a7a98e86f2ed"
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR89|28.1MB/s|DNSOK|GPT⁺-FR"
+  - name: "🇫🇷 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 94ms"
     type: "vmess"
-    server: "46.105.222.155"
+    server: "91.134.35.19"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 107ms"
+    type: "vmess"
+    server: "57.128.164.21"
+    port: 80
+    uuid: "d94c0c3e-94cc-4177-ae6d-9a2ead84cd97"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
+    type: "ss"
+    server: "51.77.144.182"
+    port: 8080
+    cipher: "chacha20-ietf-poly1305"
+    password: "x19py0a8ipglqkbe"
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
+    type: "ss"
+    server: "51.44.165.46"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
+    type: "ss"
+    server: "15.237.40.53"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
+    type: "ss"
+    server: "15.188.147.219"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
+    type: "ss"
+    server: "15.224.211.68"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
+    type: "ss"
+    server: "13.39.158.181"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
+    type: "ss"
+    server: "15.224.211.68"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=7"
+    udp: true
+  - name: "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
+    type: "vless"
+    server: "us1.transitbp2systems.com"
+    port: 443
+    uuid: "f1811eb4-f1c0-11f1-992d-bae97b3a6843"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "us1.transitbp2systems.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "2hpuvlX2_GG1vbkdyEfhebRe1iafuJxB9wengVIq3l4"
+      short-id: "236306e7c1f68927"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
+    type: "vless"
+    server: "54.37.136.194"
+    port: 2053
+    uuid: "e8a432c8-5d84-49a5-b822-67ed761a58f9"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Vemd9Jjk5xKO8qSC3g8VVagwcb4J1BcTvp86CswQC0A"
+      short-id: "50ba05992b05c1c3"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
+    type: "vless"
+    server: "ipx5.reallyclody.ir"
+    port: 2026
+    uuid: "e2510a9d-4980-4fd8-aed5-0f4d55663317"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.icloud.com"
+    client-fingerprint: "qq"
+    reality-opts:
+      public-key: "Vx3rusy36I-sHQzZo45TztNmj4EoQCWGSmx5IWU6QU4"
+      short-id: "b7c285513e6ef482"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
+    type: "vless"
+    server: "edge.bookmai.com"
+    port: 443
+    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "mother-earth.fyi"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
+    type: "vless"
+    server: "54.37.75.187"
+    port: 443
+    uuid: "a0b067ac-162d-4237-956d-10b8b471d3f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.speedtest.net"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "DHsthrDRMCGcOyJd4xTce_4CCSAJZGwxCdfNrkB_Pgs"
+      short-id: "479826bdfc3eb86e"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
+    type: "vless"
+    server: "54.37.75.187"
+    port: 443
+    uuid: "a0b067ac-162d-4237-956d-10b8b471d3f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.speedtest.net"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "DHsthrDRMCGcOyJd4xTce_4CCSAJZGwxCdfNrkB_Pgs"
+      short-id: "479826bdfc3eb86e"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 138.65ms"
+    type: "vless"
+    server: "54.37.136.194"
+    port: 2053
+    uuid: "9958519e-fd0b-4e73-8169-68d807f35c69"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8"
+      short-id: "c11f8da39d01266b"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
+    type: "vless"
+    server: "51.91.158.180"
+    port: 443
+    uuid: "7b4b7d4e-7a53-4c0c-bd8e-9f3b1b2c7f21"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.speedtest.net"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "wwH_L9FmhJ7AyOBKm9J8YGKdVo1G-QlDEuw5-s3eGEM"
+      short-id: "9a4c7d2f8e1b6a3c"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
+    type: "vless"
+    server: "panel.jeprost.ir"
+    port: 2083
+    uuid: "7311f13c-0dae-4aec-aba1-7680d6bf9332"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.samsung.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "llKlcNb9vVsBclt6U2Q9hhTln9jYZGuqW9-fM3s7yX8"
+      short-id: "aa1d1ed72c"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
+    type: "vless"
+    server: "46.105.222.153"
+    port: 8443
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "adfstat.yandex.ru"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
+    type: "vless"
+    server: "195.216.168.101"
+    port: 9543
+    uuid: "54b7761a-113d-4f4c-8552-95cf3e314f15"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "storage.yandexcloud.net"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
+      short-id: "123abcdf"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 123.38ms"
+    type: "vless"
+    server: "62.210.91.2"
+    port: 23576
+    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "fuck.rkn"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
+    type: "vless"
+    server: "se.shahankhan.ir"
+    port: 443
+    uuid: "3a01987c-3c82-410f-aee8-73a839456dfe"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "WIglzuPsw6FmC--NB7eQ-KcSvYEFSF-y_iMn7WxYMWQ"
+      short-id: "48f26c013f"
+  - name: "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
+    type: "vless"
+    server: "62.210.24.143"
+    port: 32202
+    uuid: "28148be2-61a7-4f36-8adb-030cc9f82bd0"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.amazon.com"
+    reality-opts:
+      public-key: "bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc"
+      short-id: "f57d8f26"
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR85|28.4MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "46.105.222.157"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR90|26.9MB/s|DNSOK|GPT⁺-FR"
-    type: "ss"
-    server: "162.19.28.118"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR92|25.1MB/s|DNSOK|GPT⁺-FR"
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR86|28.3MB/s|DNSOK|GPT⁺-FR"
     type: "vmess"
     server: "46.105.222.156"
     port: 1270
@@ -1950,7 +2009,80 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR93|25.0MB/s|DNSOK|GPT⁺-FR"
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR87|27.0MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "79.137.99.183"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR88|27.0MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "91.134.35.39"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR90|24.1MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "91.134.82.254"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR91|21.9MB/s|DNSOK|GPT⁺-FR"
+    type: "vless"
+    server: "62.210.70.194"
+    port: 37783
+    uuid: "a289c660-1b12-432b-a06c-c2ae469272b0"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.yahoo.com"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg"
+      short-id: "21569dd6"
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR93|7.1MB/s|DNSOK|GPT⁺-FR"
+    type: "vless"
+    server: "62.210.24.143"
+    port: 32202
+    uuid: "28148be2-61a7-4f36-8adb-030cc9f82bd0"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "www.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc"
+      short-id: "f57d8f26"
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR94|6.7MB/s|DNSOK|GPT⁺-FR"
+    type: "ss"
+    server: "162.19.28.118"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR95|6.4MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "91.134.54.237"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR96|6.4MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "178.92.58.24"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR97|5.8MB/s|DNSOK|GPT⁺-FR"
     type: "vless"
     server: "46.105.222.153"
     port: 8443
@@ -1964,81 +2096,35 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR95|23.1MB/s|DNSOK|GPT⁺-FR"
-    type: "vmess"
-    server: "46.105.222.153"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR96|23.1MB/s|DNSOK|GPT⁺-FR"
-    type: "vmess"
-    server: "91.134.35.39"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR97|22.1MB/s|DNSOK|GPT⁺-FR"
-    type: "vmess"
-    server: "91.134.54.237"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR98|21.7MB/s|DNSOK|GPT⁺-FR"
-    type: "vmess"
-    server: "91.134.35.19"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR99|21.3MB/s|DNSOK|GPT⁺-FR"
-    type: "vmess"
-    server: "79.137.99.183"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR100|19.9MB/s|DNSOK|GPT⁺-FR"
+  - name: "🇫🇷 🇩🇪 | @WhiteDNS | DE278|5.5MB/s|DNSOK|GPT⁺-FR"
     type: "vless"
-    server: "62.210.24.143"
-    port: 32202
-    uuid: "28148be2-61a7-4f36-8adb-030cc9f82bd0"
+    server: "161.97.160.224"
+    port: 443
+    uuid: "b81b4d1b-7f20-48f1-82dc-d24bef898cab"
     udp: true
     tls: true
-    network: "xhttp"
-    servername: "www.amazon.com"
+    network: "tcp"
+    servername: "passport.yandex.ru"
     client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "bGe_-nAtOq6_w_2mv6pcmD8RzJP65Tti-vyMP2hAwDc"
-      short-id: "f57d8f26"
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR102|19.4MB/s|DNSOK|GPT⁺-FR"
+      public-key: "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0"
+      short-id: "e6"
+  - name: "🇫🇷 🇬🇧 | @WhiteDNS | GB126|5.3MB/s|DNSOK|GPT⁺-FR"
     type: "vless"
-    server: "62.210.70.194"
-    port: 37783
-    uuid: "a289c660-1b12-432b-a06c-c2ae469272b0"
+    server: "169.58.236.100"
+    port: 443
+    uuid: "27f173b9-dccb-4f67-858a-a728bc26f1b1"
     udp: true
     tls: true
-    network: "xhttp"
-    servername: "www.yahoo.com"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "tQeEamJmYVUUfjRLX7ETvMnPj4DrHzRhR5TI684oYgg"
-      short-id: "21569dd6"
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR104|6.0MB/s|DNSOK|GPT⁺-FR"
-    type: "vmess"
-    server: "91.134.35.106"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR105|5.3MB/s|DNSOK|GPT⁺-FR"
+    network: "ws"
+    servername: "testas.hspro.xyz"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/vless-ws"
+      headers:
+        Host: "testas.hspro.xyz"
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR99|2.9MB/s|DNSOK|GPT⁺-FR"
     type: "vmess"
     server: "54.37.131.126"
     port: 80
@@ -2046,6 +2132,21 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR100|2.7MB/s|DNSOK|GPT⁺-FR"
+    type: "vmess"
+    server: "145.239.55.210"
+    port: 80
+    uuid: "9315d5cd-56fd-40c9-83c8-d5a26aaded8f"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 🇫🇷 | @WhiteDNS | FR101|520KB/s|DNSOK|GPT⁺-FR"
+    type: "hysteria2"
+    server: "62.210.124.146"
+    port: 22000
+    password: "dongtaiwang.com"
+    sni: "www.microsoft.com"
+    skip-cert-verify: true
   - name: "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
     type: "ss"
     server: "13.38.46.30"
@@ -2053,9 +2154,130 @@ proxies:
     cipher: "2022-blake3-chacha20-poly1305"
     password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
     udp: true
-  - name: "🇫🇷 vmess-46.105.222.157:1270"
+  - name: "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
     type: "vmess"
-    server: "46.105.222.157"
+    server: "135.125.134.177"
+    port: 443
+    uuid: "d4734bd8-906b-4426-b9ff-9dbc388d56da"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 79.127.134.247"
+    type: "ss"
+    server: "79.127.134.247"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 167.17.64.128"
+    type: "ss"
+    server: "167.17.64.128"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 38.109.228.121"
+    type: "ss"
+    server: "38.109.228.121"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 38.109.228.46"
+    type: "ss"
+    server: "38.109.228.46"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 38.109.228.65"
+    type: "ss"
+    server: "38.109.228.65"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 172.99.189.146"
+    type: "ss"
+    server: "172.99.189.146"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 38.109.228.162"
+    type: "ss"
+    server: "38.109.228.162"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 23.162.152.55"
+    type: "ss"
+    server: "23.162.152.55"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 38.109.228.142"
+    type: "ss"
+    server: "38.109.228.142"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 15.188.83.36"
+    type: "ss"
+    server: "15.188.83.36"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 13.38.76.129"
+    type: "ss"
+    server: "13.38.76.129"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 79.127.134.244"
+    type: "ss"
+    server: "79.127.134.244"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🇫🇷 Paris, IDF, France"
+    type: "ss"
+    server: "38.109.228.250"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🇫🇷 Paris, IDF, France-1"
+    type: "ss"
+    server: "23.162.152.191"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 🇫🇷 Paris, IDF, France-2"
+    type: "ss"
+    server: "172.99.189.60"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇫🇷 vmess-46.105.222.153:1270"
+    type: "vmess"
+    server: "46.105.222.153"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇫🇷 vmess-46.105.222.155:1270"
+    type: "vmess"
+    server: "46.105.222.155"
     port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
@@ -2093,99 +2315,7 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇫🇷 vmess-172.99.189.60:1270"
-    type: "vmess"
-    server: "172.99.189.60"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
-    type: "vless"
-    server: "15.188.244.152"
-    port: 22224
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
-    type: "vless"
-    server: "frq2.sublinkplas.ir"
-    port: 64361
-    uuid: "1ca0158d-4635-4c56-8b16-e1b0b9de8770"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "play.google.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM"
-      short-id: "3e5cba1bd6eb6221"
-  - name: "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
-    type: "vless"
-    server: "166.0.132.251"
-    port: 443
-    uuid: "04bceda2-98aa-4de4-bdf5-868773e552bb"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cdn.external.exit60.eclipsecore.is"
-    client-fingerprint: "ios"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "ukYEDFS-0UaevIhqxz3hySWbRi3_gecSwfXnUfb-FC0"
-      short-id: "4d5f27a11c2c1247"
-  - name: "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
-    type: "vless"
-    server: "51.195.40.174"
-    port: 43958
-    uuid: "1b4341e1-2e73-4cc2-bf0d-02f15e96dc2c"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
-    type: "vless"
-    server: "13.37.177.182"
-    port: 22222
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
-    type: "vless"
-    server: "13.37.177.182"
-    port: 22223
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
-    type: "vless"
-    server: "13.37.177.182"
-    port: 22224
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
-    type: "vless"
-    server: "15.188.244.152"
-    port: 22222
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
-    type: "vless"
-    server: "15.188.244.152"
-    port: 22223
-    uuid: "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    udp: true
-    tls: false
-    network: "tcp"
-  - name: "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
+  - name: "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
     type: "vless"
     server: "ov-france1.09vpn.com"
     port: 80
@@ -2193,116 +2323,43 @@ proxies:
     udp: true
     tls: false
     network: "ws"
-    servername: "ov-france1.09vpn.com"
     ws-opts:
       path: "/vless/"
       headers:
         Host: "ov-france1.09vpn.com"
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France"
-    type: "ss"
-    server: "23.162.152.55"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-1"
-    type: "ss"
-    server: "23.162.152.191"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-2"
-    type: "ss"
-    server: "38.109.228.46"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-3"
-    type: "ss"
-    server: "79.127.134.244"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-4"
-    type: "ss"
-    server: "38.109.228.65"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-5"
-    type: "ss"
-    server: "38.109.228.162"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-6"
-    type: "ss"
-    server: "167.17.64.128"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-7"
-    type: "ss"
-    server: "38.109.228.142"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-8"
-    type: "ss"
-    server: "172.99.189.146"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-9"
-    type: "ss"
-    server: "38.109.228.121"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-10"
-    type: "ss"
-    server: "38.109.228.210"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-11"
-    type: "ss"
-    server: "38.109.228.250"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-12"
-    type: "ss"
-    server: "79.127.134.247"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 🇫🇷 Paris, IDF, France-13"
-    type: "ss"
-    server: "38.109.228.144"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇫🇷 15.237.187.247"
-    type: "ss"
-    server: "15.237.187.247"
+  - name: "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
+    type: "vless"
+    server: "45.140.167.94"
     port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    uuid: "4a5a2645-4b3a-41fe-8ad2-51907824f62d"
     udp: true
+    tls: true
+    network: "tcp"
+    servername: "sourceforge.net"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
+    type: "vless"
+    server: "45.140.167.94"
+    port: 443
+    uuid: "4a5a2645-4b3a-41fe-8ad2-51907824f62d"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "sourceforge.net"
+    client-fingerprint: "chrome"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
+    type: "vless"
+    server: "ov-france1.09vpn.com"
+    port: 80
+    uuid: "25f86cb1-2140-4085-abcb-c3a0ea7a4be0"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless/"
   - name: "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
     type: "vless"
     server: "51.44.57.46"
@@ -2339,125 +2396,96 @@ proxies:
     servername: "novgorod.gosgenarchive.com"
     reality-opts:
       public-key: "4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc"
-  - name: "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-    type: "hysteria"
-    server: "62.210.124.132"
-    port: 24667
-    protocol: "udp"
-    up: "50 Mbps"
-    down: "100 Mbps"
-    auth_str: "dongtaiwang.com"
-    sni: "bing.com"
-    skip-cert-verify: true
-    alpn:
-      - "h3"
-  - name: "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-    type: "hysteria"
-    server: "62.210.70.191"
-    port: 24667
-    protocol: "udp"
-    up: "50 Mbps"
-    down: "100 Mbps"
-    auth_str: "dongtaiwang.com"
-    sni: "bing.com"
-    skip-cert-verify: true
-    alpn:
-      - "h3"
-  - name: "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-    type: "hysteria"
-    server: "163.172.117.163"
-    port: 36699
-    protocol: "udp"
-    up: "50 Mbps"
-    down: "100 Mbps"
-    auth_str: "dongtaiwang.com"
-    sni: "bing.com"
-    skip-cert-verify: true
-    alpn:
-      - "h3"
-  - name: "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-    type: "anytls"
-    server: "ip5.934618.xyz"
-    port: 23550
-    password: "dongtaiwang.com"
-    servername: "ip5.934618.xyz"
-  - name: "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "78.17.208.185"
-    port: 8444
-    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "78-17-208-185.sslip.io"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ptE6ekYzSwe-1I300pZFUKuDyHHuoj6Cn6DgjnHSb0o"
-      short-id: "3db7a121449d89da"
-    grpc-opts:
-      grpc-service-name: "grpc"
-  - name: "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "157.173.127.225"
+  - name: "🇫🇷 France 🇫🇷"
+    type: "ss"
+    server: "15.237.142.154"
     port: 443
-    uuid: "11beaf11-726d-4c11-8ce9-27308c1c608c"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 France 🇫🇷-1"
+    type: "ss"
+    server: "13.39.242.163"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 France 🇫🇷-2"
+    type: "ss"
+    server: "35.180.44.17"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg="
+    udp: true
+  - name: "🇫🇷 France 🇫🇷-3"
+    type: "vless"
+    server: "167.17.64.176"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     udp: true
     tls: true
     network: "tcp"
-    servername: "analytics.google.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "v3EwzA9RIIh5Ndxm-gypRY6RCJhOpQ-2WO7KaH8nsC8"
-      short-id: "eab26c4a32"
-  - name: "🇫🇷 217-ws ✂️@GheychiAmoozesh"
-    type: "vmess"
-    server: "5.196.29.123"
-    port: 2082
-    uuid: "112ac36f-3f53-4e26-8371-d25c028e1b9a"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇫🇷 257-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "145.223.68.58"
-    port: 443
-    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
+    servername: "cloudflare.com"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
-      short-id: "a44ff7d2e80213c2"
-  - name: "🇫🇷 258-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "145.223.68.58"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇫🇷 France 🇫🇷-4"
+    type: "hysteria2"
+    server: "13.36.234.11"
     port: 443
-    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
-      short-id: "a44ff7d2e80213c2"
-  - name: "🇫🇷 259-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-    type: "vless"
-    server: "145.223.68.58"
-    port: 443
-    uuid: "edb50d20-2d3e-4c1e-8a75-a17168a89aa5"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg"
-      short-id: "a44ff7d2e80213c2"
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "13.36.234.11"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-5"
+    type: "hysteria2"
+    server: "62.210.147.2"
+    port: 43115
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "www.microsoft.com"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-6"
+    type: "hysteria2"
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-7"
+    type: "hysteria2"
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "google.com"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-8"
+    type: "hysteria2"
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "t.me"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-9"
+    type: "hysteria2"
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "css.rbxcdn.com"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-10"
+    type: "hysteria2"
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇫🇷 France 🇫🇷-11"
+    type: "hysteria2"
+    server: "62.210.7.139"
+    port: 60111
+    password: "github.com/Alvin9999-newpac/fanqiang"
+    sni: "bing.com"
+    skip-cert-verify: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -2472,11 +2500,17 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+      - "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 217-ws ✂️@GheychiAmoozesh"
+      - "🇫🇷 245-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 246-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 247-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-157.173.125.214:2087"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-188.130.207.30:2053"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-31.58.76.68:8443"
@@ -2484,20 +2518,170 @@ proxy-groups:
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-141.227.188.153:443"
       - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-157.185.128.2:443"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-185.16.110.62:443"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
       - "🇫🇷 🔒 VL-WS-TLS 🏴☠️ NA-172.64.144.20:443"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
       - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-194.122.84.6:443"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-107.191.47.150:8443"
+      - "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
+      - "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
+      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
+      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+      - "🇫🇷 🔒 VM-WS-NA 🇫🇷 FR-54.37.131.126:80"
       - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.68.189.39:80"
       - "🇫🇷 🔒 VL-WS-NA 🇫🇷 FR-51.38.232.101:80"
+      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
+      - "🇫🇷 🔒 TR-WS-NONE 🇫🇷 FR-151.101.122.172:80"
+      - "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
+      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
+      - "🇫🇷 FR🇫🇷 | v2.bitfabric.cam-2083 | 284.14ms"
+      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 161.64ms"
+      - "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms"
+      - "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms-1"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.134:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.27:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-35.181.166.81:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.22:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-79.137.99.183:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
+      - "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-172.99.189.142:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.22:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-38.109.228.110:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443-1"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.175:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
+      - "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
+      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
+      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX 91ms"
+      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 92ms"
+      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 94ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms"
+      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 121ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 97ms"
+      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms-1"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-62.210.91.2:23576"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22222"
-      - "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22224"
-      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
-      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.168.101:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.58.140.146:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-213.199.57.127:2087"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.95.98.135:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-145.223.68.58:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.182:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-161.97.160.224:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-31.185.105.8:28150"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-83.141.91.114:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.67.139.37:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-151.80.147.30:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.229:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.10.59.177:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
+      - "🇫🇷 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 94ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 107ms"
+      - "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
+      - "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
+      - "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
+      - "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
+      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
+      - "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
+      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 138.65ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 123.38ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR85|28.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR86|28.3MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR87|27.0MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR88|27.0MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR90|24.1MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR91|21.9MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR93|7.1MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR94|6.7MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR95|6.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR96|6.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR97|5.8MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇩🇪 | @WhiteDNS | DE278|5.5MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇬🇧 | @WhiteDNS | GB126|5.3MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR99|2.9MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR100|2.7MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR101|520KB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
+      - "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
+      - "🇫🇷 79.127.134.247"
+      - "🇫🇷 167.17.64.128"
+      - "🇫🇷 38.109.228.121"
+      - "🇫🇷 38.109.228.46"
+      - "🇫🇷 38.109.228.65"
+      - "🇫🇷 172.99.189.146"
+      - "🇫🇷 38.109.228.162"
+      - "🇫🇷 23.162.152.55"
+      - "🇫🇷 38.109.228.142"
+      - "🇫🇷 15.188.83.36"
+      - "🇫🇷 13.38.76.129"
+      - "🇫🇷 79.127.134.244"
+      - "🇫🇷 🇫🇷 Paris, IDF, France"
+      - "🇫🇷 🇫🇷 Paris, IDF, France-1"
+      - "🇫🇷 🇫🇷 Paris, IDF, France-2"
+      - "🇫🇷 vmess-46.105.222.153:1270"
+      - "🇫🇷 vmess-46.105.222.155:1270"
+      - "🇫🇷 vmess-91.134.35.72:1270"
+      - "🇫🇷 vmess-23.162.152.127:1270"
+      - "🇫🇷 vmess-172.99.189.239:1270"
+      - "🇫🇷 vmess-167.17.64.54:1270"
+      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
+      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
+      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
+      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
+      - "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
+      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-62.210.24.143:32202"
+      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-54.37.229.246:443"
       - "🇫🇷 France 🇫🇷"
       - "🇫🇷 France 🇫🇷-1"
       - "🇫🇷 France 🇫🇷-2"
@@ -2510,159 +2694,6 @@ proxy-groups:
       - "🇫🇷 France 🇫🇷-9"
       - "🇫🇷 France 🇫🇷-10"
       - "🇫🇷 France 🇫🇷-11"
-      - "🇫🇷 France 🇫🇷-12"
-      - "🇫🇷 France 🇫🇷-13"
-      - "🇫🇷 France 🇫🇷-14"
-      - "🇫🇷 Poland 🇵🇱"
-      - "🇫🇷 France 🇫🇷-15"
-      - "🇫🇷 United Kingdom 🇬🇧"
-      - "🇫🇷 France 🇫🇷-16"
-      - "🇫🇷 France 🇫🇷-17"
-      - "🇫🇷 France 🇫🇷-18"
-      - "🇫🇷 France 🇫🇷-19"
-      - "🇫🇷 France 🇫🇷-20"
-      - "🇫🇷 France 🇫🇷-21"
-      - "🇫🇷 France 🇫🇷-22"
-      - "🇫🇷 France 🇫🇷-23"
-      - "🇫🇷 France 🇫🇷-24"
-      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
-      - "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
-      - "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.fortresshost.ir.-80 | 403.56ms"
-      - "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
-      - "🇫🇷 RELAY🚩 | https.http.www.net.com.ramseyv2.ir.-80 | 219.03ms"
-      - "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.hesanid8.ir.-80 | 342.13ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 161.97.160.224-443 | 118.48ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 151.80.147.30-443 | 111.38ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 83.141.91.114-443 | 128.47ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 124.4ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
-      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
-      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.02ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.01ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.10-23576 | 111.3ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.169.182-9543 | 123.31ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 137.25ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
-      - "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
-      - "🇫🇷 US🇺🇸 | s1-mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net-80 | 31.05ms"
-      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
-      - "🇫🇷 FR🇫🇷 | v2.bitfabric.cam-2083 | 284.14ms"
-      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 161.64ms"
-      - "🇫🇷 FR🇫🇷+|+23.162.152.245-443+|+123.94ms"
-      - "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
-      - "🇫🇷 FR🇫🇷+|+54.36.174.134-443+|+137.05ms"
-      - "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
-      - "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
-      - "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
-      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
-      - "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
-      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-35.181.166.81:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.58.140.146:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-213.199.57.127:2087"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.95.98.135:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-145.223.68.58:443"
-      - "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2003"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-31.185.105.8:28150"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.67.139.37:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.229:9543"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.10.59.177:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR89|28.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR90|26.9MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR92|25.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR93|25.0MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR95|23.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR96|23.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR97|22.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR98|21.7MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR99|21.3MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR100|19.9MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR102|19.4MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR104|6.0MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR105|5.3MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
-      - "🇫🇷 vmess-46.105.222.157:1270"
-      - "🇫🇷 vmess-91.134.35.72:1270"
-      - "🇫🇷 vmess-23.162.152.127:1270"
-      - "🇫🇷 vmess-172.99.189.239:1270"
-      - "🇫🇷 vmess-167.17.64.54:1270"
-      - "🇫🇷 vmess-172.99.189.60:1270"
-      - "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
-      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
-      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
-      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
-      - "🇫🇷 🇫🇷 Paris, IDF, France"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-1"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-2"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-3"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-4"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-5"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-6"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-7"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-8"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-9"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-10"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-11"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-12"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-13"
-      - "🇫🇷 15.237.187.247"
-      - "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
-      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-62.210.24.143:32202"
-      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-54.37.229.246:443"
-      - "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 217-ws ✂️@GheychiAmoozesh"
-      - "🇫🇷 257-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 258-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 259-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -2671,11 +2702,17 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+      - "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 217-ws ✂️@GheychiAmoozesh"
+      - "🇫🇷 245-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 246-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 247-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-157.173.125.214:2087"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-188.130.207.30:2053"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-31.58.76.68:8443"
@@ -2683,20 +2720,170 @@ proxy-groups:
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-141.227.188.153:443"
       - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-157.185.128.2:443"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-185.16.110.62:443"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
       - "🇫🇷 🔒 VL-WS-TLS 🏴☠️ NA-172.64.144.20:443"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
       - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-194.122.84.6:443"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-107.191.47.150:8443"
+      - "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
+      - "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
+      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
+      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+      - "🇫🇷 🔒 VM-WS-NA 🇫🇷 FR-54.37.131.126:80"
       - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.68.189.39:80"
       - "🇫🇷 🔒 VL-WS-NA 🇫🇷 FR-51.38.232.101:80"
+      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
+      - "🇫🇷 🔒 TR-WS-NONE 🇫🇷 FR-151.101.122.172:80"
+      - "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
+      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
+      - "🇫🇷 FR🇫🇷 | v2.bitfabric.cam-2083 | 284.14ms"
+      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 161.64ms"
+      - "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms"
+      - "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms-1"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.134:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.27:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-35.181.166.81:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.22:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-79.137.99.183:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
+      - "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-172.99.189.142:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.22:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-38.109.228.110:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443-1"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.175:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
+      - "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
+      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
+      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX 91ms"
+      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 92ms"
+      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 94ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms"
+      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 121ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 97ms"
+      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms-1"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-62.210.91.2:23576"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22222"
-      - "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22224"
-      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
-      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.168.101:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.58.140.146:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-213.199.57.127:2087"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.95.98.135:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-145.223.68.58:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.182:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-161.97.160.224:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-31.185.105.8:28150"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-83.141.91.114:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.67.139.37:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-151.80.147.30:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.229:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.10.59.177:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
+      - "🇫🇷 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 94ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 107ms"
+      - "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
+      - "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
+      - "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
+      - "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
+      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
+      - "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
+      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 138.65ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 123.38ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR85|28.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR86|28.3MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR87|27.0MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR88|27.0MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR90|24.1MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR91|21.9MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR93|7.1MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR94|6.7MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR95|6.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR96|6.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR97|5.8MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇩🇪 | @WhiteDNS | DE278|5.5MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇬🇧 | @WhiteDNS | GB126|5.3MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR99|2.9MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR100|2.7MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR101|520KB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
+      - "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
+      - "🇫🇷 79.127.134.247"
+      - "🇫🇷 167.17.64.128"
+      - "🇫🇷 38.109.228.121"
+      - "🇫🇷 38.109.228.46"
+      - "🇫🇷 38.109.228.65"
+      - "🇫🇷 172.99.189.146"
+      - "🇫🇷 38.109.228.162"
+      - "🇫🇷 23.162.152.55"
+      - "🇫🇷 38.109.228.142"
+      - "🇫🇷 15.188.83.36"
+      - "🇫🇷 13.38.76.129"
+      - "🇫🇷 79.127.134.244"
+      - "🇫🇷 🇫🇷 Paris, IDF, France"
+      - "🇫🇷 🇫🇷 Paris, IDF, France-1"
+      - "🇫🇷 🇫🇷 Paris, IDF, France-2"
+      - "🇫🇷 vmess-46.105.222.153:1270"
+      - "🇫🇷 vmess-46.105.222.155:1270"
+      - "🇫🇷 vmess-91.134.35.72:1270"
+      - "🇫🇷 vmess-23.162.152.127:1270"
+      - "🇫🇷 vmess-172.99.189.239:1270"
+      - "🇫🇷 vmess-167.17.64.54:1270"
+      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
+      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
+      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
+      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
+      - "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
+      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-62.210.24.143:32202"
+      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-54.37.229.246:443"
       - "🇫🇷 France 🇫🇷"
       - "🇫🇷 France 🇫🇷-1"
       - "🇫🇷 France 🇫🇷-2"
@@ -2709,159 +2896,6 @@ proxy-groups:
       - "🇫🇷 France 🇫🇷-9"
       - "🇫🇷 France 🇫🇷-10"
       - "🇫🇷 France 🇫🇷-11"
-      - "🇫🇷 France 🇫🇷-12"
-      - "🇫🇷 France 🇫🇷-13"
-      - "🇫🇷 France 🇫🇷-14"
-      - "🇫🇷 Poland 🇵🇱"
-      - "🇫🇷 France 🇫🇷-15"
-      - "🇫🇷 United Kingdom 🇬🇧"
-      - "🇫🇷 France 🇫🇷-16"
-      - "🇫🇷 France 🇫🇷-17"
-      - "🇫🇷 France 🇫🇷-18"
-      - "🇫🇷 France 🇫🇷-19"
-      - "🇫🇷 France 🇫🇷-20"
-      - "🇫🇷 France 🇫🇷-21"
-      - "🇫🇷 France 🇫🇷-22"
-      - "🇫🇷 France 🇫🇷-23"
-      - "🇫🇷 France 🇫🇷-24"
-      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
-      - "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
-      - "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.fortresshost.ir.-80 | 403.56ms"
-      - "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
-      - "🇫🇷 RELAY🚩 | https.http.www.net.com.ramseyv2.ir.-80 | 219.03ms"
-      - "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.hesanid8.ir.-80 | 342.13ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 161.97.160.224-443 | 118.48ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 151.80.147.30-443 | 111.38ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 83.141.91.114-443 | 128.47ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 124.4ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
-      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
-      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.02ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.01ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.10-23576 | 111.3ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.169.182-9543 | 123.31ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 137.25ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
-      - "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
-      - "🇫🇷 US🇺🇸 | s1-mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net-80 | 31.05ms"
-      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
-      - "🇫🇷 FR🇫🇷 | v2.bitfabric.cam-2083 | 284.14ms"
-      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 161.64ms"
-      - "🇫🇷 FR🇫🇷+|+23.162.152.245-443+|+123.94ms"
-      - "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
-      - "🇫🇷 FR🇫🇷+|+54.36.174.134-443+|+137.05ms"
-      - "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
-      - "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
-      - "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
-      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
-      - "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
-      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-35.181.166.81:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.58.140.146:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-213.199.57.127:2087"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.95.98.135:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-145.223.68.58:443"
-      - "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2003"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-31.185.105.8:28150"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.67.139.37:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.229:9543"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.10.59.177:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR89|28.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR90|26.9MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR92|25.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR93|25.0MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR95|23.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR96|23.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR97|22.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR98|21.7MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR99|21.3MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR100|19.9MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR102|19.4MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR104|6.0MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR105|5.3MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
-      - "🇫🇷 vmess-46.105.222.157:1270"
-      - "🇫🇷 vmess-91.134.35.72:1270"
-      - "🇫🇷 vmess-23.162.152.127:1270"
-      - "🇫🇷 vmess-172.99.189.239:1270"
-      - "🇫🇷 vmess-167.17.64.54:1270"
-      - "🇫🇷 vmess-172.99.189.60:1270"
-      - "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
-      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
-      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
-      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
-      - "🇫🇷 🇫🇷 Paris, IDF, France"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-1"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-2"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-3"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-4"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-5"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-6"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-7"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-8"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-9"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-10"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-11"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-12"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-13"
-      - "🇫🇷 15.237.187.247"
-      - "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
-      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-62.210.24.143:32202"
-      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-54.37.229.246:443"
-      - "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 217-ws ✂️@GheychiAmoozesh"
-      - "🇫🇷 257-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 258-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 259-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -2871,11 +2905,17 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+      - "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
+      - "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 217-ws ✂️@GheychiAmoozesh"
+      - "🇫🇷 245-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 246-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
+      - "🇫🇷 247-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-157.173.125.214:2087"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-188.130.207.30:2053"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-31.58.76.68:8443"
@@ -2883,20 +2923,170 @@ proxy-groups:
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-141.227.188.153:443"
       - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-157.185.128.2:443"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-185.16.110.62:443"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
       - "🇫🇷 🔒 VL-WS-TLS 🏴☠️ NA-172.64.144.20:443"
-      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
       - "🇫🇷 🔒 VL-XHTTP-TLS 🇫🇷 FR-194.122.84.6:443"
       - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-107.191.47.150:8443"
+      - "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
+      - "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
+      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
+      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-152.228.162.19:80"
+      - "🇫🇷 🔒 VM-WS-NA 🇫🇷 FR-54.37.131.126:80"
       - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.68.189.39:80"
       - "🇫🇷 🔒 VL-WS-NA 🇫🇷 FR-51.38.232.101:80"
+      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
+      - "🇫🇷 🔒 TR-WS-NONE 🇫🇷 FR-151.101.122.172:80"
+      - "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
+      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
+      - "🇫🇷 FR🇫🇷 | v2.bitfabric.cam-2083 | 284.14ms"
+      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 161.64ms"
+      - "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms"
+      - "🇫🇷 🆔ar14n24b 🔒 SS-TCP-TLS ❔ XX 101ms-1"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.134:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.27:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-35.181.166.81:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.22:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-79.137.99.183:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
+      - "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-172.99.189.142:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.22:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-38.109.228.110:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-23.162.152.245:443-1"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-167.17.64.175:19999"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
+      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
+      - "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
+      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
+      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX 91ms"
+      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 92ms"
+      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
+      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 94ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms"
+      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 121ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 97ms"
+      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
+      - "🇫🇷 🆔v2ray1_ng 🔒 VL-TCP- ❔ XX 93ms-1"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22224"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22223"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-83.136.209.155:20302"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-195.216.168.74:8080"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22222"
+      - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22223"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-62.210.91.2:23576"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.38.160:22222"
-      - "🇫🇷 🔒 VL-TCP-TLS 🇫🇷 FR-141.95.29.65:443"
       - "🇫🇷 🔒 VL-TCP-NONE 🇫🇷 FR-35.181.116.4:22224"
-      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-13.140.208.59:443"
-      - "🇫🇷 🔒 VL-WS-NONE 🇫🇷 FR-51.195.119.204:80"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.168.101:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.58.140.146:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-213.199.57.127:2087"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.95.98.135:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-145.223.68.58:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.182:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-161.97.160.224:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-31.185.105.8:28150"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-83.141.91.114:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.67.139.37:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-151.80.147.30:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2009"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2003"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.229:9543"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.10.59.177:443"
+      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
+      - "🇫🇷 🆔surfboardv2ray 🔒 VM-TCP-TLS ❔ XX 94ms"
+      - "🇫🇷 🆔ar14n24b 🔓 VM-WS-N/A ❔ XX 107ms"
+      - "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
+      - "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
+      - "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
+      - "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
+      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
+      - "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
+      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 138.65ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 123.38ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
+      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR85|28.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR86|28.3MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR87|27.0MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR88|27.0MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR90|24.1MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR91|21.9MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR93|7.1MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR94|6.7MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR95|6.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR96|6.4MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR97|5.8MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇩🇪 | @WhiteDNS | DE278|5.5MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇬🇧 | @WhiteDNS | GB126|5.3MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR99|2.9MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR100|2.7MB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 🇫🇷 | @WhiteDNS | FR101|520KB/s|DNSOK|GPT⁺-FR"
+      - "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
+      - "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
+      - "🇫🇷 79.127.134.247"
+      - "🇫🇷 167.17.64.128"
+      - "🇫🇷 38.109.228.121"
+      - "🇫🇷 38.109.228.46"
+      - "🇫🇷 38.109.228.65"
+      - "🇫🇷 172.99.189.146"
+      - "🇫🇷 38.109.228.162"
+      - "🇫🇷 23.162.152.55"
+      - "🇫🇷 38.109.228.142"
+      - "🇫🇷 15.188.83.36"
+      - "🇫🇷 13.38.76.129"
+      - "🇫🇷 79.127.134.244"
+      - "🇫🇷 🇫🇷 Paris, IDF, France"
+      - "🇫🇷 🇫🇷 Paris, IDF, France-1"
+      - "🇫🇷 🇫🇷 Paris, IDF, France-2"
+      - "🇫🇷 vmess-46.105.222.153:1270"
+      - "🇫🇷 vmess-46.105.222.155:1270"
+      - "🇫🇷 vmess-91.134.35.72:1270"
+      - "🇫🇷 vmess-23.162.152.127:1270"
+      - "🇫🇷 vmess-172.99.189.239:1270"
+      - "🇫🇷 vmess-167.17.64.54:1270"
+      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
+      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
+      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
+      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
+      - "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
+      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-62.210.24.143:32202"
+      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-54.37.229.246:443"
       - "🇫🇷 France 🇫🇷"
       - "🇫🇷 France 🇫🇷-1"
       - "🇫🇷 France 🇫🇷-2"
@@ -2909,159 +3099,6 @@ proxy-groups:
       - "🇫🇷 France 🇫🇷-9"
       - "🇫🇷 France 🇫🇷-10"
       - "🇫🇷 France 🇫🇷-11"
-      - "🇫🇷 France 🇫🇷-12"
-      - "🇫🇷 France 🇫🇷-13"
-      - "🇫🇷 France 🇫🇷-14"
-      - "🇫🇷 Poland 🇵🇱"
-      - "🇫🇷 France 🇫🇷-15"
-      - "🇫🇷 United Kingdom 🇬🇧"
-      - "🇫🇷 France 🇫🇷-16"
-      - "🇫🇷 France 🇫🇷-17"
-      - "🇫🇷 France 🇫🇷-18"
-      - "🇫🇷 France 🇫🇷-19"
-      - "🇫🇷 France 🇫🇷-20"
-      - "🇫🇷 France 🇫🇷-21"
-      - "🇫🇷 France 🇫🇷-22"
-      - "🇫🇷 France 🇫🇷-23"
-      - "🇫🇷 France 🇫🇷-24"
-      - "🇫🇷 🔒 VL-WS-TLS 🇫🇷 FR-173.249.12.48:2053-1"
-      - "🇫🇷 🔒 TR-TCP-TLS 🇫🇷 FR-136.176.67.176:8443"
-      - "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.fortresshost.ir.-80 | 403.56ms"
-      - "🇫🇷 HK🇭🇰 | www.baidu.com-443 | 1046.38ms"
-      - "🇫🇷 RELAY🚩 | https.http.www.net.com.ramseyv2.ir.-80 | 219.03ms"
-      - "🇫🇷 FR🇫🇷 | google.whatsapp.snapp.torob.basalam.hesanid8.ir.-80 | 342.13ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 134.04ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | us1.transitbp2systems.com-443 | 116.25ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.136.194-2053 | 135.1ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | ipx5.reallyclody.ir-2026 | 326.41ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | edge.bookmai.com-443 | 177.37ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 161.97.160.224-443 | 118.48ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 151.80.147.30-443 | 111.38ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 123.23ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 54.37.75.187-443 | 128.5ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 51.91.158.180-443 | 123.41ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | panel.jeprost.ir-2083 | 420.03ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 46.105.222.153-8443 | 122.88ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 83.141.91.114-443 | 128.47ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 124.4ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.168.101-9543 | 123.4ms"
-      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 59.77ms"
-      - "🇫🇷 RELAY🚩 | sourceforge.net-443 | 7.48ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.02ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.2-23576 | 120.01ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.91.10-23576 | 111.3ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 195.216.169.182-9543 | 123.31ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | se.shahankhan.ir-443 | 236.64ms"
-      - "🇫🇷 REALITY|FR🇫🇷 | 62.210.24.143-32202 | 119.33ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 137.25ms"
-      - "🇫🇷 FR🇫🇷 | ov-france1.09vpn.com-80 | 122.85ms"
-      - "🇫🇷 US🇺🇸 | google.com-443 | 37.46ms"
-      - "🇫🇷 US🇺🇸 | s1-mitivpn--mitivpn--mitivpn-mitivpn---mitivpn.global.ssl.fastly.net-80 | 31.05ms"
-      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 209.8ms"
-      - "🇫🇷 FR🇫🇷 | v2.bitfabric.cam-2083 | 284.14ms"
-      - "🇫🇷 FR🇫🇷 | fr.pipewer.com-8443 | 161.64ms"
-      - "🇫🇷 FR🇫🇷+|+23.162.152.245-443+|+123.94ms"
-      - "🇫🇷 FR🇫🇷+|+51.77.144.182-8080+|+136.44ms"
-      - "🇫🇷 FR🇫🇷+|+54.36.174.134-443+|+137.05ms"
-      - "🇫🇷 FR🇫🇷+|+51.44.165.46-443+|+127.23ms"
-      - "🇫🇷 FR🇫🇷+|+15.237.40.53-443+|+170.19ms"
-      - "🇫🇷 FR🇫🇷+|+15.188.147.219-443+|+119.85ms"
-      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+135.89ms"
-      - "🇫🇷 FR🇫🇷+|+13.39.158.181-443+|+129.07ms"
-      - "🇫🇷 FR🇫🇷+|+15.224.211.68-443+|+126.22ms"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-54.36.174.140:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-35.181.166.81:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.58.140.146:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-213.199.57.127:2087"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.95.98.135:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.88.22:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.77.217.70:2053"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-145.223.68.58:443"
-      - "🇫🇷 🔒 TR-TCP-NA 🇫🇷 FR-77.216.138.73:2083"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-35.181.235.113:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-54.37.136.194:2053-1"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2003"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-217.138.207.106:1080"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.39.63.79:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-31.185.105.8:28150"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-91.239.208.204:17477"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.19.136:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.67.139.37:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-51.159.19.174:1080"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-62.210.123.100:1080"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-185.156.72.173:32631"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-195.154.29.29:1080"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-45.154.96.18:1349"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-51.255.37.164:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.188.226.90:2009"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-15.224.202.249:2003"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-195.216.169.229:9543"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-45.10.59.177:443"
-      - "🇫🇷 🔒 SS-TCP-NA 🇫🇷 FR-161.97.66.81:443"
-      - "🇫🇷 🔒 VL-TCP-RLT 🇫🇷 FR-13.38.129.178:64361"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR89|28.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR90|26.9MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR92|25.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR93|25.0MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR95|23.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR96|23.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR97|22.1MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR98|21.7MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR99|21.3MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR100|19.9MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR102|19.4MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR104|6.0MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 🇫🇷 | @WhiteDNS | FR105|5.3MB/s|DNSOK|GPT⁺-FR"
-      - "🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #3"
-      - "🇫🇷 vmess-46.105.222.157:1270"
-      - "🇫🇷 vmess-91.134.35.72:1270"
-      - "🇫🇷 vmess-23.162.152.127:1270"
-      - "🇫🇷 vmess-172.99.189.239:1270"
-      - "🇫🇷 vmess-167.17.64.54:1270"
-      - "🇫🇷 vmess-172.99.189.60:1270"
-      - "🇫🇷 🆔soskeynet 🔓 VL-TCP-N/A 🇫🇷 FR 100ms"
-      - "🇫🇷 🆔capoit 🔒 VL-TCP- ❔ XX down"
-      - "🇫🇷 🆔lrnbymaa 🔒 VL-TCP- ❔ XX 102ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL--N/A ❔ XX down"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 99ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 104ms"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 97ms-1"
-      - "🇫🇷 🆔ar14n24b 🔓 VL-TCP-N/A ❔ XX 96ms"
-      - "🇫🇷 🆔v2ray1_ng 🔓 VL-WS-N/A ❔ XX 143ms"
-      - "🇫🇷 🇫🇷 Paris, IDF, France"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-1"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-2"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-3"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-4"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-5"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-6"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-7"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-8"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-9"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-10"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-11"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-12"
-      - "🇫🇷 🇫🇷 Paris, IDF, France-13"
-      - "🇫🇷 15.237.187.247"
-      - "🇫🇷 🔒 VL-HTTP-RLT 🇫🇷 FR-51.44.57.46:443"
-      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-62.210.24.143:32202"
-      - "🇫🇷 🔒 VL-XHTTP-RLT 🇫🇷 FR-54.37.229.246:443"
-      - "🇫🇷 100-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 101-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 102-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 104-🇫🇷 FR tls ✂️@GheychiAmoozesh"
-      - "🇫🇷 106-🇫🇷 FR grpc-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 149-tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 217-ws ✂️@GheychiAmoozesh"
-      - "🇫🇷 257-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 258-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
-      - "🇫🇷 259-🇫🇷 FR tcp-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
