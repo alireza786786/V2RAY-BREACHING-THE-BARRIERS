@@ -527,19 +527,7 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇱🇻 REALITY|LV🇱🇻 | 45.38.143.210-30584 | 124.11ms"
-    type: "vless"
-    server: "45.38.143.210"
-    port: 30584
-    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "m.vk.com"
-    reality-opts:
-      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
-      short-id: "67ece882d65d0f1a"
-  - name: "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 107.46ms"
+  - name: "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 135.78ms"
     type: "vless"
     server: "195.123.209.159"
     port: 8443
@@ -553,7 +541,7 @@ proxies:
     reality-opts:
       public-key: "6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU"
       short-id: "f8d0271b4b5f9efc"
-  - name: "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 130.42ms"
+  - name: "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 158.99ms"
     type: "vless"
     server: "94.183.234.245"
     port: 443
@@ -567,7 +555,7 @@ proxies:
     reality-opts:
       public-key: "tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc"
       short-id: "7f1e29593aa94ad1"
-  - name: "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 108.8ms"
+  - name: "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 149.61ms"
     type: "vless"
     server: "188.253.21.106"
     port: 443
@@ -581,14 +569,14 @@ proxies:
     reality-opts:
       public-key: "4JvLKnuuAs4h0cQ1j_S4SAuXQQ579D7Wr1sGBjmH-Ws"
       short-id: "73d3fec4"
-  - name: "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+123.21ms"
+  - name: "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+153.52ms"
     type: "ss"
     server: "185.135.86.175"
     port: 9094
     cipher: "aes-256-cfb"
     password: "rpgbNnU9rDDU4aWZ"
     udp: true
-  - name: "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+118.15ms"
+  - name: "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+147.02ms"
     type: "ss"
     server: "185.135.86.175"
     port: 9033
@@ -672,6 +660,18 @@ proxies:
     cipher: "aes-256-cfb"
     password: "hbtvgUz5uNYyB3Rf"
     udp: true
+  - name: "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-45.38.143.210:30584"
+    type: "vless"
+    server: "45.38.143.210"
+    port: 30584
+    uuid: "cebc5f19-18d9-48e6-9029-fb4b04caf393"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "m.vk.com"
+    reality-opts:
+      public-key: "2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y"
+      short-id: "67ece882d65d0f1a"
   - name: "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
     type: "vless"
     server: "195.123.213.28"
@@ -686,6 +686,19 @@ proxies:
     reality-opts:
       public-key: "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo"
       short-id: "5c256336e3b673fa"
+  - name: "🇱🇻 🆔ar14n24b 🔒 VL-TCP- ❔ XX 147ms"
+    type: "vless"
+    server: "center.therealcs.shop"
+    port: 26225
+    uuid: "f4e6ede6-f06b-48f8-aaf0-c84c20d51c78"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "aws.amazon.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "p2TsZUZnfujrMqLL3th-ChpSJaRYdWqVyFvJu7lmQ30"
+      short-id: "b39d860acf"
   - name: "🇱🇻 🔒 VL-GRPC-RLT 🇱🇻 LV-91.108.189.10:443"
     type: "vless"
     server: "91.108.189.10"
@@ -730,12 +743,11 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇱🇻 REALITY|LV🇱🇻 | 45.38.143.210-30584 | 124.11ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 107.46ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 130.42ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 108.8ms"
-      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+123.21ms"
-      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+118.15ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 135.78ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 158.99ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 149.61ms"
+      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+153.52ms"
+      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+147.02ms"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9007"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-31.59.106.118:443"
@@ -746,7 +758,9 @@ proxy-groups:
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9068"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9082"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9036"
+      - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-45.38.143.210:30584"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
+      - "🇱🇻 🆔ar14n24b 🔒 VL-TCP- ❔ XX 147ms"
       - "🇱🇻 🔒 VL-GRPC-RLT 🇱🇻 LV-91.108.189.10:443"
       - "🇱🇻 107-🇱🇻 LV grpc-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
@@ -757,12 +771,11 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇱🇻 REALITY|LV🇱🇻 | 45.38.143.210-30584 | 124.11ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 107.46ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 130.42ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 108.8ms"
-      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+123.21ms"
-      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+118.15ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 135.78ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 158.99ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 149.61ms"
+      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+153.52ms"
+      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+147.02ms"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9007"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-31.59.106.118:443"
@@ -773,7 +786,9 @@ proxy-groups:
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9068"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9082"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9036"
+      - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-45.38.143.210:30584"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
+      - "🇱🇻 🆔ar14n24b 🔒 VL-TCP- ❔ XX 147ms"
       - "🇱🇻 🔒 VL-GRPC-RLT 🇱🇻 LV-91.108.189.10:443"
       - "🇱🇻 107-🇱🇻 LV grpc-reality ✂️@GheychiAmoozesh"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
@@ -785,12 +800,11 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇱🇻 REALITY|LV🇱🇻 | 45.38.143.210-30584 | 124.11ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 107.46ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 130.42ms"
-      - "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 108.8ms"
-      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+123.21ms"
-      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+118.15ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 195.123.209.159-8443 | 135.78ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 94.183.234.245-443 | 158.99ms"
+      - "🇱🇻 REALITY|LV🇱🇻 | 188.253.21.106-443 | 149.61ms"
+      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9094+|+153.52ms"
+      - "🇱🇻 LV🇱🇻+|+185.135.86.175-9033+|+147.02ms"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9017"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9007"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-31.59.106.118:443"
@@ -801,7 +815,9 @@ proxy-groups:
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9068"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9082"
       - "🇱🇻 🔒 SS-TCP-NA 🇱🇻 LV-185.135.86.175:9036"
+      - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-45.38.143.210:30584"
       - "🇱🇻 🔒 VL-TCP-RLT 🇱🇻 LV-195.123.213.28:443"
+      - "🇱🇻 🆔ar14n24b 🔒 VL-TCP- ❔ XX 147ms"
       - "🇱🇻 🔒 VL-GRPC-RLT 🇱🇻 LV-91.108.189.10:443"
       - "🇱🇻 107-🇱🇻 LV grpc-reality ✂️@GheychiAmoozesh"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"

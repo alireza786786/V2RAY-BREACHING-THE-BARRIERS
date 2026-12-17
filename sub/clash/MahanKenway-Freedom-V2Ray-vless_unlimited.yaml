@@ -527,16 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇩🇪 DE | 91.107.246.183"
-    type: "vless"
-    server: "london1.herfeishoo20.com"
-    port: 443
-    uuid: "05c1e0ae-20b2-497e-b3fb-4ec61d80c005"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/"
   - name: "🇺🇸 US | 172.66.213.209"
     type: "vless"
     server: "172.66.213.209"
@@ -1161,20 +1151,6 @@ proxies:
     client-fingerprint: "chrome"
     alpn:
       - "h2"
-  - name: "🇷🇺 RU | 45.67.32.147"
-    type: "vless"
-    server: "torless.duckdns.org"
-    port: 443
-    uuid: "80a7501b-8d1b-4e9d-bea5-903fb1053274"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "torless.duckdns.org"
-    client-fingerprint: "random"
-    ws-opts:
-      path: "/getupdates"
-      headers:
-        Host: "torless.duckdns.org"
   - name: "🇳🇱 NL | 151.101.204.190"
     type: "vless"
     server: "151.101.204.190"
@@ -1289,6 +1265,16 @@ proxies:
     reality-opts:
       public-key: "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc"
       short-id: "123abcdf"
+  - name: "🇮🇷 IR | 5.202.8.2"
+    type: "vless"
+    server: "s4.tehranionliine.ir"
+    port: 80
+    uuid: "937dde02-4ce6-4f0d-a3be-27aef7d3ef46"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/"
   - name: "🇫🇮 FI | 62.238.75.222"
     type: "vless"
     server: "filekadeh.doccity.ir"
@@ -1926,20 +1912,6 @@ proxies:
       path: "/"
       headers:
         Host: "turboo-server-fastly.com"
-  - name: "🇮🇱 IL | 109.66.98.241"
-    type: "vless"
-    server: "fi12.h1cloud.net"
-    port: 25346
-    uuid: "eb49d7c0-b97f-470a-86eb-323587467980"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cdn-fi.floweb.club"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w"
-      short-id: "f4b172a5760c2a5a"
   - name: "🇨🇦 CA | 188.114.97.183"
     type: "vless"
     server: "188.114.97.183"
@@ -2134,7 +2106,6 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇩🇪 DE | 91.107.246.183"
       - "🇺🇸 US | 172.66.213.209"
       - "🇳🇱 NL | 155.94.135.176"
       - "🇮🇷 IR | 94.184.35.69"
@@ -2184,7 +2155,6 @@ proxy-groups:
       - "🇺🇸 US | 172.64.149.54"
       - "🇷🇺 RU | 196.240.5.35"
       - "🇷🇺 RU | 196.240.6.126"
-      - "🇷🇺 RU | 45.67.32.147"
       - "🇳🇱 NL | 151.101.204.190"
       - "🇺🇸 US | 104.17.163.123"
       - "🇺🇸 US | 104.16.79.73"
@@ -2194,6 +2164,7 @@ proxy-groups:
       - "🇺🇸 US | 199.232.78.160-1"
       - "🇺🇸 US | 199.232.78.159"
       - "🇩🇪 DE | 146.103.42.165"
+      - "🇮🇷 IR | 5.202.8.2"
       - "🇫🇮 FI | 62.238.75.222"
       - "🇫🇮 FI | 62.238.77.128"
       - "🇺🇸 US | 8.6.112.0-1"
@@ -2245,7 +2216,6 @@ proxy-groups:
       - "🇺🇸 US | 172.67.65.158"
       - "🇩🇪 DE | 31.172.71.141"
       - "🇺🇸 US | 199.232.237.79"
-      - "🇮🇱 IL | 109.66.98.241"
       - "🇨🇦 CA | 188.114.97.183"
       - "🇨🇾 CY | 154.92.9.46"
       - "🇺🇸 US | 104.16.147.32"
@@ -2268,7 +2238,6 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇩🇪 DE | 91.107.246.183"
       - "🇺🇸 US | 172.66.213.209"
       - "🇳🇱 NL | 155.94.135.176"
       - "🇮🇷 IR | 94.184.35.69"
@@ -2318,7 +2287,6 @@ proxy-groups:
       - "🇺🇸 US | 172.64.149.54"
       - "🇷🇺 RU | 196.240.5.35"
       - "🇷🇺 RU | 196.240.6.126"
-      - "🇷🇺 RU | 45.67.32.147"
       - "🇳🇱 NL | 151.101.204.190"
       - "🇺🇸 US | 104.17.163.123"
       - "🇺🇸 US | 104.16.79.73"
@@ -2328,6 +2296,7 @@ proxy-groups:
       - "🇺🇸 US | 199.232.78.160-1"
       - "🇺🇸 US | 199.232.78.159"
       - "🇩🇪 DE | 146.103.42.165"
+      - "🇮🇷 IR | 5.202.8.2"
       - "🇫🇮 FI | 62.238.75.222"
       - "🇫🇮 FI | 62.238.77.128"
       - "🇺🇸 US | 8.6.112.0-1"
@@ -2379,7 +2348,6 @@ proxy-groups:
       - "🇺🇸 US | 172.67.65.158"
       - "🇩🇪 DE | 31.172.71.141"
       - "🇺🇸 US | 199.232.237.79"
-      - "🇮🇱 IL | 109.66.98.241"
       - "🇨🇦 CA | 188.114.97.183"
       - "🇨🇾 CY | 154.92.9.46"
       - "🇺🇸 US | 104.16.147.32"
@@ -2403,7 +2371,6 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇩🇪 DE | 91.107.246.183"
       - "🇺🇸 US | 172.66.213.209"
       - "🇳🇱 NL | 155.94.135.176"
       - "🇮🇷 IR | 94.184.35.69"
@@ -2453,7 +2420,6 @@ proxy-groups:
       - "🇺🇸 US | 172.64.149.54"
       - "🇷🇺 RU | 196.240.5.35"
       - "🇷🇺 RU | 196.240.6.126"
-      - "🇷🇺 RU | 45.67.32.147"
       - "🇳🇱 NL | 151.101.204.190"
       - "🇺🇸 US | 104.17.163.123"
       - "🇺🇸 US | 104.16.79.73"
@@ -2463,6 +2429,7 @@ proxy-groups:
       - "🇺🇸 US | 199.232.78.160-1"
       - "🇺🇸 US | 199.232.78.159"
       - "🇩🇪 DE | 146.103.42.165"
+      - "🇮🇷 IR | 5.202.8.2"
       - "🇫🇮 FI | 62.238.75.222"
       - "🇫🇮 FI | 62.238.77.128"
       - "🇺🇸 US | 8.6.112.0-1"
@@ -2514,7 +2481,6 @@ proxy-groups:
       - "🇺🇸 US | 172.67.65.158"
       - "🇩🇪 DE | 31.172.71.141"
       - "🇺🇸 US | 199.232.237.79"
-      - "🇮🇱 IL | 109.66.98.241"
       - "🇨🇦 CA | 188.114.97.183"
       - "🇨🇾 CY | 154.92.9.46"
       - "🇺🇸 US | 104.16.147.32"

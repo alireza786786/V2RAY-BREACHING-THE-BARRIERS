@@ -714,7 +714,19 @@ proxies:
     tls: true
     network: "tcp"
     servername: "peaceful-lamprey.otter826.click"
-  - name: "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 260.51ms"
+  - name: "🇭🇰 REALITY|HK🇭🇰 | 64.118.134.42-443 | 188.23ms"
+    type: "vless"
+    server: "64.118.134.42"
+    port: 443
+    uuid: "bc4f0c67-f53b-579f-b555-43fdcc192f00"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "hk01.nube.mirrorspeed.com"
+    reality-opts:
+      public-key: "Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI"
+      short-id: "644b6810b537edec"
+  - name: "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 239.11ms"
     type: "vless"
     server: "fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com"
     port: 22612
@@ -728,20 +740,7 @@ proxies:
     reality-opts:
       public-key: "aCMX1OLSOnNbaZoo6IIW6K93jMjCWaJRyJu1gOw-ig8"
       short-id: "4654f9b4"
-  - name: "🇭🇰 REALITY|HK🇭🇰 | 210.0.244.253-443 | 198.7ms"
-    type: "vless"
-    server: "210.0.244.253"
-    port: 443
-    uuid: "4f802645-ef89-4ad4-8bb9-92304a7dafe5"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4"
-      short-id: "ccbf79e34616"
-  - name: "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.51ms"
+  - name: "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 178.81ms"
     type: "trojan"
     server: "119.246.1.143"
     port: 443
@@ -749,12 +748,19 @@ proxies:
     udp: true
     tls: true
     network: "tcp"
-  - name: "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+199.39ms"
+  - name: "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+188.5ms"
     type: "ss"
     server: "103.149.182.79"
     port: 8388
     cipher: "chacha20-ietf"
     password: "asd123456"
+    udp: true
+  - name: "🇭🇰 HK🇭🇰+|+38.207.142.92-3443+|+452.06ms"
+    type: "ss"
+    server: "38.207.142.92"
+    port: 3443
+    cipher: "chacha20-ietf-poly1305"
+    password: "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
     udp: true
   - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.167.120.170:443"
     type: "vless"
@@ -770,13 +776,6 @@ proxies:
     reality-opts:
       public-key: "6Xg5i8jU13Zi882QskEyVadL0P4_hcqpE5LfBCqqu0M"
       short-id: "16e4"
-  - name: "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-38.207.142.92:3443"
-    type: "ss"
-    server: "38.207.142.92"
-    port: 3443
-    cipher: "chacha20-ietf-poly1305"
-    password: "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM"
-    udp: true
   - name: "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.77.216:443"
     type: "vless"
     server: "54.46.77.216"
@@ -895,6 +894,14 @@ proxies:
     tls: true
     network: "tcp"
     servername: "dear-cockatoo.otter826.click"
+  - name: "🇭🇰 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 221ms"
+    type: "vmess"
+    server: "87.83.171.8"
+    port: 1270
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
   - name: "🇭🇰 🔒 VM-WS-NA 🇭🇰 HK-156.245.232.239:35043"
     type: "vmess"
     server: "156.245.232.239"
@@ -911,27 +918,33 @@ proxies:
     alterId: 0
     cipher: "auto"
     udp: true
-  - name: "🇭🇰 vmess-38.55.96.246:2082"
-    type: "vmess"
-    server: "38.55.96.246"
-    port: 2082
-    uuid: "e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8"
-    alterId: 0
-    cipher: "auto"
-    udp: true
   - name: "🇭🇰 🇭🇰 Hong Kong, Hong Kong"
+    type: "ss"
+    server: "151.247.44.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇭🇰 🇭🇰 Hong Kong, Hong Kong-1"
+    type: "ss"
+    server: "hk.juzivpn.icu"
+    port: 2096
+    cipher: "chacha20-ietf-poly1305"
+    password: "eb6cd4bc-8636-4326-bb56-00bbc1320de5"
+    udp: true
+  - name: "🇭🇰 🇭🇰 Hong Kong, Hong Kong-2"
     type: "ss"
     server: "43.154.98.199"
     port: 18888
     cipher: "chacha20-ietf-poly1305"
     password: "4b6bc6ca5a8dc860"
     udp: true
-  - name: "🇭🇰 🇭🇰 Hong Kong, Hong Kong-1"
+  - name: "🇭🇰 85.121.245.200"
     type: "ss"
-    server: "151.247.44.9"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: "85.121.245.200"
+    port: 2096
+    cipher: "chacha20-ietf-poly1305"
+    password: "afbb4e0c-47a7-4fa4-bf9d-ee1793a29d97"
     udp: true
   - name: "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
     type: "anytls"
@@ -1003,12 +1016,12 @@ proxy-groups:
       - "🇭🇰 Hong Kong 🇭🇰-7"
       - "🇭🇰 Hong Kong 🇭🇰-8"
       - "🇭🇰 Hong Kong 🇭🇰-9"
-      - "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 260.51ms"
-      - "🇭🇰 REALITY|HK🇭🇰 | 210.0.244.253-443 | 198.7ms"
-      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.51ms"
-      - "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+199.39ms"
+      - "🇭🇰 REALITY|HK🇭🇰 | 64.118.134.42-443 | 188.23ms"
+      - "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 239.11ms"
+      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 178.81ms"
+      - "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+188.5ms"
+      - "🇭🇰 HK🇭🇰+|+38.207.142.92-3443+|+452.06ms"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.167.120.170:443"
-      - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-38.207.142.92:3443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.77.216:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-130.49.86.6:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
@@ -1020,11 +1033,13 @@ proxy-groups:
       - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
       - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
       - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
+      - "🇭🇰 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 221ms"
       - "🇭🇰 🔒 VM-WS-NA 🇭🇰 HK-156.245.232.239:35043"
       - "🇭🇰 vmess-151.247.44.17:1270"
-      - "🇭🇰 vmess-38.55.96.246:2082"
       - "🇭🇰 🇭🇰 Hong Kong, Hong Kong"
       - "🇭🇰 🇭🇰 Hong Kong, Hong Kong-1"
+      - "🇭🇰 🇭🇰 Hong Kong, Hong Kong-2"
+      - "🇭🇰 85.121.245.200"
       - "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 121-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 122-🇭🇰 HK ws ✂️@GheychiAmoozesh"
@@ -1057,12 +1072,12 @@ proxy-groups:
       - "🇭🇰 Hong Kong 🇭🇰-7"
       - "🇭🇰 Hong Kong 🇭🇰-8"
       - "🇭🇰 Hong Kong 🇭🇰-9"
-      - "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 260.51ms"
-      - "🇭🇰 REALITY|HK🇭🇰 | 210.0.244.253-443 | 198.7ms"
-      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.51ms"
-      - "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+199.39ms"
+      - "🇭🇰 REALITY|HK🇭🇰 | 64.118.134.42-443 | 188.23ms"
+      - "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 239.11ms"
+      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 178.81ms"
+      - "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+188.5ms"
+      - "🇭🇰 HK🇭🇰+|+38.207.142.92-3443+|+452.06ms"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.167.120.170:443"
-      - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-38.207.142.92:3443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.77.216:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-130.49.86.6:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
@@ -1074,11 +1089,13 @@ proxy-groups:
       - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
       - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
       - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
+      - "🇭🇰 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 221ms"
       - "🇭🇰 🔒 VM-WS-NA 🇭🇰 HK-156.245.232.239:35043"
       - "🇭🇰 vmess-151.247.44.17:1270"
-      - "🇭🇰 vmess-38.55.96.246:2082"
       - "🇭🇰 🇭🇰 Hong Kong, Hong Kong"
       - "🇭🇰 🇭🇰 Hong Kong, Hong Kong-1"
+      - "🇭🇰 🇭🇰 Hong Kong, Hong Kong-2"
+      - "🇭🇰 85.121.245.200"
       - "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 121-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 122-🇭🇰 HK ws ✂️@GheychiAmoozesh"
@@ -1112,12 +1129,12 @@ proxy-groups:
       - "🇭🇰 Hong Kong 🇭🇰-7"
       - "🇭🇰 Hong Kong 🇭🇰-8"
       - "🇭🇰 Hong Kong 🇭🇰-9"
-      - "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 260.51ms"
-      - "🇭🇰 REALITY|HK🇭🇰 | 210.0.244.253-443 | 198.7ms"
-      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 198.51ms"
-      - "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+199.39ms"
+      - "🇭🇰 REALITY|HK🇭🇰 | 64.118.134.42-443 | 188.23ms"
+      - "🇭🇰 REALITY|HK🇭🇰 | fanasdhj.fajksvle12.fandjlsadhlkadhlkqwdsadasjhas.com-22612 | 239.11ms"
+      - "🇭🇰 HK🇭🇰 | 119.246.1.143-443 | 178.81ms"
+      - "🇭🇰 HK🇭🇰+|+103.149.182.79-8388+|+188.5ms"
+      - "🇭🇰 HK🇭🇰+|+38.207.142.92-3443+|+452.06ms"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-18.167.120.170:443"
-      - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-38.207.142.92:3443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-54.46.77.216:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-130.49.86.6:443"
       - "🇭🇰 🔒 VL-TCP-RLT 🇭🇰 HK-204.115.18.125:443"
@@ -1129,11 +1146,13 @@ proxy-groups:
       - "🇭🇰 🔒 VM-TCP-NA 🇭🇰 HK-87.85.142.50:29053"
       - "🇭🇰 🔒 SS-TCP-NA 🇭🇰 HK-112.120.103.177:40006"
       - "🇭🇰 🔒 TR-TCP-NA 🇭🇰 HK-185.244.208.185:443"
+      - "🇭🇰 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 221ms"
       - "🇭🇰 🔒 VM-WS-NA 🇭🇰 HK-156.245.232.239:35043"
       - "🇭🇰 vmess-151.247.44.17:1270"
-      - "🇭🇰 vmess-38.55.96.246:2082"
       - "🇭🇰 🇭🇰 Hong Kong, Hong Kong"
       - "🇭🇰 🇭🇰 Hong Kong, Hong Kong-1"
+      - "🇭🇰 🇭🇰 Hong Kong, Hong Kong-2"
+      - "🇭🇰 85.121.245.200"
       - "🇭🇰 120-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 121-🇭🇰 HK tls ✂️@GheychiAmoozesh"
       - "🇭🇰 122-🇭🇰 HK ws ✂️@GheychiAmoozesh"

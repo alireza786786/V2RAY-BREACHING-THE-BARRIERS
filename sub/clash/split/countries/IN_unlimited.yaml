@@ -625,6 +625,36 @@ proxies:
       path: "/c54a815e676d9acc"
       headers:
         Host: "xray-ikmqcro3-rapid-river-6.cloady.io"
+  - name: "🇮🇳 US🇺🇸 | play.google.com-443 | 9.95ms"
+    type: "vless"
+    server: "49.50.76.194"
+    port: 443
+    uuid: "a2d7890a-5451-4470-9300-a059792924bb"
+    udp: true
+    tls: false
+    network: "tcp"
+  - name: "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 489.05ms"
+    type: "vless"
+    server: "in.smrtai.top"
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q"
+      short-id: "6bdc8320"
+  - name: "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 253.17ms"
+    type: "vless"
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    udp: true
+    tls: false
+    network: "ws"
+    ws-opts:
+      path: "/vless"
   - name: "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
     type: "ss"
     server: "134.209.147.198"
@@ -659,30 +689,20 @@ proxies:
     reality-opts:
       public-key: "PuAGLfJy6cu1TNoHuKIKSxPetCbZI41fc8hQDjWPIAU"
       short-id: "9980e0609b0d3891"
-  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN66|1.6MB/s|DNSOK|GPT⁺-SG"
-    type: "ss"
-    server: "155.117.141.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇳 🇸🇬 | @WhiteDNS | SG168|513KB/s|DNSOK|GPT⁺-IN"
-    type: "vless"
-    server: "13.140.56.100"
-    port: 14430
-    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/vless"
-  - name: "🇮🇳 vmess-152.67.8.205:80"
+  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN45|2.6MB/s|DNSOK|GPT⁺-IN"
     type: "vmess"
     server: "152.67.8.205"
     port: 80
     uuid: "9db4c708-aef8-4359-821b-38e47990be0d"
     alterId: 0
     cipher: "auto"
+    udp: true
+  - name: "🇮🇳 🇮🇳 | @WhiteDNS | IN46|2.1MB/s|DNSOK|GPT⁺-SG"
+    type: "ss"
+    server: "155.117.141.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
@@ -706,12 +726,14 @@ proxy-groups:
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+      - "🇮🇳 US🇺🇸 | play.google.com-443 | 9.95ms"
+      - "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 489.05ms"
+      - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 253.17ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-65.20.69.97:443"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN66|1.6MB/s|DNSOK|GPT⁺-SG"
-      - "🇮🇳 🇸🇬 | @WhiteDNS | SG168|513KB/s|DNSOK|GPT⁺-IN"
-      - "🇮🇳 vmess-152.67.8.205:80"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN45|2.6MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN46|2.1MB/s|DNSOK|GPT⁺-SG"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -728,12 +750,14 @@ proxy-groups:
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+      - "🇮🇳 US🇺🇸 | play.google.com-443 | 9.95ms"
+      - "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 489.05ms"
+      - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 253.17ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-65.20.69.97:443"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN66|1.6MB/s|DNSOK|GPT⁺-SG"
-      - "🇮🇳 🇸🇬 | @WhiteDNS | SG168|513KB/s|DNSOK|GPT⁺-IN"
-      - "🇮🇳 vmess-152.67.8.205:80"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN45|2.6MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN46|2.1MB/s|DNSOK|GPT⁺-SG"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -751,12 +775,14 @@ proxy-groups:
       - "🇮🇳 France 🇫🇷-1"
       - "🇮🇳 France 🇫🇷-2"
       - "🇮🇳 🔒 VL-WS-TLS 🇮🇳 IN-13.140.74.242:443-1"
+      - "🇮🇳 US🇺🇸 | play.google.com-443 | 9.95ms"
+      - "🇮🇳 REALITY|IN🇮🇳 | in.smrtai.top-443 | 489.05ms"
+      - "🇮🇳 IN🇮🇳 | 13.140.56.100-14430 | 253.17ms"
       - "🇮🇳 🔒 SS-TCP-NA 🇮🇳 IN-134.209.147.198:990"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-65.20.69.97:443"
       - "🇮🇳 🔒 VL-TCP-RLT 🇮🇳 IN-194.61.31.126:2053"
-      - "🇮🇳 🇮🇳 | @WhiteDNS | IN66|1.6MB/s|DNSOK|GPT⁺-SG"
-      - "🇮🇳 🇸🇬 | @WhiteDNS | SG168|513KB/s|DNSOK|GPT⁺-IN"
-      - "🇮🇳 vmess-152.67.8.205:80"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN45|2.6MB/s|DNSOK|GPT⁺-IN"
+      - "🇮🇳 🇮🇳 | @WhiteDNS | IN46|2.1MB/s|DNSOK|GPT⁺-SG"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
