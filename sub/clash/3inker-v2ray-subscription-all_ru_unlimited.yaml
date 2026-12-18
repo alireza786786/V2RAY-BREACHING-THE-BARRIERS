@@ -529,85 +529,128 @@ rule-providers:
 proxies:
   - name: "🇷🇺 AetrisVPN"
     type: "vless"
-    server: "46.243.232.100"
-    port: 2083
+    server: "185.86.145.118"
+    port: 443
     uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
     udp: true
     tls: true
     network: "xhttp"
-    servername: "warmgull.com"
+    servername: "dearsail.com"
     client-fingerprint: "firefox"
+  - name: "🇷🇺 AetrisVPN-1"
+    type: "vless"
+    server: "smallyak.com"
+    port: 2053
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "smallyak.com"
+    client-fingerprint: "android"
+    ws-opts:
+      path: "/api/v2/events"
+  - name: "🇷🇺 AetrisVPN-2"
+    type: "vless"
+    server: "159.194.229.179"
+    port: 443
+    uuid: "110bbb92-bdb1-4970-8989-7b2c6e5a1762"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "static.rutube.ru"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno"
+      short-id: "00000000"
+  - name: "🇷🇺 Россия #19"
+    type: "vless"
+    server: "brookhaven.moltex.click"
+    port: 443
+    uuid: "d7bf61ac-7bef-452e-9359-c09cb53a25a4"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "brookhaven.moltex.click"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    grpc-opts:
+      grpc-service-name: "glush.wifi.v1"
+  - name: "🇷🇺 Россия #29"
+    type: "vless"
+    server: "cdn24.sharfvpn.top"
+    port: 443
+    uuid: "366ef429-ac3f-4131-83ae-48616df5a281"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "cdn24.sharfvpn.top"
+    client-fingerprint: "qq"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺"
+    type: "vless"
+    server: "kx7.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "cdn.study.golangwikito.cfd"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
+      short-id: "40a4b9403abe554c"
+  - name: "178.176.128.203"
+    type: "vless"
+    server: "178.176.128.203"
+    port: 443
+    uuid: "d7bf61ac-7bef-452e-9359-c09cb53a25a4"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇷🇺 AetrisVPN-3"
+    type: "vless"
+    server: "shop.tgcenterapp.ru"
+    port: 443
+    uuid: "e43829fe-a157-46ff-a416-00cc97f91c64"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "shop.tgcenterapp.ru"
+    client-fingerprint: "ios"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
+    type: "vless"
+    server: "russia-tcp.h1.vpnprime.ru"
+    port: 443
+    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    udp: true
+    tls: true
+    network: "raw"
+    servername: "90ac46t.msk1.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
+      short-id: "ec25ece1e3a2ca63"
+  - name: "🇷🇺 Россия #31"
+    type: "vless"
+    server: "slimelk.com"
+    port: 443
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "dearsail.com"
+    client-fingerprint: "safari"
     alpn:
       - "http/1.1"
       - "h2"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺"
-    type: "vless"
-    server: "orbit884.quorven.org"
-    port: 443
-    uuid: "97d77144-5d92-41dd-994c-c4a3004fe4f0"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "orbit884.quorven.org"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI"
-      short-id: "e6ceaacce552a2fc"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
-    type: "vless"
-    server: "rusnano-edge.top"
-    port: 443
-    uuid: "b316d5e1-e72d-40a3-b76f-ed20ad6bdc1b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "api.kieselgarten.top"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
-    type: "vless"
-    server: "185.175.159.236"
-    port: 443
-    uuid: "a10075b5-7ab3-43be-be67-f8136469b85d"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "heart.plusone.charity"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "AE7RL7GHPA-vpFclXdatLncEpzD7jDPQ51kb7jpHpVs"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-3"
-    type: "vless"
-    server: "orbitalmeshnet.top"
-    port: 443
-    uuid: "b316d5e1-e72d-40a3-b76f-ed20ad6bdc1b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "orbitalmeshnet.top"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-  - name: "🇷🇺 AetrisVPN-1"
-    type: "vless"
-    server: "46.8.97.252"
-    port: 443
-    uuid: "e629b5cf-1ee3-4ea3-8428-b2f673464762"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "sunset.jirahs.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "LxS5WGoE2w3XFcXqMp4QptzvVZz6EPy2N6hN09tsQXw"
-      short-id: "a178"
-  - name: "🇷🇺 AetrisVPN-2"
+  - name: "🇷🇺 AetrisVPN-4"
     type: "vless"
     server: "37.228.117.66"
     port: 443
@@ -621,276 +664,248 @@ proxies:
     reality-opts:
       public-key: "ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE"
       short-id: "0ce2fa2646efd228"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-4"
+  - name: "🇷🇺 AetrisVPN-5"
     type: "vless"
-    server: "s9.cz2.chillguy.pro"
+    server: "45.128.130.4"
     port: 443
-    uuid: "e4cadc49-d18e-4fb7-847f-700d79faf27e"
+    uuid: "ce72a1ed-d74d-4e2c-9114-9633760a18a8"
     udp: true
     tls: true
     network: "tcp"
-    servername: "s9.cz2.chillguy.pro"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "_x1nIK7DOa8aR4jDCJvLmxn1dVfbTcqhoDWJ82yGfxk"
-      short-id: "b6cb31da"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-5"
-    type: "vless"
-    server: "37.139.33.70"
-    port: 443
-    uuid: "dcf7471b-0b71-4fd8-88c6-3913c5a34179"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fr001d.yandexdisc.xyz"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "5Jyb33OES73NRWfeqAzUFlqZmng2lI7G5_hV2fOtukc"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-6"
-    type: "vless"
-    server: "gw4.securecdn-app.xyz"
-    port: 24805
-    uuid: "d2222681-3ca0-4e3d-8936-ad02aca5f638"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "manitu.de"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "UtW9-8Qiu1WuAyEtU1fi03ACTTxKRGuNPzX4jUq7WRs"
-      short-id: "81d75a75bd101798"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-7"
-    type: "vless"
-    server: "81.177.220.97"
-    port: 8443
-    uuid: "9acefc01-f649-42f8-a09e-9d62414f140b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "s3.storage.selcloud.ru"
-    client-fingerprint: "ios"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "XRhDQ9GSGfSQ_A_c8eIwgVmCu78XUHq49f3xbpvB2Xc"
-      short-id: "5ae2728a338a03ce"
-  - name: "🇷🇺 AetrisVPN-3"
-    type: "vless"
-    server: "31.177.111.156"
-    port: 443
-    uuid: "9fd5cf47-0205-47ea-944c-38194b0a5db4"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "31.177.111.156"
-    client-fingerprint: "firefox"
-    ws-opts:
-      path: "/static/events/91b3d224a202/"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-8"
-    type: "vless"
-    server: "212.109.218.189"
-    port: 443
-    uuid: "83c44052-7b61-4b4e-8e23-7f7e27c6ce16"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.lenovo.com"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE"
-      short-id: "0c203e78519eb899"
-  - name: "🇷🇺 AetrisVPN-4"
-    type: "vless"
-    server: "82.24.145.129"
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "bcd707t.es21.yarrowly.pics"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY"
-      short-id: "44c5c40fa91e2b97"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-9"
-    type: "vless"
-    server: "178.236.240.252"
-    port: 443
-    uuid: "27185955-ca64-4a29-819b-e585ea023de1"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "uni-fi.wgcsrv.stream"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "CKvI4MjnmZe3Dk4rPmLkaacfqSEfA_64TbveU9SH9Rs"
-      short-id: "b12dd60b9ce55810"
-  - name: "tg:VLESSFORU 🇷🇺"
-    type: "vless"
-    server: "entry17.hagrid-connected.com"
-    port: 443
-    uuid: "5ae2784f-faf8-2136-aadb-fce8f0a94f2a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "entry17.hagrid-connected.com"
-    client-fingerprint: "qq"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    flow: "xtls-rprx-vision"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-10"
-    type: "vless"
-    server: "alderport.top"
-    port: 443
-    uuid: "b316d5e1-e72d-40a3-b76f-ed20ad6bdc1b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "alderport.top"
+    servername: "api.aldershingle.top"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
       public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
       short-id: "a8"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-11"
+  - name: "🇷🇺 AetrisVPN-6"
     type: "vless"
-    server: "153.76.160.159"
-    port: 2103
-    uuid: "e32ea1d1-cf93-4e6a-8f7f-039c603a8b9e"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "gehz.foxxxylife.world"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "ktZwTv4kNGwzRnqH_Bo_GMQi2yaPewgcRNdmZqnvTms"
-      short-id: "e8908135e0446e51"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-12"
-    type: "vless"
-    server: "91.215.41.72"
-    port: 443
-    uuid: "3364ac60-8851-46df-875e-661191771461"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "5k7bjl.edge-assets.ru"
-    client-fingerprint: "edge"
-    alpn:
-      - "h2"
-      - "http/1.1"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-13"
-    type: "vless"
-    server: "pl06d.kubservice.icu"
-    port: 443
-    uuid: "89747202-5613-4d61-9db7-d28b3e2400af"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "pl06d.kubservice.icu"
-    client-fingerprint: "qq"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "z-TKWOWgZLfzQ-wNdwXQqVwaUgCmbchM2Xtrk1NGynU"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-14"
-    type: "vless"
-    server: "136.234.21.171"
-    port: 58556
-    uuid: "6289c848-d920-4fc2-a965-756a988d1cf4"
+    server: "78.159.240.11"
+    port: 445
+    uuid: "37af0181-5598-4aad-a040-d926bcb65757"
     udp: true
     tls: true
     network: "grpc"
-    servername: "e9da12g.de24.hopnode.icu"
-    client-fingerprint: "firefox"
+    servername: "passport.yandex.ru"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "rWhoozTOrxh6ZoODyHHtKEaCWPUP3snfynZp5P62nnk"
-      short-id: "99e0099df39b25cc"
+      public-key: "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA"
     grpc-opts:
-      grpc-service-name: "2eab25483a33"
-  - name: "🇷🇺 AetrisVPN-5"
-    type: "vless"
-    server: "37.139.42.179"
-    port: 443
-    uuid: "5009a88b-5980-421b-9fa1-cabafbd706d8"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "vivozim.vyvoz-musora.cc"
-    client-fingerprint: "edge"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/e8ws"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-15"
-    type: "vless"
-    server: "46.8.97.129"
-    port: 8443
-    uuid: "e629b5cf-1ee3-4ea3-8428-b2f673464762"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "quartz.jirahs.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "svq54gNfhmuWLEywwn4pomd6b40wKJG8MYUKU4ZT3CI"
-      short-id: "6e81"
-  - name: "🇷🇺 AetrisVPN-6"
-    type: "vless"
-    server: "shop.tgcenterapp.ru"
-    port: 443
-    uuid: "e43829fe-a157-46ff-a416-00cc97f91c64"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "shop.tgcenterapp.ru"
-    client-fingerprint: "ios"
-    alpn:
-      - "h2"
-      - "http/1.1"
+      grpc-service-name: "grpc"
   - name: "🇷🇺 AetrisVPN-7"
     type: "vless"
-    server: "russia-tcp.h1.vpnprime.ru"
+    server: "157.22.192.234"
     port: 443
-    uuid: "70dbe40d-1974-49ab-a293-cf6063298321"
+    uuid: "d96d4e3a-a2ff-4f63-979e-632b79d16fcb"
     udp: true
     tls: true
     network: "tcp"
-    servername: "90ac46t.msk1.safetunn.shop"
+    servername: "www.lamoda.ru"
     client-fingerprint: "edge"
+    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24"
-      short-id: "ec25ece1e3a2ca63"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-16"
+      public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
+      short-id: "14b06766e0c1d3b2"
+  - name: "🇷🇺 Россия #33"
     type: "vless"
-    server: "kx7.pythonmakemigreat.wiki"
-    port: 8443
+    server: "az-ru.anti-zapret.com"
+    port: 443
+    uuid: "9d4683bb-2bf0-449e-a1c5-6eb6ccf9e061"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "ru.srv.anti-zapret.com"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY"
+      short-id: "58fbcddfaae3ade9"
+  - name: "🇷🇺 AetrisVPN-8"
+    type: "vless"
+    server: "cdn.dobrotogether.fun"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "cdn.dobrotogether.fun"
+    client-fingerprint: "chrome"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/session-ws"
+      headers:
+        Host: "cdn.dobrotogether.fun"
+  - name: "juniperatlas.elvano.website"
+    type: "vless"
+    server: "juniperatlas.elvano.website"
+    port: 443
+    uuid: "d7bf61ac-7bef-452e-9359-c09cb53a25a4"
+    udp: true
+    tls: false
+    network: "xhttp"
+  - name: "🇷🇺 Россия #27"
+    type: "vless"
+    server: "ip.wit.cluod.avngshop.ir"
+    port: 443
+    uuid: "0dfd64b9-3592-40dd-a73a-194a5686cdc2"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "decdn2.gymyoga.ir"
+    client-fingerprint: "chrome"
+    alpn:
+      - "h3"
+      - "h2"
+  - name: "🇷🇺 AetrisVPN-9"
+    type: "vless"
+    server: "warmgull.com"
+    port: 2083
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "warmgull.com"
+    client-fingerprint: "firefox"
+  - name: "🇷🇺 Россия #32"
+    type: "vless"
+    server: "fenjournal.novacelestia.live"
+    port: 443
+    uuid: "9fd5cf47-0205-47ea-944c-38194b0a5db4"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "fenjournal.novacelestia.live"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+    grpc-opts:
+      grpc-service-name: "glush.pl.wifi.v1"
+  - name: "🇷🇺 AetrisVPN-10"
+    type: "vless"
+    server: "46.243.232.100"
+    port: 2083
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "warmgull.com"
+    client-fingerprint: "firefox"
+    alpn:
+      - "http/1.1"
+      - "h2"
+  - name: "🇷🇺 AetrisVPN-11"
+    type: "vless"
+    server: "xsru1.ddnsfree.com"
+    port: 443
+    uuid: "c90395e6-2140-47ad-a54d-9b166729d3ef"
+    udp: true
+    tls: true
+    network: "grpc"
+    servername: "xsru1.ddnsfree.com"
+    client-fingerprint: "edge"
+    grpc-opts:
+      grpc-service-name: "grpc-ru"
+  - name: "🇷🇺 Россия #28"
+    type: "vless"
+    server: "yacdn3.omgcloud.ru"
+    port: 443
+    uuid: "b58213a9-8137-4ed1-a901-a3d0de1f3fb8"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "yacdn3.omgcloud.ru"
+    client-fingerprint: "edge"
+    alpn:
+      - "http/1.1"
+      - "h2"
+  - name: "🇷🇺 Россия #37"
+    type: "vless"
+    server: "5.178.85.196"
+    port: 443
+    uuid: "de11bf66-a8b8-412a-9d38-205971f9ffe0"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "tutu.logstream.cc"
+  - name: "🇷🇺 Россия #23"
+    type: "vless"
+    server: "r8.pythonmakemigreat.wiki"
+    port: 443
     uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
     udp: true
     tls: true
     network: "xhttp"
     servername: "cdn.study.golangwikito.cfd"
-    client-fingerprint: "safari"
+    client-fingerprint: "edge"
     reality-opts:
       public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-17"
+  - name: "🇷🇺 Россия #35"
     type: "vless"
-    server: "lib-41225294.bnv.lol"
+    server: "st23.erast-gold.ru"
     port: 443
-    uuid: "96184312-b7e8-4bfa-8c46-68d69dea5775"
+    uuid: "234aa572-de1d-420b-9101-a305cfd4f1de"
     udp: true
     tls: true
     network: "xhttp"
-    servername: "sunset.jirahs.ru"
+    servername: "st23.erast-gold.ru"
     client-fingerprint: "firefox"
+  - name: "🇷🇺 Россия #21"
+    type: "vless"
+    server: "bayleaf.elvano.website"
+    port: 443
+    uuid: "d7bf61ac-7bef-452e-9359-c09cb53a25a4"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "bayleaf.elvano.website"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇷🇺 AetrisVPN-12"
+    type: "vless"
+    server: "85.192.27.148"
+    port: 4443
+    uuid: "8182a5f5-f32c-47de-ac38-010e8681d7cb"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "api-maps.yandex.ru"
+    client-fingerprint: "safari"
+    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "LxS5WGoE2w3XFcXqMp4QptzvVZz6EPy2N6hN09tsQXw"
-      short-id: "a178"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-18"
+      public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
+      short-id: "3f645109a2aeec5c"
+  - name: "🇷🇺 AetrisVPN-13"
+    type: "vless"
+    server: "46.243.234.230"
+    port: 2053
+    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "burstwe.net"
+    alpn:
+      - "http/1.1"
+    ws-opts:
+      path: "/api/v2/events"
+      headers:
+        Host: "burstwe.net"
+  - name: "🇷🇺 Россия #30"
+    type: "vless"
+    server: "138.249.18.115"
+    port: 443
+    uuid: "17729394-3976-4dbb-afc9-4939d4d4fabf"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "sea.eidoslab.cc"
+    client-fingerprint: "firefox"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇷🇺 Россия #20"
     type: "vless"
     server: "r8.pythonmakemigreat.wiki"
     port: 8443
@@ -902,48 +917,70 @@ proxies:
     client-fingerprint: "qq"
     reality-opts:
       public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-19"
+  - name: "🇷🇺 Россия #34"
     type: "vless"
-    server: "45.15.179.54"
+    server: "46.8.97.252"
     port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    uuid: "e629b5cf-1ee3-4ea3-8428-b2f673464762"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "bdc5a0t.lt4.h1clayd.click"
+    network: "xhttp"
+    servername: "sunset.jirahs.ru"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "LxS5WGoE2w3XFcXqMp4QptzvVZz6EPy2N6hN09tsQXw"
+      short-id: "a178"
+  - name: "🇷🇺 Россия #36"
+    type: "vless"
+    server: "87.228.101.40"
+    port: 443
+    uuid: "de11bf66-a8b8-412a-9d38-205971f9ffe0"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "illusion1.logstream.cc"
+  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
+    type: "vless"
+    server: "31.76.65.68"
+    port: 443
+    uuid: "378fe1ae-f8a3-4047-81fe-75df2225c707"
+    udp: true
+    tls: true
+    network: "xhttp"
+    servername: "us1.larp.k.vu"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
-      short-id: "0b7a02ad3ef5b4e3"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-20"
+      public-key: "NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws"
+      short-id: "3d42f7a26fea77de"
+  - name: "tg:VLESSFORU 🇷🇺"
     type: "vless"
-    server: "lve.chick-chirik.com"
-    port: 443
-    uuid: "fe46a700-2331-4940-9b05-21c9d5ae87b1"
+    server: "94.141.162.76"
+    port: 4443
+    uuid: "8182a5f5-f32c-47de-ac38-010e8681d7cb"
     udp: true
     tls: true
     network: "tcp"
-    servername: "lv-forward-test.chick-chirik.com"
-    client-fingerprint: "chrome"
+    servername: "api-maps.yandex.ru"
+    client-fingerprint: "qq"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI"
-      short-id: "14cb261561314187"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-21"
+      public-key: "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE"
+      short-id: "3f645109a2aeec5c"
+  - name: "🇷🇺 AetrisVPN-14"
     type: "vless"
-    server: "45.8.147.155"
-    port: 443
-    uuid: "ea773469-7fe9-42fb-9373-a4587bcd29ed"
+    server: "139.100.213.138"
+    port: 14443
+    uuid: "8fa24e05-b703-4c42-b521-b7bddbacd476"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "www.asus.com"
-    client-fingerprint: "chrome"
+    network: "raw"
+    servername: "139.100.213.138"
+    client-fingerprint: "edge"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA"
-      short-id: "66b0cc1f14a27ff9"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-22"
+      public-key: "A7jp09RzW0qdxfqH-lZmibA6WZRseImQ8tqwuRix2B4"
+      short-id: "e2d87e9815c5a3cf"
+  - name: "🇷🇺 Россия #26"
     type: "vless"
     server: "terrace.elvano.website"
     port: 443
@@ -955,398 +992,41 @@ proxies:
     client-fingerprint: "firefox"
     alpn:
       - "h2"
-  - name: "🇷🇺 AetrisVPN-8"
+  - name: "🇷🇺 Россия #24"
     type: "vless"
-    server: "194.26.229.207"
-    port: 2200
-    uuid: "026ecbd6-2838-40f6-b530-d2c303c4f629"
-    udp: true
-    tls: false
-    network: "ws"
-    ws-opts:
-      path: "/v1"
-      headers:
-        Host: "rzd.ru"
-  - name: "🇷🇺 AetrisVPN-9"
-    type: "vless"
-    server: "smallyak.com"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "smallyak.com"
-    client-fingerprint: "edge"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
-  - name: "🇷🇺 AetrisVPN-10"
-    type: "vless"
-    server: "191.44.56.199"
-    port: 443
-    uuid: "3eb28e94-7137-4597-9cc1-e54481ca1f52"
+    server: "89.169.38.196"
+    port: 24444
+    uuid: "fade2c10-5c52-4182-b76c-cd6cae9a3228"
     udp: true
     tls: true
     network: "tcp"
-    servername: "static.alexstrengerrrr.com"
+    servername: "static.moy-sad-ogorod.site"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "OE4fyMrmMMODUVb5PBINa3y5fFMUaHdz90OSuRSkVTc"
-      short-id: "2a37aadae9659c1c"
-  - name: "🇷🇺 AetrisVPN-11"
-    type: "vless"
-    server: "fr001d.yandexdisc.xyz"
-    port: 443
-    uuid: "dcf7471b-0b71-4fd8-88c6-3913c5a34179"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "fr001d.yandexdisc.xyz"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "5Jyb33OES73NRWfeqAzUFlqZmng2lI7G5_hV2fOtukc"
-  - name: "🇷🇺 AetrisVPN-12"
-    type: "vless"
-    server: "185.86.145.118"
-    port: 2053
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "smallyak.com"
-    client-fingerprint: "edge"
-    alpn:
-      - "http/1.1"
-    ws-opts:
-      path: "/api/v2/events"
-      headers:
-        Host: "smallyak.com"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-23"
-    type: "vless"
-    server: "136.234.21.165"
-    port: 57133
-    uuid: "c438ee30-b90d-504d-96e7-9658e0fc0c36"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "694331t.pl9.pellwick.top"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "C90opmMUMenRE7ZCwZag-c8VqbW-hC7F1WToxWsBins"
-      short-id: "4bda0c0b9e54b8ee"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-24"
-    type: "vless"
-    server: "r7.pythonmakemigreat.wiki"
-    port: 8443
-    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "cdn.study.golangwikito.cfd"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
-      short-id: "40a4b9403abe554c"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-25"
-    type: "vless"
-    server: "82.202.180.130"
-    port: 443
-    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "api-05.maxcdn.lc"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-26"
-    type: "vless"
-    server: "r8.pythonmakemigreat.wiki"
-    port: 443
-    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "cdn.study.golangwikito.cfd"
-    client-fingerprint: "edge"
-    reality-opts:
-      public-key: "QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-27"
-    type: "vless"
-    server: "138.16.160.132"
-    port: 443
-    uuid: "Fluffy_VPN-IrUwcGXw"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "ya.ru"
-    client-fingerprint: "safari"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-28"
-    type: "vless"
-    server: "188.68.220.238"
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "tea-notes.online"
-    client-fingerprint: "edge"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "7geNrt8zrhhuHpHU2pXrOUxO9Ru3K_XAWBkW4doP1Do"
-      short-id: "9b4763fb945788d6"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-29"
-    type: "vless"
-    server: "45.8.146.172"
-    port: 443
-    uuid: "75c597e2-f34e-41b0-acf9-5b6bc05f7ec7"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.logitech.com"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg"
-      short-id: "f78bf48629ccc913"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-30"
-    type: "vless"
-    server: "91.132.190.191"
-    port: 443
-    uuid: "86fc90d5-67de-46cb-b1b9-c98067c80df9"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "www.wildberries.ru"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs"
-      short-id: "793396d68d218397"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-31"
-    type: "vless"
-    server: "46.8.97.252"
-    port: 443
-    uuid: "96184312-b7e8-4bfa-8c46-68d69dea5775"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "sunset.jirahs.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "LxS5WGoE2w3XFcXqMp4QptzvVZz6EPy2N6hN09tsQXw"
-      short-id: "a178"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-32"
-    type: "vless"
-    server: "185.12.127.163"
-    port: 443
-    uuid: "97d77144-5d92-41dd-994c-c4a3004fe4f0"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "orbit884.quorven.org"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI"
-      short-id: "e6ceaacce552a2fc"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-33"
-    type: "vless"
-    server: "45.90.247.247"
-    port: 8443
-    uuid: "11001504-4fc5-49cb-85e8-e0b04d67c795"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "fast-speed.online"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g"
-      short-id: "7c3f9a21"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-34"
-    type: "vless"
-    server: "api-05.maxcdn.lc"
-    port: 443
-    uuid: "ada7e824-5efe-46f9-bbe9-0568f7798800"
-    udp: true
-    tls: true
-    network: "grpc"
-    servername: "api-05.maxcdn.lc"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0"
-      short-id: "316d0a3751f3122d"
-    grpc-opts:
-      grpc-service-name: "google.storage.v2.Storage"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-35"
-    type: "vless"
-    server: "188.130.139.13"
-    port: 8506
-    uuid: "878df5a3-3743-433b-b8cf-8120fc62000b"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "figuno.karzino-connected.com"
-    client-fingerprint: "chrome"
-    alpn:
-      - "h2"
-      - "http/1.1"
-    flow: "xtls-rprx-vision"
-  - name: "🇷🇺 AetrisVPN-13"
-    type: "vless"
-    server: "warmgull.com"
-    port: 2083
-    uuid: "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "warmgull.com"
-    client-fingerprint: "firefox"
-    alpn:
-      - "http/1.1"
-      - "h2"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-36"
-    type: "vless"
-    server: "95.81.123.150"
-    port: 8443
-    uuid: "3f053e97-3329-459c-bf20-d8c74ca7d03a"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "make-academy.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs"
-      short-id: "11fabcaec9235f38"
-  - name: "🇷🇺 AetrisVPN-14"
-    type: "vless"
-    server: "31.76.104.179"
-    port: 17443
-    uuid: "a10e0042-a39a-4deb-a0aa-dd75a73886a4"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ligastavok.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10"
-      short-id: "f28145401b4f633a"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-37"
-    type: "vless"
-    server: "45.131.41.209"
-    port: 443
-    uuid: "188f83ee-2c07-410e-b4fa-186cd4e85c19"
-    udp: true
-    tls: true
-    network: "raw"
-    servername: "park-notes.online"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "0OWu3q6ENJ_8UHRttMNU_hbpHuo24fFO-RFDGNlBmEE"
-      short-id: "468c24cd9125cb78"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-38"
-    type: "vless"
-    server: "alderbloom.gerqix.online"
-    port: 443
-    uuid: "9fd5cf47-0205-47ea-944c-38194b0a5db4"
-    udp: true
-    tls: true
-    network: "xhttp"
-    servername: "inlet.gerqix.online"
-    client-fingerprint: "firefox"
-    alpn:
-      - "h2"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-39"
-    type: "vless"
-    server: "lib-b3360453.bnv.lol"
-    port: 2103
-    uuid: "e0799f77-d2f1-466d-8c9c-628113cd1cc4"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "gehz.foxxxylife.world"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "ktZwTv4kNGwzRnqH_Bo_GMQi2yaPewgcRNdmZqnvTms"
-      short-id: "e8908135e0446e51"
+      public-key: "NzExXvFV3fCDZapFDxB3yQT8DBUZI5zWK8-n_qjXKCo"
+      short-id: "096816ee6a84b61e"
   - name: "🇷🇺 AetrisVPN-15"
-    type: "vless"
-    server: "45.15.156.28"
+    type: "ss"
+    server: "68.67.199.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇷🇺 Россия #25"
+    type: "http"
+    server: "chapterroom.distantmoonlight.site"
     port: 443
-    uuid: "d0752233-f449-4412-ad9d-4f6095cb6ba2"
-    udp: true
     tls: true
-    network: "xhttp"
-    servername: "es.onespring.site"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "meO9OFKCOtBeGRyE0dUW-GngmC8o7w8mM0At4EO2sjY"
-      short-id: "d3e4f6a0d844"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-40"
-    type: "vless"
-    server: "157.22.192.234"
+    username: ""
+    password: ""
+  - name: "🇷🇺 Россия #22"
+    type: "http"
+    server: "juniperatlas.elvano.website"
     port: 443
-    uuid: "d96d4e3a-a2ff-4f63-979e-632b79d16fcb"
-    udp: true
     tls: true
-    network: "tcp"
-    servername: "www.lamoda.ru"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg"
-      short-id: "14b06766e0c1d3b2"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-41"
-    type: "vless"
-    server: "83.141.92.108"
-    port: 443
-    uuid: "21515aa4-9c17-48d3-8395-3f3ccecc5900"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "hosting.sywl5.club"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "eHdHpA-hKq3aXoVTW_ysflcYKmNbuCSExN167jKtnAY"
-      short-id: "fa6ca0ce38e58033"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-42"
-    type: "vless"
-    server: "5.159.100.72"
-    port: 443
-    uuid: "4eb272fa-13fd-440f-b54f-0fafc943fe98"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "max.ru"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "O-oEiieE_Z7fSNewNltgWb4AaedIJCWzgPB6Q9zz8CY"
-      short-id: "04e5a3a5646a8414"
-  - name: "Бесплатный VPN tg:VLESSFORU 🇷🇺-43"
-    type: "trojan"
-    server: "46.8.97.252"
-    port: 2083
-    password: "LCkaq-exMF4ASswf_1_SwwPp34oRckTD"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "sunset.jirahs.ru"
+    username: ""
+    password: ""
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -1362,66 +1042,46 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇷🇺 AetrisVPN"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-3"
       - "🇷🇺 AetrisVPN-1"
       - "🇷🇺 AetrisVPN-2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-5"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-6"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-7"
+      - "🇷🇺 Россия #19"
+      - "🇷🇺 Россия #29"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
+      - "178.176.128.203"
       - "🇷🇺 AetrisVPN-3"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-8"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
+      - "🇷🇺 Россия #31"
       - "🇷🇺 AetrisVPN-4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-9"
-      - "tg:VLESSFORU 🇷🇺"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-10"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-11"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-12"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-13"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-14"
       - "🇷🇺 AetrisVPN-5"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-15"
       - "🇷🇺 AetrisVPN-6"
       - "🇷🇺 AetrisVPN-7"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-16"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-17"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-18"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-19"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-20"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-21"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-22"
+      - "🇷🇺 Россия #33"
       - "🇷🇺 AetrisVPN-8"
+      - "juniperatlas.elvano.website"
+      - "🇷🇺 Россия #27"
       - "🇷🇺 AetrisVPN-9"
+      - "🇷🇺 Россия #32"
       - "🇷🇺 AetrisVPN-10"
       - "🇷🇺 AetrisVPN-11"
+      - "🇷🇺 Россия #28"
+      - "🇷🇺 Россия #37"
+      - "🇷🇺 Россия #23"
+      - "🇷🇺 Россия #35"
+      - "🇷🇺 Россия #21"
       - "🇷🇺 AetrisVPN-12"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-23"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-24"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-25"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-26"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-27"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-28"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-29"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-30"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-31"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-32"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-33"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-34"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-35"
       - "🇷🇺 AetrisVPN-13"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-36"
+      - "🇷🇺 Россия #30"
+      - "🇷🇺 Россия #20"
+      - "🇷🇺 Россия #34"
+      - "🇷🇺 Россия #36"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
+      - "tg:VLESSFORU 🇷🇺"
       - "🇷🇺 AetrisVPN-14"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-37"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-38"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-39"
+      - "🇷🇺 Россия #26"
+      - "🇷🇺 Россия #24"
       - "🇷🇺 AetrisVPN-15"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-40"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-41"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-42"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-43"
+      - "🇷🇺 Россия #25"
+      - "🇷🇺 Россия #22"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -1431,66 +1091,46 @@ proxy-groups:
     lazy: true
     proxies:
       - "🇷🇺 AetrisVPN"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-3"
       - "🇷🇺 AetrisVPN-1"
       - "🇷🇺 AetrisVPN-2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-5"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-6"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-7"
+      - "🇷🇺 Россия #19"
+      - "🇷🇺 Россия #29"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
+      - "178.176.128.203"
       - "🇷🇺 AetrisVPN-3"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-8"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
+      - "🇷🇺 Россия #31"
       - "🇷🇺 AetrisVPN-4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-9"
-      - "tg:VLESSFORU 🇷🇺"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-10"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-11"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-12"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-13"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-14"
       - "🇷🇺 AetrisVPN-5"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-15"
       - "🇷🇺 AetrisVPN-6"
       - "🇷🇺 AetrisVPN-7"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-16"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-17"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-18"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-19"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-20"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-21"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-22"
+      - "🇷🇺 Россия #33"
       - "🇷🇺 AetrisVPN-8"
+      - "juniperatlas.elvano.website"
+      - "🇷🇺 Россия #27"
       - "🇷🇺 AetrisVPN-9"
+      - "🇷🇺 Россия #32"
       - "🇷🇺 AetrisVPN-10"
       - "🇷🇺 AetrisVPN-11"
+      - "🇷🇺 Россия #28"
+      - "🇷🇺 Россия #37"
+      - "🇷🇺 Россия #23"
+      - "🇷🇺 Россия #35"
+      - "🇷🇺 Россия #21"
       - "🇷🇺 AetrisVPN-12"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-23"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-24"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-25"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-26"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-27"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-28"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-29"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-30"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-31"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-32"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-33"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-34"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-35"
       - "🇷🇺 AetrisVPN-13"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-36"
+      - "🇷🇺 Россия #30"
+      - "🇷🇺 Россия #20"
+      - "🇷🇺 Россия #34"
+      - "🇷🇺 Россия #36"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
+      - "tg:VLESSFORU 🇷🇺"
       - "🇷🇺 AetrisVPN-14"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-37"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-38"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-39"
+      - "🇷🇺 Россия #26"
+      - "🇷🇺 Россия #24"
       - "🇷🇺 AetrisVPN-15"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-40"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-41"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-42"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-43"
+      - "🇷🇺 Россия #25"
+      - "🇷🇺 Россия #22"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -1501,66 +1141,46 @@ proxy-groups:
     timeout: 1500
     proxies:
       - "🇷🇺 AetrisVPN"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-3"
       - "🇷🇺 AetrisVPN-1"
       - "🇷🇺 AetrisVPN-2"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-5"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-6"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-7"
+      - "🇷🇺 Россия #19"
+      - "🇷🇺 Россия #29"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺"
+      - "178.176.128.203"
       - "🇷🇺 AetrisVPN-3"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-8"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-1"
+      - "🇷🇺 Россия #31"
       - "🇷🇺 AetrisVPN-4"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-9"
-      - "tg:VLESSFORU 🇷🇺"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-10"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-11"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-12"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-13"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-14"
       - "🇷🇺 AetrisVPN-5"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-15"
       - "🇷🇺 AetrisVPN-6"
       - "🇷🇺 AetrisVPN-7"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-16"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-17"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-18"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-19"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-20"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-21"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-22"
+      - "🇷🇺 Россия #33"
       - "🇷🇺 AetrisVPN-8"
+      - "juniperatlas.elvano.website"
+      - "🇷🇺 Россия #27"
       - "🇷🇺 AetrisVPN-9"
+      - "🇷🇺 Россия #32"
       - "🇷🇺 AetrisVPN-10"
       - "🇷🇺 AetrisVPN-11"
+      - "🇷🇺 Россия #28"
+      - "🇷🇺 Россия #37"
+      - "🇷🇺 Россия #23"
+      - "🇷🇺 Россия #35"
+      - "🇷🇺 Россия #21"
       - "🇷🇺 AetrisVPN-12"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-23"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-24"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-25"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-26"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-27"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-28"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-29"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-30"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-31"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-32"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-33"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-34"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-35"
       - "🇷🇺 AetrisVPN-13"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-36"
+      - "🇷🇺 Россия #30"
+      - "🇷🇺 Россия #20"
+      - "🇷🇺 Россия #34"
+      - "🇷🇺 Россия #36"
+      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-2"
+      - "tg:VLESSFORU 🇷🇺"
       - "🇷🇺 AetrisVPN-14"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-37"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-38"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-39"
+      - "🇷🇺 Россия #26"
+      - "🇷🇺 Россия #24"
       - "🇷🇺 AetrisVPN-15"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-40"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-41"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-42"
-      - "Бесплатный VPN tg:VLESSFORU 🇷🇺-43"
+      - "🇷🇺 Россия #25"
+      - "🇷🇺 Россия #22"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"
