@@ -527,7 +527,14 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
+  - name: "🇺🇦 Italy 🇮🇹"
+    type: "ss"
+    server: "185.164.175.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇦 Malta 🇲🇹"
     type: "vless"
     server: "46.202.30.193"
     port: 443
@@ -536,25 +543,11 @@ proxies:
     tls: true
     network: "ws"
     servername: "worker3.tacemor185.workers.dev"
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
     ws-opts:
       path: "/PRqCczzbfWhvkKK6"
       headers:
         Host: "worker3.tacemor185.workers.dev"
-  - name: "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
-    type: "vless"
-    server: "213.111.148.137"
-    port: 443
-    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
-    udp: true
-    tls: true
-    network: "ws"
-    servername: "shuma.ccwu.cc"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "shuma.ccwu.cc"
   - name: "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999"
     type: "ss"
     server: "185.164.175.81"
@@ -576,69 +569,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Vr06rU_v1vFPYeXq9zbsAA"
     udp: true
-  - name: "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999-1"
-    type: "ss"
-    server: "185.164.175.81"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
+  - name: "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
     type: "vless"
-    server: "185.164.175.106"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    server: "130.0.233.100"
+    port: 8443
+    uuid: "72e97eb0d0544970a7ed42d796c6773c"
     udp: true
     tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
-    type: "vless"
-    server: "185.164.175.79"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
-    type: "vless"
-    server: "178.94.237.7"
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    udp: true
-    tls: true
-    network: "tcp"
-    servername: "cloudflare.com"
+    network: "xhttp"
+    servername: "ya.ru"
     client-fingerprint: "random"
-    flow: "xtls-rprx-vision"
     reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 100ms"
-    type: "vmess"
-    server: "185.164.175.62"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
-  - name: "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 89ms"
-    type: "vmess"
-    server: "188.191.111.36"
-    port: 11371
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
+      public-key: "oJXngdG-SwLxHt2tJonmC-T_6PS4UEACLWj4sbfetno"
+      short-id: "aabbccdd"
   - name: "🇺🇦 UA🇺🇦+|+178.94.237.9-19999+|+181.35ms"
     type: "ss"
     server: "178.94.237.9"
@@ -707,6 +650,14 @@ proxies:
     type: "vmess"
     server: "185.164.175.33"
     port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇺🇦 🇮🇹 | @WhiteDNS | IT162|29.0MB/s|DNSOK|GPT⁺-IT"
+    type: "vmess"
+    server: "185.164.175.62"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -803,33 +754,74 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇦 188.191.111.49"
-    type: "ss"
-    server: "188.191.111.49"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇺🇦 vmess-188.191.111.36:11371"
+    type: "vmess"
+    server: "188.191.111.36"
+    port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
     udp: true
-  - name: "🇺🇦 188.191.111.19"
+  - name: "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
+    type: "vless"
+    server: "185.164.175.106"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
+    type: "vless"
+    server: "185.164.175.79"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
+    type: "vless"
+    server: "178.94.237.7"
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    udp: true
+    tls: true
+    network: "tcp"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    flow: "xtls-rprx-vision"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇺🇦 🇧🇪 Brussels, BRU, Belgium"
     type: "ss"
     server: "188.191.111.19"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇦 188.191.111.39"
+  - name: "🇺🇦 🇧🇪 Brussels, BRU, Belgium-1"
+    type: "ss"
+    server: "188.191.111.49"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇺🇦 🇧🇪 Brussels, BRU, Belgium-2"
     type: "ss"
     server: "188.191.111.39"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇺🇦 194.38.23.137"
-    type: "ss"
-    server: "194.38.23.137"
-    port: 51348
-    cipher: "chacha20-ietf-poly1305"
-    password: "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     udp: true
   - name: "🇺🇦 🇺🇦 Kyiv, 30, Ukraine"
     type: "ss"
@@ -838,20 +830,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
-    type: "vless"
-    server: "130.0.233.100"
-    port: 8443
-    uuid: "72e97eb0d0544970a7ed42d796c6773c"
+  - name: "🇺🇦 🇺🇦 Dnipro, 12, Ukraine"
+    type: "ss"
+    server: "194.38.23.137"
+    port: 51348
+    cipher: "chacha20-ietf-poly1305"
+    password: "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     udp: true
-    tls: true
-    network: "xhttp"
-    servername: "ya.ru"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "oJXngdG-SwLxHt2tJonmC-T_6PS4UEACLWj4sbfetno"
-      short-id: "aabbccdd"
-  - name: "🇺🇦 Malta 🇲🇹"
+  - name: "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
     type: "vless"
     server: "46.202.30.193"
     port: 443
@@ -860,11 +846,25 @@ proxies:
     tls: true
     network: "ws"
     servername: "worker3.tacemor185.workers.dev"
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
     ws-opts:
       path: "/PRqCczzbfWhvkKK6"
       headers:
         Host: "worker3.tacemor185.workers.dev"
+  - name: "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
+    type: "vless"
+    server: "213.111.148.137"
+    port: 443
+    uuid: "c18b978e-1c4e-415c-8bea-07942b563a64"
+    udp: true
+    tls: true
+    network: "ws"
+    servername: "shuma.ccwu.cc"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "shuma.ccwu.cc"
 proxy-groups:
   - name: "نوع انتخاب پروکسی 🔀"
     type: "select"
@@ -879,17 +879,12 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
-      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
+      - "🇺🇦 Italy 🇮🇹"
+      - "🇺🇦 Malta 🇲🇹"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-130.0.233.100:33610"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-194.54.80.37:1080"
-      - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999-1"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 100ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 89ms"
+      - "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
       - "🇺🇦 UA🇺🇦+|+178.94.237.9-19999+|+181.35ms"
       - "🇺🇦 UA🇺🇦+|+188.191.111.29-19999+|+143.63ms"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT152|92.8MB/s|DNSOK|GPT⁺-IT"
@@ -897,6 +892,7 @@ proxy-groups:
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT154|83.1MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT156|49.3MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT160|42.7MB/s|DNSOK|GPT⁺-IT"
+      - "🇺🇦 🇮🇹 | @WhiteDNS | IT162|29.0MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT163|23.3MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇧🇪 | @WhiteDNS | BE71|22.0MB/s|DNSOK|GPT⁺-BE"
       - "🇺🇦 🇧🇪 | @WhiteDNS | BE86|18.7MB/s|DNSOK|GPT⁺-BE"
@@ -905,13 +901,17 @@ proxy-groups:
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT167|7.7MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT168|7.5MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇺🇦 | @WhiteDNS | UA7|6.2MB/s|DNSOK|GPT⁺-UA"
-      - "🇺🇦 188.191.111.49"
-      - "🇺🇦 188.191.111.19"
-      - "🇺🇦 188.191.111.39"
-      - "🇺🇦 194.38.23.137"
+      - "🇺🇦 vmess-188.191.111.36:11371"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium-1"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium-2"
       - "🇺🇦 🇺🇦 Kyiv, 30, Ukraine"
-      - "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
-      - "🇺🇦 Malta 🇲🇹"
+      - "🇺🇦 🇺🇦 Dnipro, 12, Ukraine"
+      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
+      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
     type: "url-test"
@@ -920,17 +920,12 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
-      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
+      - "🇺🇦 Italy 🇮🇹"
+      - "🇺🇦 Malta 🇲🇹"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-130.0.233.100:33610"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-194.54.80.37:1080"
-      - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999-1"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 100ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 89ms"
+      - "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
       - "🇺🇦 UA🇺🇦+|+178.94.237.9-19999+|+181.35ms"
       - "🇺🇦 UA🇺🇦+|+188.191.111.29-19999+|+143.63ms"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT152|92.8MB/s|DNSOK|GPT⁺-IT"
@@ -938,6 +933,7 @@ proxy-groups:
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT154|83.1MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT156|49.3MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT160|42.7MB/s|DNSOK|GPT⁺-IT"
+      - "🇺🇦 🇮🇹 | @WhiteDNS | IT162|29.0MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT163|23.3MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇧🇪 | @WhiteDNS | BE71|22.0MB/s|DNSOK|GPT⁺-BE"
       - "🇺🇦 🇧🇪 | @WhiteDNS | BE86|18.7MB/s|DNSOK|GPT⁺-BE"
@@ -946,13 +942,17 @@ proxy-groups:
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT167|7.7MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT168|7.5MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇺🇦 | @WhiteDNS | UA7|6.2MB/s|DNSOK|GPT⁺-UA"
-      - "🇺🇦 188.191.111.49"
-      - "🇺🇦 188.191.111.19"
-      - "🇺🇦 188.191.111.39"
-      - "🇺🇦 194.38.23.137"
+      - "🇺🇦 vmess-188.191.111.36:11371"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium-1"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium-2"
       - "🇺🇦 🇺🇦 Kyiv, 30, Ukraine"
-      - "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
-      - "🇺🇦 Malta 🇲🇹"
+      - "🇺🇦 🇺🇦 Dnipro, 12, Ukraine"
+      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
+      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
     type: "load-balance"
@@ -962,17 +962,12 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
-      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
+      - "🇺🇦 Italy 🇮🇹"
+      - "🇺🇦 Malta 🇲🇹"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-130.0.233.100:33610"
       - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-194.54.80.37:1080"
-      - "🇺🇦 🔒 SS-TCP-NA 🇺🇦 UA-185.164.175.81:19999-1"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
-      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 100ms"
-      - "🇺🇦 🆔ar14n24b 🔒 VM-TCP-TLS ❔ XX 89ms"
+      - "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
       - "🇺🇦 UA🇺🇦+|+178.94.237.9-19999+|+181.35ms"
       - "🇺🇦 UA🇺🇦+|+188.191.111.29-19999+|+143.63ms"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT152|92.8MB/s|DNSOK|GPT⁺-IT"
@@ -980,6 +975,7 @@ proxy-groups:
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT154|83.1MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT156|49.3MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT160|42.7MB/s|DNSOK|GPT⁺-IT"
+      - "🇺🇦 🇮🇹 | @WhiteDNS | IT162|29.0MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT163|23.3MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇧🇪 | @WhiteDNS | BE71|22.0MB/s|DNSOK|GPT⁺-BE"
       - "🇺🇦 🇧🇪 | @WhiteDNS | BE86|18.7MB/s|DNSOK|GPT⁺-BE"
@@ -988,13 +984,17 @@ proxy-groups:
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT167|7.7MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇮🇹 | @WhiteDNS | IT168|7.5MB/s|DNSOK|GPT⁺-IT"
       - "🇺🇦 🇺🇦 | @WhiteDNS | UA7|6.2MB/s|DNSOK|GPT⁺-UA"
-      - "🇺🇦 188.191.111.49"
-      - "🇺🇦 188.191.111.19"
-      - "🇺🇦 188.191.111.39"
-      - "🇺🇦 194.38.23.137"
+      - "🇺🇦 vmess-188.191.111.36:11371"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 98ms-1"
+      - "🇺🇦 🆔ar14n24b 🔒 VL-TCP- ❔ XX 129ms"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium-1"
+      - "🇺🇦 🇧🇪 Brussels, BRU, Belgium-2"
       - "🇺🇦 🇺🇦 Kyiv, 30, Ukraine"
-      - "🇺🇦 🔒 VL-XHTTP-RLT 🇺🇦 UA-130.0.233.100:8443"
-      - "🇺🇦 Malta 🇲🇹"
+      - "🇺🇦 🇺🇦 Dnipro, 12, Ukraine"
+      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-46.202.30.193:443"
+      - "🇺🇦 🔒 VL-WS-TLS 🇺🇦 UA-213.111.148.137:443"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
     type: "select"

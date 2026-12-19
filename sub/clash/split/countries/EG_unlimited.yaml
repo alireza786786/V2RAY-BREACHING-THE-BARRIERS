@@ -527,14 +527,6 @@ rule-providers:
     interval: 86400
     path: "./ruleset/private.yaml"
 proxies:
-  - name: "🇪🇬 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 87ms"
-    type: "vmess"
-    server: "87.83.235.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    udp: true
   - name: "🇪🇬 EG🇪🇬+|+87.83.235.9-19999+|+146.94ms"
     type: "ss"
     server: "87.83.235.9"
@@ -546,6 +538,14 @@ proxies:
     type: "vmess"
     server: "87.83.235.15"
     port: 11371
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+  - name: "🇪🇬 vmess-87.83.235.8:1270"
+    type: "vmess"
+    server: "87.83.235.8"
+    port: 1270
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
@@ -572,9 +572,9 @@ proxy-groups:
     type: "select"
     lazy: true
     proxies:
-      - "🇪🇬 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 87ms"
       - "🇪🇬 EG🇪🇬+|+87.83.235.9-19999+|+146.94ms"
       - "🇪🇬 🇪🇬 | @WhiteDNS | EG7|7.1MB/s|DNSOK|GPT⁺-DE"
+      - "🇪🇬 vmess-87.83.235.8:1270"
       - "🇪🇬 vmess-87.83.235.6:11371"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/hand.svg"
   - name: "خودکار (بهترین پینگ) 🤖"
@@ -584,9 +584,9 @@ proxy-groups:
     tolerance: 50
     lazy: true
     proxies:
-      - "🇪🇬 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 87ms"
       - "🇪🇬 EG🇪🇬+|+87.83.235.9-19999+|+146.94ms"
       - "🇪🇬 🇪🇬 | @WhiteDNS | EG7|7.1MB/s|DNSOK|GPT⁺-DE"
+      - "🇪🇬 vmess-87.83.235.8:1270"
       - "🇪🇬 vmess-87.83.235.6:11371"
     icon: "https://cdn.jsdelivr.net/npm/lucide-static@1.61.0/icons/refresh-cw.svg"
   - name: "توزیع بار چرخشی ⚖️"
@@ -597,9 +597,9 @@ proxy-groups:
     lazy: true
     timeout: 1500
     proxies:
-      - "🇪🇬 🆔lrnbymaa 🔒 VM-TCP-TLS ❔ XX 87ms"
       - "🇪🇬 EG🇪🇬+|+87.83.235.9-19999+|+146.94ms"
       - "🇪🇬 🇪🇬 | @WhiteDNS | EG7|7.1MB/s|DNSOK|GPT⁺-DE"
+      - "🇪🇬 vmess-87.83.235.8:1270"
       - "🇪🇬 vmess-87.83.235.6:11371"
     icon: "https://www.svgrepo.com/show/388466/rotating-forward.svg"
   - name: "دانلود منیجر 📥"
